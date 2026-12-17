@@ -16,6 +16,9 @@ jobs:
         with:
           fetch-depth: 0
 
+      - name: Install lcov for coverage
+        run: sudo apt-get install -y lcov
+
       - name: Configure CMake
         working-directory: spi_poc
         run: cmake -S . -B build 2>&1 | tee configure.log || true
@@ -28,11 +31,20 @@ jobs:
         continue-on-error: true
         id: build
 
-      - name: Run unit tests (ctest)
+      - name: Run unit tests (ctest) with XML output
         working-directory: spi_poc
-        run: ctest --test-dir build --output-on-failure
+        run: ctest --test-dir build --output-junit test-results.xml --output-on-failure
         continue-on-error: true
         id: test
+
+      - name: Generate coverage HTML report
+        working-directory: spi_poc
+        run: |
+          lcov --capture --directory build --output-file coverage.info 2>/dev/null || true
+          lcov --remove coverage.info '/usr/*' --output-file coverage.info 2>/dev/null || true
+          genhtml coverage.info --output-directory coverage-html 2>/dev/null || true
+        continue-on-error: true
+        id: coverage
 
       - name: Store build and test logs as zip
         run: |
@@ -49,6 +61,15 @@ jobs:
             zip -r "$out_dir/build-logs.zip" spi_poc/build 2>/dev/null || true
           fi
 
+          # Capture test XML results
+          if [ -f "spi_poc/test-results.xml" ]; then cp "spi_poc/test-results.xml" "$out_dir/test-results.xml" 2>/dev/null || true; fi
+
+          # Capture coverage HTML report
+          if [ -d "spi_poc/coverage-html" ]; then
+            zip -r "$out_dir/coverage-html.zip" spi_poc/coverage-html 2>/dev/null || true
+          fi
+          if [ -f "spi_poc/coverage.info" ]; then cp "spi_poc/coverage.info" "$out_dir/coverage.info" 2>/dev/null || true; fi
+
           # Also capture test output explicitly
           if [ -d "spi_poc/build" ]; then
             ctest --test-dir "spi_poc/build" --output-on-failure | tee "$out_dir/test-output.log" 2>/dev/null || true
@@ -58,6 +79,7 @@ jobs:
           configure_result="${{ steps.configure.outcome }}"
           build_result="${{ steps.build.outcome }}"
           test_result="${{ steps.test.outcome }}"
+          coverage_result="${{ steps.coverage.outcome }}"
           {
             echo "Branch: ${{ github.ref }}"
             echo "Commit: ${{ github.sha }}"
@@ -65,6 +87,7 @@ jobs:
             echo "Configure: $configure_result"
             echo "Build: $build_result"
             echo "Test: $test_result"
+            echo "Coverage: $coverage_result"
           } > "$summary"
 
       - name: Commit results back to same branch

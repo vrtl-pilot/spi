@@ -1,0 +1,2 @@
+/usr/bin/ar qc libspi_controller.a CMakeFiles/spi_controller.dir/spi_controller.cpp.o
+/usr/bin/ranlib libspi_controller.a
