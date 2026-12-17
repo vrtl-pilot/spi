@@ -34,24 +34,22 @@ jobs:
         continue-on-error: true
         id: test
 
-      - name: Store build and test logs
+      - name: Store build and test logs as zip
         run: |
           branch="${{ github.ref_name }}"
           commit="${{ github.sha }}"
           out_dir="ci-results/${branch}/${commit}"
           mkdir -p "$out_dir"
 
-          # Capture every log/artifact from the build directory
+          # Capture configure.log from spi_poc
+          if [ -f "spi_poc/configure.log" ]; then cp "spi_poc/configure.log" "$out_dir/configure.log" 2>/dev/null || true; fi
+
+          # Zip up the build directory (like local build folder output)
           if [ -d "spi_poc/build" ]; then
-            cp -r spi_poc/build/* "$out_dir/" 2>/dev/null || true
+            zip -r "$out_dir/build-logs.zip" spi_poc/build 2>/dev/null || true
           fi
 
-          # Capture any root-level cmake artifacts
-          for f in CMakeCache.txt CMakeFiles cmake_install.cmake Makefile compile_commands.json CTestTestfile.cmake configure.log; do
-            if [ -e "spi_poc/$f" ]; then cp -r "spi_poc/$f" "$out_dir/" 2>/dev/null || true; fi
-          done
-
-          # Capture test output explicitly
+          # Also capture test output explicitly
           if [ -d "spi_poc/build" ]; then
             ctest --test-dir "spi_poc/build" --output-on-failure | tee "$out_dir/test-output.log" 2>/dev/null || true
           fi
