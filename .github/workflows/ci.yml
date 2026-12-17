@@ -41,21 +41,20 @@ jobs:
           out_dir="ci-results/${branch}/${commit}"
           mkdir -p "$out_dir"
 
-          if [ -f "spi_poc/build/CMakeFiles/CMakeOutput.log" ]; then
-            cp "spi_poc/build/CMakeFiles/CMakeOutput.log" "$out_dir/cmake-output.log"
-          fi
-          if [ -f "spi_poc/build/CMakeFiles/CMakeError.log" ]; then
-            cp "spi_poc/build/CMakeFiles/CMakeError.log" "$out_dir/cmake-error.log"
+          # Capture every log/artifact from the build directory
+          if [ -d "spi_poc/build" ]; then
+            cp -r spi_poc/build/* "$out_dir/" 2>/dev/null || true
           fi
 
-          build_log="spi_poc/build/build.log"
-          if [ ! -f "$build_log" ]; then
-            cat "spi_poc/build/CMakeFiles/CMakeOutput.log" > "$build_log" 2>/dev/null || true
-          fi
-          cp "$build_log" "$out_dir/build.log" 2>/dev/null || true
+          # Capture any root-level cmake artifacts
+          for f in CMakeCache.txt CMakeFiles cmake_install.cmake Makefile compile_commands.json CTestTestfile.cmake; do
+            if [ -e "spi_poc/$f" ]; then cp -r "spi_poc/$f" "$out_dir/" 2>/dev/null || true; fi
+          done
 
-          test_log="$out_dir/test.log"
-          ctest --test-dir "spi_poc/build" --output-on-failure | tee "$test_log" 2>/dev/null || true
+          # Capture test output explicitly
+          if [ -d "spi_poc/build" ]; then
+            ctest --test-dir "spi_poc/build" --output-on-failure | tee "$out_dir/test-output.log" 2>/dev/null || true
+          fi
 
           summary="$out_dir/result.txt"
           configure_result="${{ steps.configure.outcome }}"
