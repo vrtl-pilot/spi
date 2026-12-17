@@ -22,8 +22,9 @@ Testing/
 *.gcno
 *.gcov
 
-# CI results (committed back by the pipeline)
+# CI results (committed back by the pipeline) - track everything inside
 !ci-results/
+!ci-results/**/
 
 # Don't bloat ci-results with googletest source or git metadata
 ci-results/**/.git/
