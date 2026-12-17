@@ -19,6 +19,9 @@ jobs:
         with:
           cmake-version: "3.28"
 
+      - name: Setup MSVC environment
+        uses: ilammy/msvc-dev-cmd@v1
+
       - name: Configure CMake
         working-directory: spi_poc
         run: >
