@@ -18,7 +18,7 @@ jobs:
 
       - name: Configure CMake
         working-directory: spi_poc
-        run: cmake -S . -B build
+        run: cmake -S . -B build 2>&1 | tee configure.log || true
         continue-on-error: true
         id: configure
 
@@ -47,7 +47,7 @@ jobs:
           fi
 
           # Capture any root-level cmake artifacts
-          for f in CMakeCache.txt CMakeFiles cmake_install.cmake Makefile compile_commands.json CTestTestfile.cmake; do
+          for f in CMakeCache.txt CMakeFiles cmake_install.cmake Makefile compile_commands.json CTestTestfile.cmake configure.log; do
             if [ -e "spi_poc/$f" ]; then cp -r "spi_poc/$f" "$out_dir/" 2>/dev/null || true; fi
           done
 
