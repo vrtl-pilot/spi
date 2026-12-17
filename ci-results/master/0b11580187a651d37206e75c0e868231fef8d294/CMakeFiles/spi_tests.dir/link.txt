@@ -1,0 +1,1 @@
+/usr/bin/c++ --coverage -Wl,--dependency-file=CMakeFiles/spi_tests.dir/link.d CMakeFiles/spi_tests.dir/test_spi_controller.cpp.o -o spi_tests  libspi_controller.a lib/libgtest_main.a lib/libgmock.a lib/libgtest.a

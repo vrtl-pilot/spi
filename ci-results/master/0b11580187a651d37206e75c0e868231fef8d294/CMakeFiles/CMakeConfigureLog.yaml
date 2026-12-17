@@ -1,0 +1,3001 @@
+
+---
+events:
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/usr/local/share/cmake-4.5/Modules/CMakeDetermineSystem.cmake:12 (find_program)"
+      - "CMakeLists.txt:2 (project)"
+    mode: "program"
+    variable: "CMAKE_UNAME"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: true
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "uname"
+    candidate_directories:
+      - "/snap/bin/"
+      - "/home/runner/.local/bin/"
+      - "/opt/pipx_bin/"
+      - "/home/runner/.cargo/bin/"
+      - "/home/runner/.config/composer/vendor/bin/"
+      - "/usr/local/.ghcup/bin/"
+      - "/home/runner/.dotnet/tools/"
+      - "/usr/local/sbin/"
+      - "/usr/local/bin/"
+      - "/usr/sbin/"
+      - "/usr/bin/"
+      - "/sbin/"
+      - "/bin/"
+      - "/usr/games/"
+      - "/usr/local/games/"
+    searched_directories:
+      - "/snap/bin/uname"
+      - "/home/runner/.local/bin/uname"
+      - "/opt/pipx_bin/uname"
+      - "/home/runner/.cargo/bin/uname"
+      - "/home/runner/.config/composer/vendor/bin/uname"
+      - "/usr/local/.ghcup/bin/uname"
+      - "/home/runner/.dotnet/tools/uname"
+      - "/usr/local/sbin/uname"
+      - "/usr/local/bin/uname"
+      - "/usr/sbin/uname"
+    found: "/usr/bin/uname"
+    search_context:
+      ENV{PATH}:
+        - "/snap/bin"
+        - "/home/runner/.local/bin"
+        - "/opt/pipx_bin"
+        - "/home/runner/.cargo/bin"
+        - "/home/runner/.config/composer/vendor/bin"
+        - "/usr/local/.ghcup/bin"
+        - "/home/runner/.dotnet/tools"
+        - "/usr/local/sbin"
+        - "/usr/local/bin"
+        - "/usr/sbin"
+        - "/usr/bin"
+        - "/sbin"
+        - "/bin"
+        - "/usr/games"
+        - "/usr/local/games"
+        - "/snap/bin"
+  -
+    kind: "message-v1"
+    backtrace:
+      - "/usr/local/share/cmake-4.5/Modules/CMakeDetermineSystem.cmake:220 (message)"
+      - "CMakeLists.txt:2 (project)"
+    message: |
+      The system is: Linux - 7.0.0-1020-azure - x86_64
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/usr/local/share/cmake-4.5/Modules/CMakeUnixFindMake.cmake:5 (find_program)"
+      - "CMakeLists.txt:2 (project)"
+    mode: "program"
+    variable: "CMAKE_MAKE_PROGRAM"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: true
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "gmake"
+      - "make"
+      - "smake"
+    candidate_directories:
+      - "/snap/bin/"
+      - "/home/runner/.local/bin/"
+      - "/opt/pipx_bin/"
+      - "/home/runner/.cargo/bin/"
+      - "/home/runner/.config/composer/vendor/bin/"
+      - "/usr/local/.ghcup/bin/"
+      - "/home/runner/.dotnet/tools/"
+      - "/usr/local/sbin/"
+      - "/usr/local/bin/"
+      - "/usr/sbin/"
+      - "/usr/bin/"
+      - "/sbin/"
+      - "/bin/"
+      - "/usr/games/"
+      - "/usr/local/games/"
+    searched_directories:
+      - "/snap/bin/gmake"
+      - "/home/runner/.local/bin/gmake"
+      - "/opt/pipx_bin/gmake"
+      - "/home/runner/.cargo/bin/gmake"
+      - "/home/runner/.config/composer/vendor/bin/gmake"
+      - "/usr/local/.ghcup/bin/gmake"
+      - "/home/runner/.dotnet/tools/gmake"
+      - "/usr/local/sbin/gmake"
+      - "/usr/local/bin/gmake"
+      - "/usr/sbin/gmake"
+    found: "/usr/bin/gmake"
+    search_context:
+      ENV{PATH}:
+        - "/snap/bin"
+        - "/home/runner/.local/bin"
+        - "/opt/pipx_bin"
+        - "/home/runner/.cargo/bin"
+        - "/home/runner/.config/composer/vendor/bin"
+        - "/usr/local/.ghcup/bin"
+        - "/home/runner/.dotnet/tools"
+        - "/usr/local/sbin"
+        - "/usr/local/bin"
+        - "/usr/sbin"
+        - "/usr/bin"
+        - "/sbin"
+        - "/bin"
+        - "/usr/games"
+        - "/usr/local/games"
+        - "/snap/bin"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/usr/local/share/cmake-4.5/Modules/CMakeDetermineCompiler.cmake:73 (find_program)"
+      - "/usr/local/share/cmake-4.5/Modules/CMakeDetermineCXXCompiler.cmake:69 (_cmake_find_compiler)"
+      - "CMakeLists.txt:2 (project)"
+    mode: "program"
+    variable: "CMAKE_CXX_COMPILER"
+    description: "CXX compiler"
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: true
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "c++"
+      - "CC"
+      - "g++"
+      - "aCC"
+      - "cl"
+      - "bcc"
+      - "xlC"
+      - "icpx"
+      - "icx"
+      - "clang++"
+      - "dpclang++"
+    candidate_directories:
+      - "/snap/bin/"
+      - "/home/runner/.local/bin/"
+      - "/opt/pipx_bin/"
+      - "/home/runner/.cargo/bin/"
+      - "/home/runner/.config/composer/vendor/bin/"
+      - "/usr/local/.ghcup/bin/"
+      - "/home/runner/.dotnet/tools/"
+      - "/usr/local/sbin/"
+      - "/usr/local/bin/"
+      - "/usr/sbin/"
+      - "/usr/bin/"
+      - "/sbin/"
+      - "/bin/"
+      - "/usr/games/"
+      - "/usr/local/games/"
+    searched_directories:
+      - "/snap/bin/c++"
+      - "/home/runner/.local/bin/c++"
+      - "/opt/pipx_bin/c++"
+      - "/home/runner/.cargo/bin/c++"
+      - "/home/runner/.config/composer/vendor/bin/c++"
+      - "/usr/local/.ghcup/bin/c++"
+      - "/home/runner/.dotnet/tools/c++"
+      - "/usr/local/sbin/c++"
+      - "/usr/local/bin/c++"
+      - "/usr/sbin/c++"
+    found: "/usr/bin/c++"
+    search_context:
+      ENV{PATH}:
+        - "/snap/bin"
+        - "/home/runner/.local/bin"
+        - "/opt/pipx_bin"
+        - "/home/runner/.cargo/bin"
+        - "/home/runner/.config/composer/vendor/bin"
+        - "/usr/local/.ghcup/bin"
+        - "/home/runner/.dotnet/tools"
+        - "/usr/local/sbin"
+        - "/usr/local/bin"
+        - "/usr/sbin"
+        - "/usr/bin"
+        - "/sbin"
+        - "/bin"
+        - "/usr/games"
+        - "/usr/local/games"
+        - "/snap/bin"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/usr/local/share/cmake-4.5/Modules/CMakeDetermineCompilerId.cmake:541 (find_file)"
+      - "/usr/local/share/cmake-4.5/Modules/CMakeDetermineCompilerId.cmake:583 (CMAKE_DETERMINE_COMPILER_ID_WRITE)"
+      - "/usr/local/share/cmake-4.5/Modules/CMakeDetermineCompilerId.cmake:8 (CMAKE_DETERMINE_COMPILER_ID_BUILD)"
+      - "/usr/local/share/cmake-4.5/Modules/CMakeDetermineCompilerId.cmake:64 (__determine_compiler_id_test)"
+      - "/usr/local/share/cmake-4.5/Modules/CMakeDetermineCXXCompiler.cmake:125 (CMAKE_DETERMINE_COMPILER_ID)"
+      - "CMakeLists.txt:2 (project)"
+    mode: "file"
+    variable: "src_in"
+    description: "Path to a file."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: true
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "CMakeCXXCompilerId.cpp.in"
+    candidate_directories:
+      - "/usr/local/share/cmake-4.5/Modules/"
+    found: "/usr/local/share/cmake-4.5/Modules/CMakeCXXCompilerId.cpp.in"
+    search_context:
+      ENV{PATH}:
+        - "/snap/bin"
+        - "/home/runner/.local/bin"
+        - "/opt/pipx_bin"
+        - "/home/runner/.cargo/bin"
+        - "/home/runner/.config/composer/vendor/bin"
+        - "/usr/local/.ghcup/bin"
+        - "/home/runner/.dotnet/tools"
+        - "/usr/local/sbin"
+        - "/usr/local/bin"
+        - "/usr/sbin"
+        - "/usr/bin"
+        - "/sbin"
+        - "/bin"
+        - "/usr/games"
+        - "/usr/local/games"
+        - "/snap/bin"
+  -
+    kind: "message-v1"
+    backtrace:
+      - "/usr/local/share/cmake-4.5/Modules/CMakeDetermineCompilerId.cmake:17 (message)"
+      - "/usr/local/share/cmake-4.5/Modules/CMakeDetermineCompilerId.cmake:64 (__determine_compiler_id_test)"
+      - "/usr/local/share/cmake-4.5/Modules/CMakeDetermineCXXCompiler.cmake:125 (CMAKE_DETERMINE_COMPILER_ID)"
+      - "CMakeLists.txt:2 (project)"
+    message: |
+      Compiling the CXX compiler identification source file "CMakeCXXCompilerId.cpp" succeeded.
+      Compiler: /usr/bin/c++ 
+      Build flags: 
+      Id flags:  
+      
+      The output was:
+      0
+      
+      
+      Compilation of the CXX compiler identification source "CMakeCXXCompilerId.cpp" produced "a.out"
+      
+      The CXX compiler identification is GNU, found in:
+        /home/runner/work/spi/spi/spi_poc/build/CMakeFiles/4.5.1/CompilerIdCXX/a.out
+      
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/usr/local/share/cmake-4.5/Modules/CMakeFindBinUtils.cmake:249 (find_program)"
+      - "/usr/local/share/cmake-4.5/Modules/CMakeDetermineCXXCompiler.cmake:207 (include)"
+      - "CMakeLists.txt:2 (project)"
+    mode: "program"
+    variable: "CMAKE_AR"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "ar"
+    candidate_directories:
+      - "/usr/bin/"
+      - "/snap/bin/"
+      - "/home/runner/.local/bin/"
+      - "/opt/pipx_bin/"
+      - "/home/runner/.cargo/bin/"
+      - "/home/runner/.config/composer/vendor/bin/"
+      - "/usr/local/.ghcup/bin/"
+      - "/home/runner/.dotnet/tools/"
+      - "/usr/local/sbin/"
+      - "/usr/local/bin/"
+      - "/usr/sbin/"
+      - "/sbin/"
+      - "/bin/"
+      - "/usr/games/"
+      - "/usr/local/games/"
+    found: "/usr/bin/ar"
+    search_context:
+      ENV{PATH}:
+        - "/snap/bin"
+        - "/home/runner/.local/bin"
+        - "/opt/pipx_bin"
+        - "/home/runner/.cargo/bin"
+        - "/home/runner/.config/composer/vendor/bin"
+        - "/usr/local/.ghcup/bin"
+        - "/home/runner/.dotnet/tools"
+        - "/usr/local/sbin"
+        - "/usr/local/bin"
+        - "/usr/sbin"
+        - "/usr/bin"
+        - "/sbin"
+        - "/bin"
+        - "/usr/games"
+        - "/usr/local/games"
+        - "/snap/bin"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/usr/local/share/cmake-4.5/Modules/CMakeFindBinUtils.cmake:249 (find_program)"
+      - "/usr/local/share/cmake-4.5/Modules/CMakeDetermineCXXCompiler.cmake:207 (include)"
+      - "CMakeLists.txt:2 (project)"
+    mode: "program"
+    variable: "CMAKE_RANLIB"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "ranlib"
+    candidate_directories:
+      - "/usr/bin/"
+      - "/snap/bin/"
+      - "/home/runner/.local/bin/"
+      - "/opt/pipx_bin/"
+      - "/home/runner/.cargo/bin/"
+      - "/home/runner/.config/composer/vendor/bin/"
+      - "/usr/local/.ghcup/bin/"
+      - "/home/runner/.dotnet/tools/"
+      - "/usr/local/sbin/"
+      - "/usr/local/bin/"
+      - "/usr/sbin/"
+      - "/sbin/"
+      - "/bin/"
+      - "/usr/games/"
+      - "/usr/local/games/"
+    found: "/usr/bin/ranlib"
+    search_context:
+      ENV{PATH}:
+        - "/snap/bin"
+        - "/home/runner/.local/bin"
+        - "/opt/pipx_bin"
+        - "/home/runner/.cargo/bin"
+        - "/home/runner/.config/composer/vendor/bin"
+        - "/usr/local/.ghcup/bin"
+        - "/home/runner/.dotnet/tools"
+        - "/usr/local/sbin"
+        - "/usr/local/bin"
+        - "/usr/sbin"
+        - "/usr/bin"
+        - "/sbin"
+        - "/bin"
+        - "/usr/games"
+        - "/usr/local/games"
+        - "/snap/bin"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/usr/local/share/cmake-4.5/Modules/CMakeFindBinUtils.cmake:249 (find_program)"
+      - "/usr/local/share/cmake-4.5/Modules/CMakeDetermineCXXCompiler.cmake:207 (include)"
+      - "CMakeLists.txt:2 (project)"
+    mode: "program"
+    variable: "CMAKE_STRIP"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "strip"
+    candidate_directories:
+      - "/usr/bin/"
+      - "/snap/bin/"
+      - "/home/runner/.local/bin/"
+      - "/opt/pipx_bin/"
+      - "/home/runner/.cargo/bin/"
+      - "/home/runner/.config/composer/vendor/bin/"
+      - "/usr/local/.ghcup/bin/"
+      - "/home/runner/.dotnet/tools/"
+      - "/usr/local/sbin/"
+      - "/usr/local/bin/"
+      - "/usr/sbin/"
+      - "/sbin/"
+      - "/bin/"
+      - "/usr/games/"
+      - "/usr/local/games/"
+    found: "/usr/bin/strip"
+    search_context:
+      ENV{PATH}:
+        - "/snap/bin"
+        - "/home/runner/.local/bin"
+        - "/opt/pipx_bin"
+        - "/home/runner/.cargo/bin"
+        - "/home/runner/.config/composer/vendor/bin"
+        - "/usr/local/.ghcup/bin"
+        - "/home/runner/.dotnet/tools"
+        - "/usr/local/sbin"
+        - "/usr/local/bin"
+        - "/usr/sbin"
+        - "/usr/bin"
+        - "/sbin"
+        - "/bin"
+        - "/usr/games"
+        - "/usr/local/games"
+        - "/snap/bin"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/usr/local/share/cmake-4.5/Modules/CMakeFindBinUtils.cmake:249 (find_program)"
+      - "/usr/local/share/cmake-4.5/Modules/CMakeDetermineCXXCompiler.cmake:207 (include)"
+      - "CMakeLists.txt:2 (project)"
+    mode: "program"
+    variable: "CMAKE_LINKER"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "ld"
+    candidate_directories:
+      - "/usr/bin/"
+      - "/snap/bin/"
+      - "/home/runner/.local/bin/"
+      - "/opt/pipx_bin/"
+      - "/home/runner/.cargo/bin/"
+      - "/home/runner/.config/composer/vendor/bin/"
+      - "/usr/local/.ghcup/bin/"
+      - "/home/runner/.dotnet/tools/"
+      - "/usr/local/sbin/"
+      - "/usr/local/bin/"
+      - "/usr/sbin/"
+      - "/sbin/"
+      - "/bin/"
+      - "/usr/games/"
+      - "/usr/local/games/"
+    found: "/usr/bin/ld"
+    search_context:
+      ENV{PATH}:
+        - "/snap/bin"
+        - "/home/runner/.local/bin"
+        - "/opt/pipx_bin"
+        - "/home/runner/.cargo/bin"
+        - "/home/runner/.config/composer/vendor/bin"
+        - "/usr/local/.ghcup/bin"
+        - "/home/runner/.dotnet/tools"
+        - "/usr/local/sbin"
+        - "/usr/local/bin"
+        - "/usr/sbin"
+        - "/usr/bin"
+        - "/sbin"
+        - "/bin"
+        - "/usr/games"
+        - "/usr/local/games"
+        - "/snap/bin"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/usr/local/share/cmake-4.5/Modules/CMakeFindBinUtils.cmake:249 (find_program)"
+      - "/usr/local/share/cmake-4.5/Modules/CMakeDetermineCXXCompiler.cmake:207 (include)"
+      - "CMakeLists.txt:2 (project)"
+    mode: "program"
+    variable: "CMAKE_NM"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "nm"
+    candidate_directories:
+      - "/usr/bin/"
+      - "/snap/bin/"
+      - "/home/runner/.local/bin/"
+      - "/opt/pipx_bin/"
+      - "/home/runner/.cargo/bin/"
+      - "/home/runner/.config/composer/vendor/bin/"
+      - "/usr/local/.ghcup/bin/"
+      - "/home/runner/.dotnet/tools/"
+      - "/usr/local/sbin/"
+      - "/usr/local/bin/"
+      - "/usr/sbin/"
+      - "/sbin/"
+      - "/bin/"
+      - "/usr/games/"
+      - "/usr/local/games/"
+    found: "/usr/bin/nm"
+    search_context:
+      ENV{PATH}:
+        - "/snap/bin"
+        - "/home/runner/.local/bin"
+        - "/opt/pipx_bin"
+        - "/home/runner/.cargo/bin"
+        - "/home/runner/.config/composer/vendor/bin"
+        - "/usr/local/.ghcup/bin"
+        - "/home/runner/.dotnet/tools"
+        - "/usr/local/sbin"
+        - "/usr/local/bin"
+        - "/usr/sbin"
+        - "/usr/bin"
+        - "/sbin"
+        - "/bin"
+        - "/usr/games"
+        - "/usr/local/games"
+        - "/snap/bin"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/usr/local/share/cmake-4.5/Modules/CMakeFindBinUtils.cmake:249 (find_program)"
+      - "/usr/local/share/cmake-4.5/Modules/CMakeDetermineCXXCompiler.cmake:207 (include)"
+      - "CMakeLists.txt:2 (project)"
+    mode: "program"
+    variable: "CMAKE_OBJDUMP"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "objdump"
+    candidate_directories:
+      - "/usr/bin/"
+      - "/snap/bin/"
+      - "/home/runner/.local/bin/"
+      - "/opt/pipx_bin/"
+      - "/home/runner/.cargo/bin/"
+      - "/home/runner/.config/composer/vendor/bin/"
+      - "/usr/local/.ghcup/bin/"
+      - "/home/runner/.dotnet/tools/"
+      - "/usr/local/sbin/"
+      - "/usr/local/bin/"
+      - "/usr/sbin/"
+      - "/sbin/"
+      - "/bin/"
+      - "/usr/games/"
+      - "/usr/local/games/"
+    found: "/usr/bin/objdump"
+    search_context:
+      ENV{PATH}:
+        - "/snap/bin"
+        - "/home/runner/.local/bin"
+        - "/opt/pipx_bin"
+        - "/home/runner/.cargo/bin"
+        - "/home/runner/.config/composer/vendor/bin"
+        - "/usr/local/.ghcup/bin"
+        - "/home/runner/.dotnet/tools"
+        - "/usr/local/sbin"
+        - "/usr/local/bin"
+        - "/usr/sbin"
+        - "/usr/bin"
+        - "/sbin"
+        - "/bin"
+        - "/usr/games"
+        - "/usr/local/games"
+        - "/snap/bin"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/usr/local/share/cmake-4.5/Modules/CMakeFindBinUtils.cmake:249 (find_program)"
+      - "/usr/local/share/cmake-4.5/Modules/CMakeDetermineCXXCompiler.cmake:207 (include)"
+      - "CMakeLists.txt:2 (project)"
+    mode: "program"
+    variable: "CMAKE_OBJCOPY"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "objcopy"
+    candidate_directories:
+      - "/usr/bin/"
+      - "/snap/bin/"
+      - "/home/runner/.local/bin/"
+      - "/opt/pipx_bin/"
+      - "/home/runner/.cargo/bin/"
+      - "/home/runner/.config/composer/vendor/bin/"
+      - "/usr/local/.ghcup/bin/"
+      - "/home/runner/.dotnet/tools/"
+      - "/usr/local/sbin/"
+      - "/usr/local/bin/"
+      - "/usr/sbin/"
+      - "/sbin/"
+      - "/bin/"
+      - "/usr/games/"
+      - "/usr/local/games/"
+    found: "/usr/bin/objcopy"
+    search_context:
+      ENV{PATH}:
+        - "/snap/bin"
+        - "/home/runner/.local/bin"
+        - "/opt/pipx_bin"
+        - "/home/runner/.cargo/bin"
+        - "/home/runner/.config/composer/vendor/bin"
+        - "/usr/local/.ghcup/bin"
+        - "/home/runner/.dotnet/tools"
+        - "/usr/local/sbin"
+        - "/usr/local/bin"
+        - "/usr/sbin"
+        - "/usr/bin"
+        - "/sbin"
+        - "/bin"
+        - "/usr/games"
+        - "/usr/local/games"
+        - "/snap/bin"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/usr/local/share/cmake-4.5/Modules/CMakeFindBinUtils.cmake:249 (find_program)"
+      - "/usr/local/share/cmake-4.5/Modules/CMakeDetermineCXXCompiler.cmake:207 (include)"
+      - "CMakeLists.txt:2 (project)"
+    mode: "program"
+    variable: "CMAKE_READELF"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "readelf"
+    candidate_directories:
+      - "/usr/bin/"
+      - "/snap/bin/"
+      - "/home/runner/.local/bin/"
+      - "/opt/pipx_bin/"
+      - "/home/runner/.cargo/bin/"
+      - "/home/runner/.config/composer/vendor/bin/"
+      - "/usr/local/.ghcup/bin/"
+      - "/home/runner/.dotnet/tools/"
+      - "/usr/local/sbin/"
+      - "/usr/local/bin/"
+      - "/usr/sbin/"
+      - "/sbin/"
+      - "/bin/"
+      - "/usr/games/"
+      - "/usr/local/games/"
+    found: "/usr/bin/readelf"
+    search_context:
+      ENV{PATH}:
+        - "/snap/bin"
+        - "/home/runner/.local/bin"
+        - "/opt/pipx_bin"
+        - "/home/runner/.cargo/bin"
+        - "/home/runner/.config/composer/vendor/bin"
+        - "/usr/local/.ghcup/bin"
+        - "/home/runner/.dotnet/tools"
+        - "/usr/local/sbin"
+        - "/usr/local/bin"
+        - "/usr/sbin"
+        - "/usr/bin"
+        - "/sbin"
+        - "/bin"
+        - "/usr/games"
+        - "/usr/local/games"
+        - "/snap/bin"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/usr/local/share/cmake-4.5/Modules/CMakeFindBinUtils.cmake:249 (find_program)"
+      - "/usr/local/share/cmake-4.5/Modules/CMakeDetermineCXXCompiler.cmake:207 (include)"
+      - "CMakeLists.txt:2 (project)"
+    mode: "program"
+    variable: "CMAKE_DLLTOOL"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "dlltool"
+    candidate_directories:
+      - "/usr/bin/"
+      - "/snap/bin/"
+      - "/home/runner/.local/bin/"
+      - "/opt/pipx_bin/"
+      - "/home/runner/.cargo/bin/"
+      - "/home/runner/.config/composer/vendor/bin/"
+      - "/usr/local/.ghcup/bin/"
+      - "/home/runner/.dotnet/tools/"
+      - "/usr/local/sbin/"
+      - "/usr/local/bin/"
+      - "/usr/sbin/"
+      - "/sbin/"
+      - "/bin/"
+      - "/usr/games/"
+      - "/usr/local/games/"
+    searched_directories:
+      - "/usr/bin/dlltool"
+      - "/snap/bin/dlltool"
+      - "/home/runner/.local/bin/dlltool"
+      - "/opt/pipx_bin/dlltool"
+      - "/home/runner/.cargo/bin/dlltool"
+      - "/home/runner/.config/composer/vendor/bin/dlltool"
+      - "/usr/local/.ghcup/bin/dlltool"
+      - "/home/runner/.dotnet/tools/dlltool"
+      - "/usr/local/sbin/dlltool"
+      - "/usr/local/bin/dlltool"
+      - "/usr/sbin/dlltool"
+      - "/sbin/dlltool"
+      - "/bin/dlltool"
+      - "/usr/games/dlltool"
+      - "/usr/local/games/dlltool"
+    found: false
+    search_context:
+      ENV{PATH}:
+        - "/snap/bin"
+        - "/home/runner/.local/bin"
+        - "/opt/pipx_bin"
+        - "/home/runner/.cargo/bin"
+        - "/home/runner/.config/composer/vendor/bin"
+        - "/usr/local/.ghcup/bin"
+        - "/home/runner/.dotnet/tools"
+        - "/usr/local/sbin"
+        - "/usr/local/bin"
+        - "/usr/sbin"
+        - "/usr/bin"
+        - "/sbin"
+        - "/bin"
+        - "/usr/games"
+        - "/usr/local/games"
+        - "/snap/bin"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/usr/local/share/cmake-4.5/Modules/CMakeFindBinUtils.cmake:249 (find_program)"
+      - "/usr/local/share/cmake-4.5/Modules/CMakeDetermineCXXCompiler.cmake:207 (include)"
+      - "CMakeLists.txt:2 (project)"
+    mode: "program"
+    variable: "CMAKE_ADDR2LINE"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "addr2line"
+    candidate_directories:
+      - "/usr/bin/"
+      - "/snap/bin/"
+      - "/home/runner/.local/bin/"
+      - "/opt/pipx_bin/"
+      - "/home/runner/.cargo/bin/"
+      - "/home/runner/.config/composer/vendor/bin/"
+      - "/usr/local/.ghcup/bin/"
+      - "/home/runner/.dotnet/tools/"
+      - "/usr/local/sbin/"
+      - "/usr/local/bin/"
+      - "/usr/sbin/"
+      - "/sbin/"
+      - "/bin/"
+      - "/usr/games/"
+      - "/usr/local/games/"
+    found: "/usr/bin/addr2line"
+    search_context:
+      ENV{PATH}:
+        - "/snap/bin"
+        - "/home/runner/.local/bin"
+        - "/opt/pipx_bin"
+        - "/home/runner/.cargo/bin"
+        - "/home/runner/.config/composer/vendor/bin"
+        - "/usr/local/.ghcup/bin"
+        - "/home/runner/.dotnet/tools"
+        - "/usr/local/sbin"
+        - "/usr/local/bin"
+        - "/usr/sbin"
+        - "/usr/bin"
+        - "/sbin"
+        - "/bin"
+        - "/usr/games"
+        - "/usr/local/games"
+        - "/snap/bin"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/usr/local/share/cmake-4.5/Modules/CMakeFindBinUtils.cmake:249 (find_program)"
+      - "/usr/local/share/cmake-4.5/Modules/CMakeDetermineCXXCompiler.cmake:207 (include)"
+      - "CMakeLists.txt:2 (project)"
+    mode: "program"
+    variable: "CMAKE_TAPI"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "tapi"
+    candidate_directories:
+      - "/usr/bin/"
+      - "/snap/bin/"
+      - "/home/runner/.local/bin/"
+      - "/opt/pipx_bin/"
+      - "/home/runner/.cargo/bin/"
+      - "/home/runner/.config/composer/vendor/bin/"
+      - "/usr/local/.ghcup/bin/"
+      - "/home/runner/.dotnet/tools/"
+      - "/usr/local/sbin/"
+      - "/usr/local/bin/"
+      - "/usr/sbin/"
+      - "/sbin/"
+      - "/bin/"
+      - "/usr/games/"
+      - "/usr/local/games/"
+    searched_directories:
+      - "/usr/bin/tapi"
+      - "/snap/bin/tapi"
+      - "/home/runner/.local/bin/tapi"
+      - "/opt/pipx_bin/tapi"
+      - "/home/runner/.cargo/bin/tapi"
+      - "/home/runner/.config/composer/vendor/bin/tapi"
+      - "/usr/local/.ghcup/bin/tapi"
+      - "/home/runner/.dotnet/tools/tapi"
+      - "/usr/local/sbin/tapi"
+      - "/usr/local/bin/tapi"
+      - "/usr/sbin/tapi"
+      - "/sbin/tapi"
+      - "/bin/tapi"
+      - "/usr/games/tapi"
+      - "/usr/local/games/tapi"
+    found: false
+    search_context:
+      ENV{PATH}:
+        - "/snap/bin"
+        - "/home/runner/.local/bin"
+        - "/opt/pipx_bin"
+        - "/home/runner/.cargo/bin"
+        - "/home/runner/.config/composer/vendor/bin"
+        - "/usr/local/.ghcup/bin"
+        - "/home/runner/.dotnet/tools"
+        - "/usr/local/sbin"
+        - "/usr/local/bin"
+        - "/usr/sbin"
+        - "/usr/bin"
+        - "/sbin"
+        - "/bin"
+        - "/usr/games"
+        - "/usr/local/games"
+        - "/snap/bin"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/usr/local/share/cmake-4.5/Modules/Compiler/GNU-FindBinUtils.cmake:18 (find_program)"
+      - "/usr/local/share/cmake-4.5/Modules/CMakeDetermineCXXCompiler.cmake:208 (include)"
+      - "CMakeLists.txt:2 (project)"
+    mode: "program"
+    variable: "CMAKE_CXX_COMPILER_AR"
+    description: "A wrapper around 'ar' adding the appropriate '--plugin' option for the GCC compiler"
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "gcc-ar-15.2"
+      - "gcc-ar-15"
+      - "gcc-ar15"
+      - "gcc-ar"
+    candidate_directories:
+      - "/usr/bin/"
+      - "/snap/bin/"
+      - "/home/runner/.local/bin/"
+      - "/opt/pipx_bin/"
+      - "/home/runner/.cargo/bin/"
+      - "/home/runner/.config/composer/vendor/bin/"
+      - "/usr/local/.ghcup/bin/"
+      - "/home/runner/.dotnet/tools/"
+      - "/usr/local/sbin/"
+      - "/usr/local/bin/"
+      - "/usr/sbin/"
+      - "/sbin/"
+      - "/bin/"
+      - "/usr/games/"
+      - "/usr/local/games/"
+    searched_directories:
+      - "/usr/bin/gcc-ar-15.2"
+    found: "/usr/bin/gcc-ar-15"
+    search_context:
+      ENV{PATH}:
+        - "/snap/bin"
+        - "/home/runner/.local/bin"
+        - "/opt/pipx_bin"
+        - "/home/runner/.cargo/bin"
+        - "/home/runner/.config/composer/vendor/bin"
+        - "/usr/local/.ghcup/bin"
+        - "/home/runner/.dotnet/tools"
+        - "/usr/local/sbin"
+        - "/usr/local/bin"
+        - "/usr/sbin"
+        - "/usr/bin"
+        - "/sbin"
+        - "/bin"
+        - "/usr/games"
+        - "/usr/local/games"
+        - "/snap/bin"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/usr/local/share/cmake-4.5/Modules/Compiler/GNU-FindBinUtils.cmake:33 (find_program)"
+      - "/usr/local/share/cmake-4.5/Modules/CMakeDetermineCXXCompiler.cmake:208 (include)"
+      - "CMakeLists.txt:2 (project)"
+    mode: "program"
+    variable: "CMAKE_CXX_COMPILER_RANLIB"
+    description: "A wrapper around 'ranlib' adding the appropriate '--plugin' option for the GCC compiler"
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "gcc-ranlib-15.2"
+      - "gcc-ranlib-15"
+      - "gcc-ranlib15"
+      - "gcc-ranlib"
+    candidate_directories:
+      - "/usr/bin/"
+      - "/snap/bin/"
+      - "/home/runner/.local/bin/"
+      - "/opt/pipx_bin/"
+      - "/home/runner/.cargo/bin/"
+      - "/home/runner/.config/composer/vendor/bin/"
+      - "/usr/local/.ghcup/bin/"
+      - "/home/runner/.dotnet/tools/"
+      - "/usr/local/sbin/"
+      - "/usr/local/bin/"
+      - "/usr/sbin/"
+      - "/sbin/"
+      - "/bin/"
+      - "/usr/games/"
+      - "/usr/local/games/"
+    searched_directories:
+      - "/usr/bin/gcc-ranlib-15.2"
+    found: "/usr/bin/gcc-ranlib-15"
+    search_context:
+      ENV{PATH}:
+        - "/snap/bin"
+        - "/home/runner/.local/bin"
+        - "/opt/pipx_bin"
+        - "/home/runner/.cargo/bin"
+        - "/home/runner/.config/composer/vendor/bin"
+        - "/usr/local/.ghcup/bin"
+        - "/home/runner/.dotnet/tools"
+        - "/usr/local/sbin"
+        - "/usr/local/bin"
+        - "/usr/sbin"
+        - "/usr/bin"
+        - "/sbin"
+        - "/bin"
+        - "/usr/games"
+        - "/usr/local/games"
+        - "/snap/bin"
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/usr/local/share/cmake-4.5/Modules/CMakeDetermineCompilerABI.cmake:123 (try_compile)"
+      - "/usr/local/share/cmake-4.5/Modules/CMakeTestCXXCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "CMakeLists.txt:2 (project)"
+    checks:
+      - "Detecting CXX compiler ABI info"
+    directories:
+      source: "/home/runner/work/spi/spi/spi_poc/build/CMakeFiles/CMakeScratch/TryCompile-32P0Q9"
+      binary: "/home/runner/work/spi/spi/spi_poc/build/CMakeFiles/CMakeScratch/TryCompile-32P0Q9"
+    cmakeVariables:
+      CMAKE_CXX_FLAGS: ""
+      CMAKE_CXX_FLAGS_DEBUG: "-g"
+      CMAKE_CXX_SCAN_FOR_MODULES: "OFF"
+      CMAKE_CXX_STDLIB_MODULES_JSON: ""
+      CMAKE_EXE_LINKER_FLAGS: ""
+    buildResult:
+      variable: "CMAKE_CXX_ABI_COMPILED"
+      cached: false
+      stdout: |
+        Change Dir: '/home/runner/work/spi/spi/spi_poc/build/CMakeFiles/CMakeScratch/TryCompile-32P0Q9'
+        
+        Run Build Command(s): /usr/local/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_12aaf/fast
+        /usr/bin/gmake  -f CMakeFiles/cmTC_12aaf.dir/build.make CMakeFiles/cmTC_12aaf.dir/build
+        gmake[1]: Entering directory '/home/runner/work/spi/spi/spi_poc/build/CMakeFiles/CMakeScratch/TryCompile-32P0Q9'
+        Building CXX object CMakeFiles/cmTC_12aaf.dir/CMakeCXXCompilerABI.cpp.o
+        /usr/bin/c++   -v -o CMakeFiles/cmTC_12aaf.dir/CMakeCXXCompilerABI.cpp.o -c /usr/local/share/cmake-4.5/Modules/CMakeCXXCompilerABI.cpp
+        Using built-in specs.
+        COLLECT_GCC=/usr/bin/c++
+        OFFLOAD_TARGET_NAMES=nvptx-none:amdgcn-amdhsa
+        OFFLOAD_TARGET_DEFAULT=1
+        Target: x86_64-linux-gnu
+        Configured with: ../src/configure -v --with-pkgversion='Ubuntu 15.2.0-16ubuntu1' --with-bugurl=file:///usr/share/doc/gcc-15/README.Bugs --enable-languages=c,ada,c++,go,d,fortran,objc,obj-c++,m2,rust,cobol,algol68 --prefix=/usr --with-gcc-major-version-only --program-suffix=-15 --program-prefix=x86_64-linux-gnu- --enable-shared --enable-linker-build-id --libexecdir=/usr/libexec --without-included-gettext --enable-threads=posix --libdir=/usr/lib --enable-nls --enable-bootstrap --enable-clocale=gnu --enable-libstdcxx-debug --enable-libstdcxx-time=yes --with-default-libstdcxx-abi=new --enable-libstdcxx-backtrace --enable-gnu-unique-object --disable-vtable-verify --enable-plugin --enable-default-pie --with-system-zlib --enable-libphobos-checking=release --with-target-system-zlib=auto --enable-objc-gc=auto --enable-multiarch --disable-werror --enable-cet --with-arch-32=i686 --with-arch-64=x86-64-v3 --with-abi=m64 --with-multilib-list=m32,m64,mx32 --enable-multilib --with-tune=generic --enable-offload-targets=nvptx-none=/build/gcc-15-Ai7w5W/gcc-15-15.2.0/debian/tmp-nvptx/usr,amdgcn-amdhsa=/build/gcc-15-Ai7w5W/gcc-15-15.2.0/debian/tmp-gcn/usr --enable-offload-defaulted --without-cuda-driver --enable-checking=release --build=x86_64-linux-gnu --host=x86_64-linux-gnu --target=x86_64-linux-gnu --with-build-config=bootstrap-lto-lean --enable-link-serialization=2
+        Thread model: posix
+        Supported LTO compression algorithms: zlib zstd
+        gcc version 15.2.0 (Ubuntu 15.2.0-16ubuntu1) 
+        COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_12aaf.dir/CMakeCXXCompilerABI.cpp.o' '-c' '-shared-libgcc' '-mtune=generic' '-march=x86-64-v3' '-dumpdir' 'CMakeFiles/cmTC_12aaf.dir/'
+         /usr/libexec/gcc/x86_64-linux-gnu/15/cc1plus -quiet -v -imultiarch x86_64-linux-gnu -D_GNU_SOURCE /usr/local/share/cmake-4.5/Modules/CMakeCXXCompilerABI.cpp -quiet -dumpdir CMakeFiles/cmTC_12aaf.dir/ -dumpbase CMakeCXXCompilerABI.cpp.cpp -dumpbase-ext .cpp -mtune=generic -march=x86-64-v3 -version -fasynchronous-unwind-tables -fstack-protector-strong -Wformat -Wformat-security -fstack-clash-protection -fcf-protection -fzero-init-padding-bits=all -Wbidi-chars=any -o /tmp/ccojnuzQ.s
+        GNU C++17 (Ubuntu 15.2.0-16ubuntu1) version 15.2.0 (x86_64-linux-gnu)
+        	compiled by GNU C version 15.2.0, GMP version 6.3.0, MPFR version 4.2.2, MPC version 1.3.1, isl version isl-0.27-GMP
+        
+        GGC heuristics: --param ggc-min-expand=100 --param ggc-min-heapsize=131072
+        ignoring duplicate directory "/usr/include/x86_64-linux-gnu/c++/15"
+        ignoring nonexistent directory "/usr/local/include/x86_64-linux-gnu"
+        ignoring nonexistent directory "/usr/lib/gcc/x86_64-linux-gnu/15/include-fixed/x86_64-linux-gnu"
+        ignoring nonexistent directory "/usr/lib/gcc/x86_64-linux-gnu/15/include-fixed"
+        ignoring nonexistent directory "/usr/lib/gcc/x86_64-linux-gnu/15/../../../../x86_64-linux-gnu/include"
+        #include "..." search starts here:
+        #include <...> search starts here:
+         /usr/include/c++/15
+         /usr/include/x86_64-linux-gnu/c++/15
+         /usr/include/c++/15/backward
+         /usr/lib/gcc/x86_64-linux-gnu/15/include
+         /usr/local/include
+         /usr/include/x86_64-linux-gnu
+         /usr/include
+        End of search list.
+        Compiler executable checksum: bdbb7a7d0feb566b1dda8131161bceec
+        COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_12aaf.dir/CMakeCXXCompilerABI.cpp.o' '-c' '-shared-libgcc' '-mtune=generic' '-march=x86-64-v3' '-dumpdir' 'CMakeFiles/cmTC_12aaf.dir/'
+         /usr/bin/x86_64-linux-gnu-as -v --64 -o CMakeFiles/cmTC_12aaf.dir/CMakeCXXCompilerABI.cpp.o /tmp/ccojnuzQ.s
+        GNU assembler version 2.46 (x86_64-linux-gnu) using BFD version (GNU Binutils for Ubuntu) 2.46
+        COMPILER_PATH=/usr/libexec/gcc/x86_64-linux-gnu/15/:/usr/libexec/gcc/x86_64-linux-gnu/15/:/usr/libexec/gcc/x86_64-linux-gnu/:/usr/lib/gcc/x86_64-linux-gnu/15/:/usr/lib/gcc/x86_64-linux-gnu/
+        LIBRARY_PATH=/usr/lib/gcc/x86_64-linux-gnu/15/:/usr/lib/gcc/x86_64-linux-gnu/15/../../../x86_64-linux-gnu/:/usr/lib/gcc/x86_64-linux-gnu/15/../../../../lib/:/lib/x86_64-linux-gnu/:/lib/../lib/:/usr/lib/x86_64-linux-gnu/:/usr/lib/../lib/:/usr/lib/gcc/x86_64-linux-gnu/15/../../../:/lib/:/usr/lib/
+        COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_12aaf.dir/CMakeCXXCompilerABI.cpp.o' '-c' '-shared-libgcc' '-mtune=generic' '-march=x86-64-v3' '-dumpdir' 'CMakeFiles/cmTC_12aaf.dir/CMakeCXXCompilerABI.cpp.'
+        Linking CXX executable cmTC_12aaf
+        /usr/local/bin/cmake -E cmake_link_script CMakeFiles/cmTC_12aaf.dir/link.txt --verbose=1
+        Using built-in specs.
+        COLLECT_GCC=/usr/bin/c++
+        COLLECT_LTO_WRAPPER=/usr/libexec/gcc/x86_64-linux-gnu/15/lto-wrapper
+        OFFLOAD_TARGET_NAMES=nvptx-none:amdgcn-amdhsa
+        OFFLOAD_TARGET_DEFAULT=1
+        Target: x86_64-linux-gnu
+        Configured with: ../src/configure -v --with-pkgversion='Ubuntu 15.2.0-16ubuntu1' --with-bugurl=file:///usr/share/doc/gcc-15/README.Bugs --enable-languages=c,ada,c++,go,d,fortran,objc,obj-c++,m2,rust,cobol,algol68 --prefix=/usr --with-gcc-major-version-only --program-suffix=-15 --program-prefix=x86_64-linux-gnu- --enable-shared --enable-linker-build-id --libexecdir=/usr/libexec --without-included-gettext --enable-threads=posix --libdir=/usr/lib --enable-nls --enable-bootstrap --enable-clocale=gnu --enable-libstdcxx-debug --enable-libstdcxx-time=yes --with-default-libstdcxx-abi=new --enable-libstdcxx-backtrace --enable-gnu-unique-object --disable-vtable-verify --enable-plugin --enable-default-pie --with-system-zlib --enable-libphobos-checking=release --with-target-system-zlib=auto --enable-objc-gc=auto --enable-multiarch --disable-werror --enable-cet --with-arch-32=i686 --with-arch-64=x86-64-v3 --with-abi=m64 --with-multilib-list=m32,m64,mx32 --enable-multilib --with-tune=generic --enable-offload-targets=nvptx-none=/build/gcc-15-Ai7w5W/gcc-15-15.2.0/debian/tmp-nvptx/usr,amdgcn-amdhsa=/build/gcc-15-Ai7w5W/gcc-15-15.2.0/debian/tmp-gcn/usr --enable-offload-defaulted --without-cuda-driver --enable-checking=release --build=x86_64-linux-gnu --host=x86_64-linux-gnu --target=x86_64-linux-gnu --with-build-config=bootstrap-lto-lean --enable-link-serialization=2
+        Thread model: posix
+        Supported LTO compression algorithms: zlib zstd
+        gcc version 15.2.0 (Ubuntu 15.2.0-16ubuntu1) 
+        COMPILER_PATH=/usr/libexec/gcc/x86_64-linux-gnu/15/:/usr/libexec/gcc/x86_64-linux-gnu/15/:/usr/libexec/gcc/x86_64-linux-gnu/:/usr/lib/gcc/x86_64-linux-gnu/15/:/usr/lib/gcc/x86_64-linux-gnu/
+        LIBRARY_PATH=/usr/lib/gcc/x86_64-linux-gnu/15/:/usr/lib/gcc/x86_64-linux-gnu/15/../../../x86_64-linux-gnu/:/usr/lib/gcc/x86_64-linux-gnu/15/../../../../lib/:/lib/x86_64-linux-gnu/:/lib/../lib/:/usr/lib/x86_64-linux-gnu/:/usr/lib/../lib/:/usr/lib/gcc/x86_64-linux-gnu/15/../../../:/lib/:/usr/lib/
+        COLLECT_GCC_OPTIONS='-v' '-o' 'cmTC_12aaf' '-foffload-options=-l_GCC_stdc++' '-foffload-options=-l_GCC_m' '-shared-libgcc' '-mtune=generic' '-march=x86-64-v3' '-dumpdir' 'cmTC_12aaf.'
+         /usr/libexec/gcc/x86_64-linux-gnu/15/collect2 -plugin /usr/libexec/gcc/x86_64-linux-gnu/15/liblto_plugin.so -plugin-opt=/usr/libexec/gcc/x86_64-linux-gnu/15/lto-wrapper -plugin-opt=-fresolution=/tmp/ccptegWN.res -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lc -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc --build-id --eh-frame-hdr -m elf_x86_64 --hash-style=gnu --as-needed -dynamic-linker /lib64/ld-linux-x86-64.so.2 -pie -z now -z relro -o cmTC_12aaf /usr/lib/gcc/x86_64-linux-gnu/15/../../../x86_64-linux-gnu/Scrt1.o /usr/lib/gcc/x86_64-linux-gnu/15/../../../x86_64-linux-gnu/crti.o /usr/lib/gcc/x86_64-linux-gnu/15/crtbeginS.o -L/usr/lib/gcc/x86_64-linux-gnu/15 -L/usr/lib/gcc/x86_64-linux-gnu/15/../../../x86_64-linux-gnu -L/usr/lib/gcc/x86_64-linux-gnu/15/../../../../lib -L/lib/x86_64-linux-gnu -L/lib/../lib -L/usr/lib/x86_64-linux-gnu -L/usr/lib/../lib -L/usr/lib/gcc/x86_64-linux-gnu/15/../../.. -L/lib -L/usr/lib -v CMakeFiles/cmTC_12aaf.dir/CMakeCXXCompilerABI.cpp.o -lstdc++ -lm -lgcc_s -lgcc -lc -lgcc_s -lgcc /usr/lib/gcc/x86_64-linux-gnu/15/crtendS.o /usr/lib/gcc/x86_64-linux-gnu/15/../../../x86_64-linux-gnu/crtn.o
+        collect2 version 15.2.0
+        /usr/bin/ld -plugin /usr/libexec/gcc/x86_64-linux-gnu/15/liblto_plugin.so -plugin-opt=/usr/libexec/gcc/x86_64-linux-gnu/15/lto-wrapper -plugin-opt=-fresolution=/tmp/ccptegWN.res -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lc -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc --build-id --eh-frame-hdr -m elf_x86_64 --hash-style=gnu --as-needed -dynamic-linker /lib64/ld-linux-x86-64.so.2 -pie -z now -z relro -o cmTC_12aaf /usr/lib/gcc/x86_64-linux-gnu/15/../../../x86_64-linux-gnu/Scrt1.o /usr/lib/gcc/x86_64-linux-gnu/15/../../../x86_64-linux-gnu/crti.o /usr/lib/gcc/x86_64-linux-gnu/15/crtbeginS.o -L/usr/lib/gcc/x86_64-linux-gnu/15 -L/usr/lib/gcc/x86_64-linux-gnu/15/../../../x86_64-linux-gnu -L/usr/lib/gcc/x86_64-linux-gnu/15/../../../../lib -L/lib/x86_64-linux-gnu -L/lib/../lib -L/usr/lib/x86_64-linux-gnu -L/usr/lib/../lib -L/usr/lib/gcc/x86_64-linux-gnu/15/../../.. -L/lib -L/usr/lib -v CMakeFiles/cmTC_12aaf.dir/CMakeCXXCompilerABI.cpp.o -lstdc++ -lm -lgcc_s -lgcc -lc -lgcc_s -lgcc /usr/lib/gcc/x86_64-linux-gnu/15/crtendS.o /usr/lib/gcc/x86_64-linux-gnu/15/../../../x86_64-linux-gnu/crtn.o
+        GNU ld (GNU Binutils for Ubuntu) 2.46
+        COLLECT_GCC_OPTIONS='-v' '-o' 'cmTC_12aaf' '-foffload-options=-l_GCC_stdc++' '-foffload-options=-l_GCC_m' '-shared-libgcc' '-mtune=generic' '-march=x86-64-v3' '-dumpdir' 'cmTC_12aaf.'
+        /usr/bin/c++  -v -Wl,-v CMakeFiles/cmTC_12aaf.dir/CMakeCXXCompilerABI.cpp.o -o cmTC_12aaf
+        gmake[1]: Leaving directory '/home/runner/work/spi/spi/spi_poc/build/CMakeFiles/CMakeScratch/TryCompile-32P0Q9'
+        
+      exitCode: 0
+  -
+    kind: "message-v1"
+    backtrace:
+      - "/usr/local/share/cmake-4.5/Modules/CMakeDetermineCompilerABI.cmake:255 (message)"
+      - "/usr/local/share/cmake-4.5/Modules/CMakeTestCXXCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "CMakeLists.txt:2 (project)"
+    message: |
+      Parsed CXX implicit include dir info: rv=done
+        found start of include info
+        found start of implicit include info
+          add: [/usr/include/c++/15]
+          add: [/usr/include/x86_64-linux-gnu/c++/15]
+          add: [/usr/include/c++/15/backward]
+          add: [/usr/lib/gcc/x86_64-linux-gnu/15/include]
+          add: [/usr/local/include]
+          add: [/usr/include/x86_64-linux-gnu]
+          add: [/usr/include]
+        end of search list found
+        collapse include dir [/usr/include/c++/15] ==> [/usr/include/c++/15]
+        collapse include dir [/usr/include/x86_64-linux-gnu/c++/15] ==> [/usr/include/x86_64-linux-gnu/c++/15]
+        collapse include dir [/usr/include/c++/15/backward] ==> [/usr/include/c++/15/backward]
+        collapse include dir [/usr/lib/gcc/x86_64-linux-gnu/15/include] ==> [/usr/lib/gcc/x86_64-linux-gnu/15/include]
+        collapse include dir [/usr/local/include] ==> [/usr/local/include]
+        collapse include dir [/usr/include/x86_64-linux-gnu] ==> [/usr/include/x86_64-linux-gnu]
+        collapse include dir [/usr/include] ==> [/usr/include]
+        implicit include dirs: [/usr/include/c++/15;/usr/include/x86_64-linux-gnu/c++/15;/usr/include/c++/15/backward;/usr/lib/gcc/x86_64-linux-gnu/15/include;/usr/local/include;/usr/include/x86_64-linux-gnu;/usr/include]
+      
+      
+  -
+    kind: "message-v1"
+    backtrace:
+      - "/usr/local/share/cmake-4.5/Modules/CMakeDetermineCompilerABI.cmake:291 (message)"
+      - "/usr/local/share/cmake-4.5/Modules/CMakeTestCXXCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "CMakeLists.txt:2 (project)"
+    message: |
+      Parsed CXX implicit link information:
+        link line regex: [^( *|.*[/\\])(ld[0-9]*(|\\.[a-rt-z][a-z]*|\\.s[a-np-z][a-z]*|\\.so[a-z]+)|wild|CMAKE_LINK_STARTFILE-NOTFOUND|([^/\\]+-)?ld|collect2)[^/\\]*( |$)]
+        linker tool regex: [^[ 	]*(->|"|[0-9]+>[ 	-]*Build:[ 	0-9]+ ms[ 	]*)?[ 	]*(([^"]*[/\\])?(ld[0-9]*(|\\.[a-rt-z][a-z]*|\\.s[a-np-z][a-z]*|\\.so[a-z]+)|wild))("|,| |$)]
+        ignore line: [Change Dir: '/home/runner/work/spi/spi/spi_poc/build/CMakeFiles/CMakeScratch/TryCompile-32P0Q9']
+        ignore line: []
+        ignore line: [Run Build Command(s): /usr/local/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_12aaf/fast]
+        ignore line: [/usr/bin/gmake  -f CMakeFiles/cmTC_12aaf.dir/build.make CMakeFiles/cmTC_12aaf.dir/build]
+        ignore line: [gmake[1]: Entering directory '/home/runner/work/spi/spi/spi_poc/build/CMakeFiles/CMakeScratch/TryCompile-32P0Q9']
+        ignore line: [Building CXX object CMakeFiles/cmTC_12aaf.dir/CMakeCXXCompilerABI.cpp.o]
+        ignore line: [/usr/bin/c++   -v -o CMakeFiles/cmTC_12aaf.dir/CMakeCXXCompilerABI.cpp.o -c /usr/local/share/cmake-4.5/Modules/CMakeCXXCompilerABI.cpp]
+        ignore line: [Using built-in specs.]
+        ignore line: [COLLECT_GCC=/usr/bin/c++]
+        ignore line: [OFFLOAD_TARGET_NAMES=nvptx-none:amdgcn-amdhsa]
+        ignore line: [OFFLOAD_TARGET_DEFAULT=1]
+        ignore line: [Target: x86_64-linux-gnu]
+        ignore line: [Configured with: ../src/configure -v --with-pkgversion='Ubuntu 15.2.0-16ubuntu1' --with-bugurl=file:///usr/share/doc/gcc-15/README.Bugs --enable-languages=c ada c++ go d fortran objc obj-c++ m2 rust cobol algol68 --prefix=/usr --with-gcc-major-version-only --program-suffix=-15 --program-prefix=x86_64-linux-gnu- --enable-shared --enable-linker-build-id --libexecdir=/usr/libexec --without-included-gettext --enable-threads=posix --libdir=/usr/lib --enable-nls --enable-bootstrap --enable-clocale=gnu --enable-libstdcxx-debug --enable-libstdcxx-time=yes --with-default-libstdcxx-abi=new --enable-libstdcxx-backtrace --enable-gnu-unique-object --disable-vtable-verify --enable-plugin --enable-default-pie --with-system-zlib --enable-libphobos-checking=release --with-target-system-zlib=auto --enable-objc-gc=auto --enable-multiarch --disable-werror --enable-cet --with-arch-32=i686 --with-arch-64=x86-64-v3 --with-abi=m64 --with-multilib-list=m32 m64 mx32 --enable-multilib --with-tune=generic --enable-offload-targets=nvptx-none=/build/gcc-15-Ai7w5W/gcc-15-15.2.0/debian/tmp-nvptx/usr amdgcn-amdhsa=/build/gcc-15-Ai7w5W/gcc-15-15.2.0/debian/tmp-gcn/usr --enable-offload-defaulted --without-cuda-driver --enable-checking=release --build=x86_64-linux-gnu --host=x86_64-linux-gnu --target=x86_64-linux-gnu --with-build-config=bootstrap-lto-lean --enable-link-serialization=2]
+        ignore line: [Thread model: posix]
+        ignore line: [Supported LTO compression algorithms: zlib zstd]
+        ignore line: [gcc version 15.2.0 (Ubuntu 15.2.0-16ubuntu1) ]
+        ignore line: [COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_12aaf.dir/CMakeCXXCompilerABI.cpp.o' '-c' '-shared-libgcc' '-mtune=generic' '-march=x86-64-v3' '-dumpdir' 'CMakeFiles/cmTC_12aaf.dir/']
+        ignore line: [ /usr/libexec/gcc/x86_64-linux-gnu/15/cc1plus -quiet -v -imultiarch x86_64-linux-gnu -D_GNU_SOURCE /usr/local/share/cmake-4.5/Modules/CMakeCXXCompilerABI.cpp -quiet -dumpdir CMakeFiles/cmTC_12aaf.dir/ -dumpbase CMakeCXXCompilerABI.cpp.cpp -dumpbase-ext .cpp -mtune=generic -march=x86-64-v3 -version -fasynchronous-unwind-tables -fstack-protector-strong -Wformat -Wformat-security -fstack-clash-protection -fcf-protection -fzero-init-padding-bits=all -Wbidi-chars=any -o /tmp/ccojnuzQ.s]
+        ignore line: [GNU C++17 (Ubuntu 15.2.0-16ubuntu1) version 15.2.0 (x86_64-linux-gnu)]
+        ignore line: [	compiled by GNU C version 15.2.0  GMP version 6.3.0  MPFR version 4.2.2  MPC version 1.3.1  isl version isl-0.27-GMP]
+        ignore line: []
+        ignore line: [GGC heuristics: --param ggc-min-expand=100 --param ggc-min-heapsize=131072]
+        ignore line: [ignoring duplicate directory "/usr/include/x86_64-linux-gnu/c++/15"]
+        ignore line: [ignoring nonexistent directory "/usr/local/include/x86_64-linux-gnu"]
+        ignore line: [ignoring nonexistent directory "/usr/lib/gcc/x86_64-linux-gnu/15/include-fixed/x86_64-linux-gnu"]
+        ignore line: [ignoring nonexistent directory "/usr/lib/gcc/x86_64-linux-gnu/15/include-fixed"]
+        ignore line: [ignoring nonexistent directory "/usr/lib/gcc/x86_64-linux-gnu/15/../../../../x86_64-linux-gnu/include"]
+        ignore line: [#include "..." search starts here:]
+        ignore line: [#include <...> search starts here:]
+        ignore line: [ /usr/include/c++/15]
+        ignore line: [ /usr/include/x86_64-linux-gnu/c++/15]
+        ignore line: [ /usr/include/c++/15/backward]
+        ignore line: [ /usr/lib/gcc/x86_64-linux-gnu/15/include]
+        ignore line: [ /usr/local/include]
+        ignore line: [ /usr/include/x86_64-linux-gnu]
+        ignore line: [ /usr/include]
+        ignore line: [End of search list.]
+        ignore line: [Compiler executable checksum: bdbb7a7d0feb566b1dda8131161bceec]
+        ignore line: [COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_12aaf.dir/CMakeCXXCompilerABI.cpp.o' '-c' '-shared-libgcc' '-mtune=generic' '-march=x86-64-v3' '-dumpdir' 'CMakeFiles/cmTC_12aaf.dir/']
+        ignore line: [ /usr/bin/x86_64-linux-gnu-as -v --64 -o CMakeFiles/cmTC_12aaf.dir/CMakeCXXCompilerABI.cpp.o /tmp/ccojnuzQ.s]
+        ignore line: [GNU assembler version 2.46 (x86_64-linux-gnu) using BFD version (GNU Binutils for Ubuntu) 2.46]
+        ignore line: [COMPILER_PATH=/usr/libexec/gcc/x86_64-linux-gnu/15/:/usr/libexec/gcc/x86_64-linux-gnu/15/:/usr/libexec/gcc/x86_64-linux-gnu/:/usr/lib/gcc/x86_64-linux-gnu/15/:/usr/lib/gcc/x86_64-linux-gnu/]
+        ignore line: [LIBRARY_PATH=/usr/lib/gcc/x86_64-linux-gnu/15/:/usr/lib/gcc/x86_64-linux-gnu/15/../../../x86_64-linux-gnu/:/usr/lib/gcc/x86_64-linux-gnu/15/../../../../lib/:/lib/x86_64-linux-gnu/:/lib/../lib/:/usr/lib/x86_64-linux-gnu/:/usr/lib/../lib/:/usr/lib/gcc/x86_64-linux-gnu/15/../../../:/lib/:/usr/lib/]
+        ignore line: [COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_12aaf.dir/CMakeCXXCompilerABI.cpp.o' '-c' '-shared-libgcc' '-mtune=generic' '-march=x86-64-v3' '-dumpdir' 'CMakeFiles/cmTC_12aaf.dir/CMakeCXXCompilerABI.cpp.']
+        ignore line: [Linking CXX executable cmTC_12aaf]
+        ignore line: [/usr/local/bin/cmake -E cmake_link_script CMakeFiles/cmTC_12aaf.dir/link.txt --verbose=1]
+        ignore line: [Using built-in specs.]
+        ignore line: [COLLECT_GCC=/usr/bin/c++]
+        ignore line: [COLLECT_LTO_WRAPPER=/usr/libexec/gcc/x86_64-linux-gnu/15/lto-wrapper]
+        ignore line: [OFFLOAD_TARGET_NAMES=nvptx-none:amdgcn-amdhsa]
+        ignore line: [OFFLOAD_TARGET_DEFAULT=1]
+        ignore line: [Target: x86_64-linux-gnu]
+        ignore line: [Configured with: ../src/configure -v --with-pkgversion='Ubuntu 15.2.0-16ubuntu1' --with-bugurl=file:///usr/share/doc/gcc-15/README.Bugs --enable-languages=c ada c++ go d fortran objc obj-c++ m2 rust cobol algol68 --prefix=/usr --with-gcc-major-version-only --program-suffix=-15 --program-prefix=x86_64-linux-gnu- --enable-shared --enable-linker-build-id --libexecdir=/usr/libexec --without-included-gettext --enable-threads=posix --libdir=/usr/lib --enable-nls --enable-bootstrap --enable-clocale=gnu --enable-libstdcxx-debug --enable-libstdcxx-time=yes --with-default-libstdcxx-abi=new --enable-libstdcxx-backtrace --enable-gnu-unique-object --disable-vtable-verify --enable-plugin --enable-default-pie --with-system-zlib --enable-libphobos-checking=release --with-target-system-zlib=auto --enable-objc-gc=auto --enable-multiarch --disable-werror --enable-cet --with-arch-32=i686 --with-arch-64=x86-64-v3 --with-abi=m64 --with-multilib-list=m32 m64 mx32 --enable-multilib --with-tune=generic --enable-offload-targets=nvptx-none=/build/gcc-15-Ai7w5W/gcc-15-15.2.0/debian/tmp-nvptx/usr amdgcn-amdhsa=/build/gcc-15-Ai7w5W/gcc-15-15.2.0/debian/tmp-gcn/usr --enable-offload-defaulted --without-cuda-driver --enable-checking=release --build=x86_64-linux-gnu --host=x86_64-linux-gnu --target=x86_64-linux-gnu --with-build-config=bootstrap-lto-lean --enable-link-serialization=2]
+        ignore line: [Thread model: posix]
+        ignore line: [Supported LTO compression algorithms: zlib zstd]
+        ignore line: [gcc version 15.2.0 (Ubuntu 15.2.0-16ubuntu1) ]
+        ignore line: [COMPILER_PATH=/usr/libexec/gcc/x86_64-linux-gnu/15/:/usr/libexec/gcc/x86_64-linux-gnu/15/:/usr/libexec/gcc/x86_64-linux-gnu/:/usr/lib/gcc/x86_64-linux-gnu/15/:/usr/lib/gcc/x86_64-linux-gnu/]
+        ignore line: [LIBRARY_PATH=/usr/lib/gcc/x86_64-linux-gnu/15/:/usr/lib/gcc/x86_64-linux-gnu/15/../../../x86_64-linux-gnu/:/usr/lib/gcc/x86_64-linux-gnu/15/../../../../lib/:/lib/x86_64-linux-gnu/:/lib/../lib/:/usr/lib/x86_64-linux-gnu/:/usr/lib/../lib/:/usr/lib/gcc/x86_64-linux-gnu/15/../../../:/lib/:/usr/lib/]
+        ignore line: [COLLECT_GCC_OPTIONS='-v' '-o' 'cmTC_12aaf' '-foffload-options=-l_GCC_stdc++' '-foffload-options=-l_GCC_m' '-shared-libgcc' '-mtune=generic' '-march=x86-64-v3' '-dumpdir' 'cmTC_12aaf.']
+        link line: [ /usr/libexec/gcc/x86_64-linux-gnu/15/collect2 -plugin /usr/libexec/gcc/x86_64-linux-gnu/15/liblto_plugin.so -plugin-opt=/usr/libexec/gcc/x86_64-linux-gnu/15/lto-wrapper -plugin-opt=-fresolution=/tmp/ccptegWN.res -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lc -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc --build-id --eh-frame-hdr -m elf_x86_64 --hash-style=gnu --as-needed -dynamic-linker /lib64/ld-linux-x86-64.so.2 -pie -z now -z relro -o cmTC_12aaf /usr/lib/gcc/x86_64-linux-gnu/15/../../../x86_64-linux-gnu/Scrt1.o /usr/lib/gcc/x86_64-linux-gnu/15/../../../x86_64-linux-gnu/crti.o /usr/lib/gcc/x86_64-linux-gnu/15/crtbeginS.o -L/usr/lib/gcc/x86_64-linux-gnu/15 -L/usr/lib/gcc/x86_64-linux-gnu/15/../../../x86_64-linux-gnu -L/usr/lib/gcc/x86_64-linux-gnu/15/../../../../lib -L/lib/x86_64-linux-gnu -L/lib/../lib -L/usr/lib/x86_64-linux-gnu -L/usr/lib/../lib -L/usr/lib/gcc/x86_64-linux-gnu/15/../../.. -L/lib -L/usr/lib -v CMakeFiles/cmTC_12aaf.dir/CMakeCXXCompilerABI.cpp.o -lstdc++ -lm -lgcc_s -lgcc -lc -lgcc_s -lgcc /usr/lib/gcc/x86_64-linux-gnu/15/crtendS.o /usr/lib/gcc/x86_64-linux-gnu/15/../../../x86_64-linux-gnu/crtn.o]
+          arg [/usr/libexec/gcc/x86_64-linux-gnu/15/collect2] ==> ignore
+          arg [-plugin] ==> ignore, skip following value
+          arg [/usr/libexec/gcc/x86_64-linux-gnu/15/liblto_plugin.so] ==> skip value of -plugin
+          arg [-plugin-opt=/usr/libexec/gcc/x86_64-linux-gnu/15/lto-wrapper] ==> ignore
+          arg [-plugin-opt=-fresolution=/tmp/ccptegWN.res] ==> ignore
+          arg [-plugin-opt=-pass-through=-lgcc_s] ==> ignore
+          arg [-plugin-opt=-pass-through=-lgcc] ==> ignore
+          arg [-plugin-opt=-pass-through=-lc] ==> ignore
+          arg [-plugin-opt=-pass-through=-lgcc_s] ==> ignore
+          arg [-plugin-opt=-pass-through=-lgcc] ==> ignore
+          arg [--build-id] ==> ignore
+          arg [--eh-frame-hdr] ==> ignore
+          arg [-m] ==> ignore
+          arg [elf_x86_64] ==> ignore
+          arg [--hash-style=gnu] ==> ignore
+          arg [--as-needed] ==> ignore
+          arg [-dynamic-linker] ==> ignore, skip following value
+          arg [/lib64/ld-linux-x86-64.so.2] ==> skip value of -dynamic-linker
+          arg [-pie] ==> ignore
+          arg [-znow] ==> ignore
+          arg [-zrelro] ==> ignore
+          arg [-o] ==> ignore, skip following value
+          arg [cmTC_12aaf] ==> skip value of -o
+          arg [/usr/lib/gcc/x86_64-linux-gnu/15/../../../x86_64-linux-gnu/Scrt1.o] ==> obj [/usr/lib/gcc/x86_64-linux-gnu/15/../../../x86_64-linux-gnu/Scrt1.o]
+          arg [/usr/lib/gcc/x86_64-linux-gnu/15/../../../x86_64-linux-gnu/crti.o] ==> obj [/usr/lib/gcc/x86_64-linux-gnu/15/../../../x86_64-linux-gnu/crti.o]
+          arg [/usr/lib/gcc/x86_64-linux-gnu/15/crtbeginS.o] ==> obj [/usr/lib/gcc/x86_64-linux-gnu/15/crtbeginS.o]
+          arg [-L/usr/lib/gcc/x86_64-linux-gnu/15] ==> dir [/usr/lib/gcc/x86_64-linux-gnu/15]
+          arg [-L/usr/lib/gcc/x86_64-linux-gnu/15/../../../x86_64-linux-gnu] ==> dir [/usr/lib/gcc/x86_64-linux-gnu/15/../../../x86_64-linux-gnu]
+          arg [-L/usr/lib/gcc/x86_64-linux-gnu/15/../../../../lib] ==> dir [/usr/lib/gcc/x86_64-linux-gnu/15/../../../../lib]
+          arg [-L/lib/x86_64-linux-gnu] ==> dir [/lib/x86_64-linux-gnu]
+          arg [-L/lib/../lib] ==> dir [/lib/../lib]
+          arg [-L/usr/lib/x86_64-linux-gnu] ==> dir [/usr/lib/x86_64-linux-gnu]
+          arg [-L/usr/lib/../lib] ==> dir [/usr/lib/../lib]
+          arg [-L/usr/lib/gcc/x86_64-linux-gnu/15/../../..] ==> dir [/usr/lib/gcc/x86_64-linux-gnu/15/../../..]
+          arg [-L/lib] ==> dir [/lib]
+          arg [-L/usr/lib] ==> dir [/usr/lib]
+          arg [-v] ==> ignore
+          arg [CMakeFiles/cmTC_12aaf.dir/CMakeCXXCompilerABI.cpp.o] ==> ignore
+          arg [-lstdc++] ==> lib [stdc++]
+          arg [-lm] ==> lib [m]
+          arg [-lgcc_s] ==> lib [gcc_s]
+          arg [-lgcc] ==> lib [gcc]
+          arg [-lc] ==> lib [c]
+          arg [-lgcc_s] ==> lib [gcc_s]
+          arg [-lgcc] ==> lib [gcc]
+          arg [/usr/lib/gcc/x86_64-linux-gnu/15/crtendS.o] ==> obj [/usr/lib/gcc/x86_64-linux-gnu/15/crtendS.o]
+          arg [/usr/lib/gcc/x86_64-linux-gnu/15/../../../x86_64-linux-gnu/crtn.o] ==> obj [/usr/lib/gcc/x86_64-linux-gnu/15/../../../x86_64-linux-gnu/crtn.o]
+        ignore line: [collect2 version 15.2.0]
+        link line: [/usr/bin/ld -plugin /usr/libexec/gcc/x86_64-linux-gnu/15/liblto_plugin.so -plugin-opt=/usr/libexec/gcc/x86_64-linux-gnu/15/lto-wrapper -plugin-opt=-fresolution=/tmp/ccptegWN.res -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lc -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc --build-id --eh-frame-hdr -m elf_x86_64 --hash-style=gnu --as-needed -dynamic-linker /lib64/ld-linux-x86-64.so.2 -pie -z now -z relro -o cmTC_12aaf /usr/lib/gcc/x86_64-linux-gnu/15/../../../x86_64-linux-gnu/Scrt1.o /usr/lib/gcc/x86_64-linux-gnu/15/../../../x86_64-linux-gnu/crti.o /usr/lib/gcc/x86_64-linux-gnu/15/crtbeginS.o -L/usr/lib/gcc/x86_64-linux-gnu/15 -L/usr/lib/gcc/x86_64-linux-gnu/15/../../../x86_64-linux-gnu -L/usr/lib/gcc/x86_64-linux-gnu/15/../../../../lib -L/lib/x86_64-linux-gnu -L/lib/../lib -L/usr/lib/x86_64-linux-gnu -L/usr/lib/../lib -L/usr/lib/gcc/x86_64-linux-gnu/15/../../.. -L/lib -L/usr/lib -v CMakeFiles/cmTC_12aaf.dir/CMakeCXXCompilerABI.cpp.o -lstdc++ -lm -lgcc_s -lgcc -lc -lgcc_s -lgcc /usr/lib/gcc/x86_64-linux-gnu/15/crtendS.o /usr/lib/gcc/x86_64-linux-gnu/15/../../../x86_64-linux-gnu/crtn.o] ==> linker [/usr/bin/ld]
+        link line: [/usr/bin/ld -plugin /usr/libexec/gcc/x86_64-linux-gnu/15/liblto_plugin.so -plugin-opt=/usr/libexec/gcc/x86_64-linux-gnu/15/lto-wrapper -plugin-opt=-fresolution=/tmp/ccptegWN.res -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lc -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc --build-id --eh-frame-hdr -m elf_x86_64 --hash-style=gnu --as-needed -dynamic-linker /lib64/ld-linux-x86-64.so.2 -pie -z now -z relro -o cmTC_12aaf /usr/lib/gcc/x86_64-linux-gnu/15/../../../x86_64-linux-gnu/Scrt1.o /usr/lib/gcc/x86_64-linux-gnu/15/../../../x86_64-linux-gnu/crti.o /usr/lib/gcc/x86_64-linux-gnu/15/crtbeginS.o -L/usr/lib/gcc/x86_64-linux-gnu/15 -L/usr/lib/gcc/x86_64-linux-gnu/15/../../../x86_64-linux-gnu -L/usr/lib/gcc/x86_64-linux-gnu/15/../../../../lib -L/lib/x86_64-linux-gnu -L/lib/../lib -L/usr/lib/x86_64-linux-gnu -L/usr/lib/../lib -L/usr/lib/gcc/x86_64-linux-gnu/15/../../.. -L/lib -L/usr/lib -v CMakeFiles/cmTC_12aaf.dir/CMakeCXXCompilerABI.cpp.o -lstdc++ -lm -lgcc_s -lgcc -lc -lgcc_s -lgcc /usr/lib/gcc/x86_64-linux-gnu/15/crtendS.o /usr/lib/gcc/x86_64-linux-gnu/15/../../../x86_64-linux-gnu/crtn.o] ==> linker architecture flags [-m;elf_x86_64]
+        ignore line: [/usr/bin/ld -plugin /usr/libexec/gcc/x86_64-linux-gnu/15/liblto_plugin.so -plugin-opt=/usr/libexec/gcc/x86_64-linux-gnu/15/lto-wrapper -plugin-opt=-fresolution=/tmp/ccptegWN.res -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lc -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc --build-id --eh-frame-hdr -m elf_x86_64 --hash-style=gnu --as-needed -dynamic-linker /lib64/ld-linux-x86-64.so.2 -pie -z now -z relro -o cmTC_12aaf /usr/lib/gcc/x86_64-linux-gnu/15/../../../x86_64-linux-gnu/Scrt1.o /usr/lib/gcc/x86_64-linux-gnu/15/../../../x86_64-linux-gnu/crti.o /usr/lib/gcc/x86_64-linux-gnu/15/crtbeginS.o -L/usr/lib/gcc/x86_64-linux-gnu/15 -L/usr/lib/gcc/x86_64-linux-gnu/15/../../../x86_64-linux-gnu -L/usr/lib/gcc/x86_64-linux-gnu/15/../../../../lib -L/lib/x86_64-linux-gnu -L/lib/../lib -L/usr/lib/x86_64-linux-gnu -L/usr/lib/../lib -L/usr/lib/gcc/x86_64-linux-gnu/15/../../.. -L/lib -L/usr/lib -v CMakeFiles/cmTC_12aaf.dir/CMakeCXXCompilerABI.cpp.o -lstdc++ -lm -lgcc_s -lgcc -lc -lgcc_s -lgcc /usr/lib/gcc/x86_64-linux-gnu/15/crtendS.o /usr/lib/gcc/x86_64-linux-gnu/15/../../../x86_64-linux-gnu/crtn.o]
+        linker tool for 'CXX': /usr/bin/ld -m;elf_x86_64
+        collapse obj [/usr/lib/gcc/x86_64-linux-gnu/15/../../../x86_64-linux-gnu/Scrt1.o] ==> [/usr/lib/x86_64-linux-gnu/Scrt1.o]
+        collapse obj [/usr/lib/gcc/x86_64-linux-gnu/15/../../../x86_64-linux-gnu/crti.o] ==> [/usr/lib/x86_64-linux-gnu/crti.o]
+        collapse obj [/usr/lib/gcc/x86_64-linux-gnu/15/../../../x86_64-linux-gnu/crtn.o] ==> [/usr/lib/x86_64-linux-gnu/crtn.o]
+        collapse library dir [/usr/lib/gcc/x86_64-linux-gnu/15] ==> [/usr/lib/gcc/x86_64-linux-gnu/15]
+        collapse library dir [/usr/lib/gcc/x86_64-linux-gnu/15/../../../x86_64-linux-gnu] ==> [/usr/lib/x86_64-linux-gnu]
+        collapse library dir [/usr/lib/gcc/x86_64-linux-gnu/15/../../../../lib] ==> [/usr/lib]
+        collapse library dir [/lib/x86_64-linux-gnu] ==> [/lib/x86_64-linux-gnu]
+        collapse library dir [/lib/../lib] ==> [/lib]
+        collapse library dir [/usr/lib/x86_64-linux-gnu] ==> [/usr/lib/x86_64-linux-gnu]
+        collapse library dir [/usr/lib/../lib] ==> [/usr/lib]
+        collapse library dir [/usr/lib/gcc/x86_64-linux-gnu/15/../../..] ==> [/usr/lib]
+        collapse library dir [/lib] ==> [/lib]
+        collapse library dir [/usr/lib] ==> [/usr/lib]
+        implicit libs: [stdc++;m;gcc_s;gcc;c;gcc_s;gcc]
+        implicit objs: [/usr/lib/x86_64-linux-gnu/Scrt1.o;/usr/lib/x86_64-linux-gnu/crti.o;/usr/lib/gcc/x86_64-linux-gnu/15/crtbeginS.o;/usr/lib/gcc/x86_64-linux-gnu/15/crtendS.o;/usr/lib/x86_64-linux-gnu/crtn.o]
+        implicit dirs: [/usr/lib/gcc/x86_64-linux-gnu/15;/usr/lib/x86_64-linux-gnu;/usr/lib;/lib/x86_64-linux-gnu;/lib]
+        implicit fwks: []
+      
+      
+  -
+    kind: "message-v1"
+    backtrace:
+      - "/usr/local/share/cmake-4.5/Modules/Internal/CMakeDetermineLinkerId.cmake:41 (message)"
+      - "/usr/local/share/cmake-4.5/Modules/CMakeDetermineCompilerABI.cmake:337 (cmake_determine_linker_id)"
+      - "/usr/local/share/cmake-4.5/Modules/CMakeTestCXXCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "CMakeLists.txt:2 (project)"
+    message: |
+      Running the CXX compiler's linker: "/usr/bin/ld" "-v"
+      GNU ld (GNU Binutils for Ubuntu) 2.46
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/usr/local/share/cmake-4.5/Modules/FindGit.cmake:111 (find_program)"
+      - "/usr/local/share/cmake-4.5/Modules/FetchContent.cmake:1889 (find_package)"
+      - "/usr/local/share/cmake-4.5/Modules/FetchContent.cmake:1622 (__FetchContent_populateSubbuild)"
+      - "/usr/local/share/cmake-4.5/Modules/FetchContent.cmake:2160:EVAL:2 (__FetchContent_doPopulation)"
+      - "/usr/local/share/cmake-4.5/Modules/FetchContent.cmake:2160 (cmake_language)"
+      - "/usr/local/share/cmake-4.5/Modules/FetchContent.cmake:2401 (__FetchContent_Populate)"
+      - "CMakeLists.txt:12 (FetchContent_MakeAvailable)"
+    mode: "program"
+    variable: "GIT_EXECUTABLE"
+    description: "Git command line client"
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: true
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "git"
+    candidate_directories:
+      - "/snap/bin/"
+      - "/home/runner/.local/bin/"
+      - "/opt/pipx_bin/"
+      - "/home/runner/.cargo/bin/"
+      - "/home/runner/.config/composer/vendor/bin/"
+      - "/usr/local/.ghcup/bin/"
+      - "/home/runner/.dotnet/tools/"
+      - "/usr/local/sbin/"
+      - "/usr/local/bin/"
+      - "/usr/sbin/"
+      - "/usr/bin/"
+      - "/sbin/"
+      - "/bin/"
+      - "/usr/games/"
+      - "/usr/local/games/"
+      - "/usr/local/bin/"
+      - "/usr/local/sbin/"
+      - "/usr/local/"
+      - "/usr/bin/"
+      - "/usr/sbin/"
+      - "/usr/"
+      - "/bin/"
+      - "/sbin/"
+      - "/usr/X11R6/bin/"
+      - "/usr/X11R6/sbin/"
+      - "/usr/X11R6/"
+      - "/usr/pkg/bin/"
+      - "/usr/pkg/sbin/"
+      - "/usr/pkg/"
+      - "/opt/bin/"
+      - "/opt/sbin/"
+      - "/opt/"
+    searched_directories:
+      - "/snap/bin/git"
+      - "/home/runner/.local/bin/git"
+      - "/opt/pipx_bin/git"
+      - "/home/runner/.cargo/bin/git"
+      - "/home/runner/.config/composer/vendor/bin/git"
+      - "/usr/local/.ghcup/bin/git"
+      - "/home/runner/.dotnet/tools/git"
+      - "/usr/local/sbin/git"
+      - "/usr/local/bin/git"
+      - "/usr/sbin/git"
+    found: "/usr/bin/git"
+    search_context:
+      ENV{PATH}:
+        - "/snap/bin"
+        - "/home/runner/.local/bin"
+        - "/opt/pipx_bin"
+        - "/home/runner/.cargo/bin"
+        - "/home/runner/.config/composer/vendor/bin"
+        - "/usr/local/.ghcup/bin"
+        - "/home/runner/.dotnet/tools"
+        - "/usr/local/sbin"
+        - "/usr/local/bin"
+        - "/usr/sbin"
+        - "/usr/bin"
+        - "/sbin"
+        - "/bin"
+        - "/usr/games"
+        - "/usr/local/games"
+        - "/snap/bin"
+      CMAKE_INSTALL_PREFIX: "/usr/local"
+      CMAKE_SYSTEM_PREFIX_PATH:
+        - "/usr/local"
+        - "/usr"
+        - "/"
+        - "/usr/local"
+        - "/usr/local"
+        - "/usr/X11R6"
+        - "/usr/pkg"
+        - "/opt"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/usr/local/share/cmake-4.5/Modules/CMakeDetermineCompiler.cmake:54 (find_program)"
+      - "/usr/local/share/cmake-4.5/Modules/CMakeDetermineCCompiler.cmake:64 (_cmake_find_compiler)"
+      - "build/_deps/googletest-src/CMakeLists.txt:6 (project)"
+    mode: "program"
+    variable: "CMAKE_C_COMPILER"
+    description: "C compiler"
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: true
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "cc"
+      - "gcc"
+      - "cl"
+      - "bcc"
+      - "xlc"
+      - "icx"
+      - "clang"
+      - "dpclang"
+    candidate_directories:
+      - "/usr/bin/"
+    found: "/usr/bin/cc"
+    search_context:
+      ENV{PATH}:
+        - "/snap/bin"
+        - "/home/runner/.local/bin"
+        - "/opt/pipx_bin"
+        - "/home/runner/.cargo/bin"
+        - "/home/runner/.config/composer/vendor/bin"
+        - "/usr/local/.ghcup/bin"
+        - "/home/runner/.dotnet/tools"
+        - "/usr/local/sbin"
+        - "/usr/local/bin"
+        - "/usr/sbin"
+        - "/usr/bin"
+        - "/sbin"
+        - "/bin"
+        - "/usr/games"
+        - "/usr/local/games"
+        - "/snap/bin"
+      CMAKE_INSTALL_PREFIX: "/usr/local"
+      CMAKE_SYSTEM_PREFIX_PATH:
+        - "/usr/local"
+        - "/usr"
+        - "/"
+        - "/usr/local"
+        - "/usr/local"
+        - "/usr/X11R6"
+        - "/usr/pkg"
+        - "/opt"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/usr/local/share/cmake-4.5/Modules/CMakeDetermineCompilerId.cmake:541 (find_file)"
+      - "/usr/local/share/cmake-4.5/Modules/CMakeDetermineCompilerId.cmake:583 (CMAKE_DETERMINE_COMPILER_ID_WRITE)"
+      - "/usr/local/share/cmake-4.5/Modules/CMakeDetermineCompilerId.cmake:8 (CMAKE_DETERMINE_COMPILER_ID_BUILD)"
+      - "/usr/local/share/cmake-4.5/Modules/CMakeDetermineCompilerId.cmake:64 (__determine_compiler_id_test)"
+      - "/usr/local/share/cmake-4.5/Modules/CMakeDetermineCCompiler.cmake:122 (CMAKE_DETERMINE_COMPILER_ID)"
+      - "build/_deps/googletest-src/CMakeLists.txt:6 (project)"
+    mode: "file"
+    variable: "src_in"
+    description: "Path to a file."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: true
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "CMakeCCompilerId.c.in"
+    candidate_directories:
+      - "/usr/local/share/cmake-4.5/Modules/"
+    found: "/usr/local/share/cmake-4.5/Modules/CMakeCCompilerId.c.in"
+    search_context:
+      ENV{PATH}:
+        - "/snap/bin"
+        - "/home/runner/.local/bin"
+        - "/opt/pipx_bin"
+        - "/home/runner/.cargo/bin"
+        - "/home/runner/.config/composer/vendor/bin"
+        - "/usr/local/.ghcup/bin"
+        - "/home/runner/.dotnet/tools"
+        - "/usr/local/sbin"
+        - "/usr/local/bin"
+        - "/usr/sbin"
+        - "/usr/bin"
+        - "/sbin"
+        - "/bin"
+        - "/usr/games"
+        - "/usr/local/games"
+        - "/snap/bin"
+      CMAKE_INSTALL_PREFIX: "/usr/local"
+      CMAKE_SYSTEM_PREFIX_PATH:
+        - "/usr/local"
+        - "/usr"
+        - "/"
+        - "/usr/local"
+        - "/usr/local"
+        - "/usr/X11R6"
+        - "/usr/pkg"
+        - "/opt"
+      CMAKE_SYSTEM_INCLUDE_PATH:
+        - "/usr/include/X11"
+  -
+    kind: "message-v1"
+    backtrace:
+      - "/usr/local/share/cmake-4.5/Modules/CMakeDetermineCompilerId.cmake:17 (message)"
+      - "/usr/local/share/cmake-4.5/Modules/CMakeDetermineCompilerId.cmake:64 (__determine_compiler_id_test)"
+      - "/usr/local/share/cmake-4.5/Modules/CMakeDetermineCCompiler.cmake:122 (CMAKE_DETERMINE_COMPILER_ID)"
+      - "build/_deps/googletest-src/CMakeLists.txt:6 (project)"
+    message: |
+      Compiling the C compiler identification source file "CMakeCCompilerId.c" succeeded.
+      Compiler: /usr/bin/cc 
+      Build flags: 
+      Id flags:  
+      
+      The output was:
+      0
+      
+      
+      Compilation of the C compiler identification source "CMakeCCompilerId.c" produced "a.out"
+      
+      The C compiler identification is GNU, found in:
+        /home/runner/work/spi/spi/spi_poc/build/CMakeFiles/4.5.1/CompilerIdC/a.out
+      
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/usr/local/share/cmake-4.5/Modules/Compiler/GNU-FindBinUtils.cmake:18 (find_program)"
+      - "/usr/local/share/cmake-4.5/Modules/CMakeDetermineCCompiler.cmake:202 (include)"
+      - "build/_deps/googletest-src/CMakeLists.txt:6 (project)"
+    mode: "program"
+    variable: "CMAKE_C_COMPILER_AR"
+    description: "A wrapper around 'ar' adding the appropriate '--plugin' option for the GCC compiler"
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "gcc-ar-15.2"
+      - "gcc-ar-15"
+      - "gcc-ar15"
+      - "gcc-ar"
+    candidate_directories:
+      - "/usr/bin/"
+      - "/snap/bin/"
+      - "/home/runner/.local/bin/"
+      - "/opt/pipx_bin/"
+      - "/home/runner/.cargo/bin/"
+      - "/home/runner/.config/composer/vendor/bin/"
+      - "/usr/local/.ghcup/bin/"
+      - "/home/runner/.dotnet/tools/"
+      - "/usr/local/sbin/"
+      - "/usr/local/bin/"
+      - "/usr/sbin/"
+      - "/sbin/"
+      - "/bin/"
+      - "/usr/games/"
+      - "/usr/local/games/"
+      - "/usr/local/bin/"
+      - "/usr/local/sbin/"
+      - "/usr/local/"
+      - "/usr/bin/"
+      - "/usr/sbin/"
+      - "/usr/"
+      - "/bin/"
+      - "/sbin/"
+      - "/usr/X11R6/bin/"
+      - "/usr/X11R6/sbin/"
+      - "/usr/X11R6/"
+      - "/usr/pkg/bin/"
+      - "/usr/pkg/sbin/"
+      - "/usr/pkg/"
+      - "/opt/bin/"
+      - "/opt/sbin/"
+      - "/opt/"
+    searched_directories:
+      - "/usr/bin/gcc-ar-15.2"
+    found: "/usr/bin/gcc-ar-15"
+    search_context:
+      ENV{PATH}:
+        - "/snap/bin"
+        - "/home/runner/.local/bin"
+        - "/opt/pipx_bin"
+        - "/home/runner/.cargo/bin"
+        - "/home/runner/.config/composer/vendor/bin"
+        - "/usr/local/.ghcup/bin"
+        - "/home/runner/.dotnet/tools"
+        - "/usr/local/sbin"
+        - "/usr/local/bin"
+        - "/usr/sbin"
+        - "/usr/bin"
+        - "/sbin"
+        - "/bin"
+        - "/usr/games"
+        - "/usr/local/games"
+        - "/snap/bin"
+      CMAKE_INSTALL_PREFIX: "/usr/local"
+      CMAKE_SYSTEM_PREFIX_PATH:
+        - "/usr/local"
+        - "/usr"
+        - "/"
+        - "/usr/local"
+        - "/usr/local"
+        - "/usr/X11R6"
+        - "/usr/pkg"
+        - "/opt"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/usr/local/share/cmake-4.5/Modules/Compiler/GNU-FindBinUtils.cmake:33 (find_program)"
+      - "/usr/local/share/cmake-4.5/Modules/CMakeDetermineCCompiler.cmake:202 (include)"
+      - "build/_deps/googletest-src/CMakeLists.txt:6 (project)"
+    mode: "program"
+    variable: "CMAKE_C_COMPILER_RANLIB"
+    description: "A wrapper around 'ranlib' adding the appropriate '--plugin' option for the GCC compiler"
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "gcc-ranlib-15.2"
+      - "gcc-ranlib-15"
+      - "gcc-ranlib15"
+      - "gcc-ranlib"
+    candidate_directories:
+      - "/usr/bin/"
+      - "/snap/bin/"
+      - "/home/runner/.local/bin/"
+      - "/opt/pipx_bin/"
+      - "/home/runner/.cargo/bin/"
+      - "/home/runner/.config/composer/vendor/bin/"
+      - "/usr/local/.ghcup/bin/"
+      - "/home/runner/.dotnet/tools/"
+      - "/usr/local/sbin/"
+      - "/usr/local/bin/"
+      - "/usr/sbin/"
+      - "/sbin/"
+      - "/bin/"
+      - "/usr/games/"
+      - "/usr/local/games/"
+      - "/usr/local/bin/"
+      - "/usr/local/sbin/"
+      - "/usr/local/"
+      - "/usr/bin/"
+      - "/usr/sbin/"
+      - "/usr/"
+      - "/bin/"
+      - "/sbin/"
+      - "/usr/X11R6/bin/"
+      - "/usr/X11R6/sbin/"
+      - "/usr/X11R6/"
+      - "/usr/pkg/bin/"
+      - "/usr/pkg/sbin/"
+      - "/usr/pkg/"
+      - "/opt/bin/"
+      - "/opt/sbin/"
+      - "/opt/"
+    searched_directories:
+      - "/usr/bin/gcc-ranlib-15.2"
+    found: "/usr/bin/gcc-ranlib-15"
+    search_context:
+      ENV{PATH}:
+        - "/snap/bin"
+        - "/home/runner/.local/bin"
+        - "/opt/pipx_bin"
+        - "/home/runner/.cargo/bin"
+        - "/home/runner/.config/composer/vendor/bin"
+        - "/usr/local/.ghcup/bin"
+        - "/home/runner/.dotnet/tools"
+        - "/usr/local/sbin"
+        - "/usr/local/bin"
+        - "/usr/sbin"
+        - "/usr/bin"
+        - "/sbin"
+        - "/bin"
+        - "/usr/games"
+        - "/usr/local/games"
+        - "/snap/bin"
+      CMAKE_INSTALL_PREFIX: "/usr/local"
+      CMAKE_SYSTEM_PREFIX_PATH:
+        - "/usr/local"
+        - "/usr"
+        - "/"
+        - "/usr/local"
+        - "/usr/local"
+        - "/usr/X11R6"
+        - "/usr/pkg"
+        - "/opt"
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/usr/local/share/cmake-4.5/Modules/CMakeDetermineCompilerABI.cmake:123 (try_compile)"
+      - "/usr/local/share/cmake-4.5/Modules/CMakeTestCCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "build/_deps/googletest-src/CMakeLists.txt:6 (project)"
+    checks:
+      - "Detecting C compiler ABI info"
+    directories:
+      source: "/home/runner/work/spi/spi/spi_poc/build/CMakeFiles/CMakeScratch/TryCompile-jIoEsn"
+      binary: "/home/runner/work/spi/spi/spi_poc/build/CMakeFiles/CMakeScratch/TryCompile-jIoEsn"
+    cmakeVariables:
+      CMAKE_CXX_STDLIB_MODULES_JSON: ""
+      CMAKE_C_FLAGS: ""
+      CMAKE_C_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: ""
+    buildResult:
+      variable: "CMAKE_C_ABI_COMPILED"
+      cached: false
+      stdout: |
+        Change Dir: '/home/runner/work/spi/spi/spi_poc/build/CMakeFiles/CMakeScratch/TryCompile-jIoEsn'
+        
+        Run Build Command(s): /usr/local/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_92f05/fast
+        /usr/bin/gmake  -f CMakeFiles/cmTC_92f05.dir/build.make CMakeFiles/cmTC_92f05.dir/build
+        gmake[1]: Entering directory '/home/runner/work/spi/spi/spi_poc/build/CMakeFiles/CMakeScratch/TryCompile-jIoEsn'
+        Building C object CMakeFiles/cmTC_92f05.dir/CMakeCCompilerABI.c.o
+        /usr/bin/cc   -v -o CMakeFiles/cmTC_92f05.dir/CMakeCCompilerABI.c.o -c /usr/local/share/cmake-4.5/Modules/CMakeCCompilerABI.c
+        Using built-in specs.
+        COLLECT_GCC=/usr/bin/cc
+        OFFLOAD_TARGET_NAMES=nvptx-none:amdgcn-amdhsa
+        OFFLOAD_TARGET_DEFAULT=1
+        Target: x86_64-linux-gnu
+        Configured with: ../src/configure -v --with-pkgversion='Ubuntu 15.2.0-16ubuntu1' --with-bugurl=file:///usr/share/doc/gcc-15/README.Bugs --enable-languages=c,ada,c++,go,d,fortran,objc,obj-c++,m2,rust,cobol,algol68 --prefix=/usr --with-gcc-major-version-only --program-suffix=-15 --program-prefix=x86_64-linux-gnu- --enable-shared --enable-linker-build-id --libexecdir=/usr/libexec --without-included-gettext --enable-threads=posix --libdir=/usr/lib --enable-nls --enable-bootstrap --enable-clocale=gnu --enable-libstdcxx-debug --enable-libstdcxx-time=yes --with-default-libstdcxx-abi=new --enable-libstdcxx-backtrace --enable-gnu-unique-object --disable-vtable-verify --enable-plugin --enable-default-pie --with-system-zlib --enable-libphobos-checking=release --with-target-system-zlib=auto --enable-objc-gc=auto --enable-multiarch --disable-werror --enable-cet --with-arch-32=i686 --with-arch-64=x86-64-v3 --with-abi=m64 --with-multilib-list=m32,m64,mx32 --enable-multilib --with-tune=generic --enable-offload-targets=nvptx-none=/build/gcc-15-Ai7w5W/gcc-15-15.2.0/debian/tmp-nvptx/usr,amdgcn-amdhsa=/build/gcc-15-Ai7w5W/gcc-15-15.2.0/debian/tmp-gcn/usr --enable-offload-defaulted --without-cuda-driver --enable-checking=release --build=x86_64-linux-gnu --host=x86_64-linux-gnu --target=x86_64-linux-gnu --with-build-config=bootstrap-lto-lean --enable-link-serialization=2
+        Thread model: posix
+        Supported LTO compression algorithms: zlib zstd
+        gcc version 15.2.0 (Ubuntu 15.2.0-16ubuntu1) 
+        COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_92f05.dir/CMakeCCompilerABI.c.o' '-c' '-mtune=generic' '-march=x86-64-v3' '-dumpdir' 'CMakeFiles/cmTC_92f05.dir/'
+         /usr/libexec/gcc/x86_64-linux-gnu/15/cc1 -quiet -v -imultiarch x86_64-linux-gnu /usr/local/share/cmake-4.5/Modules/CMakeCCompilerABI.c -quiet -dumpdir CMakeFiles/cmTC_92f05.dir/ -dumpbase CMakeCCompilerABI.c.c -dumpbase-ext .c -mtune=generic -march=x86-64-v3 -version -fasynchronous-unwind-tables -fstack-protector-strong -Wformat -Wformat-security -fstack-clash-protection -fcf-protection -fzero-init-padding-bits=all -Wbidi-chars=any -o /tmp/ccNb197z.s
+        GNU C23 (Ubuntu 15.2.0-16ubuntu1) version 15.2.0 (x86_64-linux-gnu)
+        	compiled by GNU C version 15.2.0, GMP version 6.3.0, MPFR version 4.2.2, MPC version 1.3.1, isl version isl-0.27-GMP
+        
+        GGC heuristics: --param ggc-min-expand=100 --param ggc-min-heapsize=131072
+        ignoring nonexistent directory "/usr/local/include/x86_64-linux-gnu"
+        ignoring nonexistent directory "/usr/lib/gcc/x86_64-linux-gnu/15/include-fixed/x86_64-linux-gnu"
+        ignoring nonexistent directory "/usr/lib/gcc/x86_64-linux-gnu/15/include-fixed"
+        ignoring nonexistent directory "/usr/lib/gcc/x86_64-linux-gnu/15/../../../../x86_64-linux-gnu/include"
+        #include "..." search starts here:
+        #include <...> search starts here:
+         /usr/lib/gcc/x86_64-linux-gnu/15/include
+         /usr/local/include
+         /usr/include/x86_64-linux-gnu
+         /usr/include
+        End of search list.
+        Compiler executable checksum: 3ba2fcd39540312b0b7a35da7f5ec80c
+        COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_92f05.dir/CMakeCCompilerABI.c.o' '-c' '-mtune=generic' '-march=x86-64-v3' '-dumpdir' 'CMakeFiles/cmTC_92f05.dir/'
+         /usr/bin/x86_64-linux-gnu-as -v --64 -o CMakeFiles/cmTC_92f05.dir/CMakeCCompilerABI.c.o /tmp/ccNb197z.s
+        GNU assembler version 2.46 (x86_64-linux-gnu) using BFD version (GNU Binutils for Ubuntu) 2.46
+        COMPILER_PATH=/usr/libexec/gcc/x86_64-linux-gnu/15/:/usr/libexec/gcc/x86_64-linux-gnu/15/:/usr/libexec/gcc/x86_64-linux-gnu/:/usr/lib/gcc/x86_64-linux-gnu/15/:/usr/lib/gcc/x86_64-linux-gnu/
+        LIBRARY_PATH=/usr/lib/gcc/x86_64-linux-gnu/15/:/usr/lib/gcc/x86_64-linux-gnu/15/../../../x86_64-linux-gnu/:/usr/lib/gcc/x86_64-linux-gnu/15/../../../../lib/:/lib/x86_64-linux-gnu/:/lib/../lib/:/usr/lib/x86_64-linux-gnu/:/usr/lib/../lib/:/usr/lib/gcc/x86_64-linux-gnu/15/../../../:/lib/:/usr/lib/
+        COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_92f05.dir/CMakeCCompilerABI.c.o' '-c' '-mtune=generic' '-march=x86-64-v3' '-dumpdir' 'CMakeFiles/cmTC_92f05.dir/CMakeCCompilerABI.c.'
+        Linking C executable cmTC_92f05
+        /usr/local/bin/cmake -E cmake_link_script CMakeFiles/cmTC_92f05.dir/link.txt --verbose=1
+        Using built-in specs.
+        COLLECT_GCC=/usr/bin/cc
+        COLLECT_LTO_WRAPPER=/usr/libexec/gcc/x86_64-linux-gnu/15/lto-wrapper
+        OFFLOAD_TARGET_NAMES=nvptx-none:amdgcn-amdhsa
+        OFFLOAD_TARGET_DEFAULT=1
+        Target: x86_64-linux-gnu
+        Configured with: ../src/configure -v --with-pkgversion='Ubuntu 15.2.0-16ubuntu1' --with-bugurl=file:///usr/share/doc/gcc-15/README.Bugs --enable-languages=c,ada,c++,go,d,fortran,objc,obj-c++,m2,rust,cobol,algol68 --prefix=/usr --with-gcc-major-version-only --program-suffix=-15 --program-prefix=x86_64-linux-gnu- --enable-shared --enable-linker-build-id --libexecdir=/usr/libexec --without-included-gettext --enable-threads=posix --libdir=/usr/lib --enable-nls --enable-bootstrap --enable-clocale=gnu --enable-libstdcxx-debug --enable-libstdcxx-time=yes --with-default-libstdcxx-abi=new --enable-libstdcxx-backtrace --enable-gnu-unique-object --disable-vtable-verify --enable-plugin --enable-default-pie --with-system-zlib --enable-libphobos-checking=release --with-target-system-zlib=auto --enable-objc-gc=auto --enable-multiarch --disable-werror --enable-cet --with-arch-32=i686 --with-arch-64=x86-64-v3 --with-abi=m64 --with-multilib-list=m32,m64,mx32 --enable-multilib --with-tune=generic --enable-offload-targets=nvptx-none=/build/gcc-15-Ai7w5W/gcc-15-15.2.0/debian/tmp-nvptx/usr,amdgcn-amdhsa=/build/gcc-15-Ai7w5W/gcc-15-15.2.0/debian/tmp-gcn/usr --enable-offload-defaulted --without-cuda-driver --enable-checking=release --build=x86_64-linux-gnu --host=x86_64-linux-gnu --target=x86_64-linux-gnu --with-build-config=bootstrap-lto-lean --enable-link-serialization=2
+        Thread model: posix
+        Supported LTO compression algorithms: zlib zstd
+        gcc version 15.2.0 (Ubuntu 15.2.0-16ubuntu1) 
+        COMPILER_PATH=/usr/libexec/gcc/x86_64-linux-gnu/15/:/usr/libexec/gcc/x86_64-linux-gnu/15/:/usr/libexec/gcc/x86_64-linux-gnu/:/usr/lib/gcc/x86_64-linux-gnu/15/:/usr/lib/gcc/x86_64-linux-gnu/
+        LIBRARY_PATH=/usr/lib/gcc/x86_64-linux-gnu/15/:/usr/lib/gcc/x86_64-linux-gnu/15/../../../x86_64-linux-gnu/:/usr/lib/gcc/x86_64-linux-gnu/15/../../../../lib/:/lib/x86_64-linux-gnu/:/lib/../lib/:/usr/lib/x86_64-linux-gnu/:/usr/lib/../lib/:/usr/lib/gcc/x86_64-linux-gnu/15/../../../:/lib/:/usr/lib/
+        COLLECT_GCC_OPTIONS='-v' '-o' 'cmTC_92f05' '-mtune=generic' '-march=x86-64-v3' '-dumpdir' 'cmTC_92f05.'
+         /usr/libexec/gcc/x86_64-linux-gnu/15/collect2 -plugin /usr/libexec/gcc/x86_64-linux-gnu/15/liblto_plugin.so -plugin-opt=/usr/libexec/gcc/x86_64-linux-gnu/15/lto-wrapper -plugin-opt=-fresolution=/tmp/cc79aZH4.res -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lc -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lgcc_s --build-id --eh-frame-hdr -m elf_x86_64 --hash-style=gnu --as-needed -dynamic-linker /lib64/ld-linux-x86-64.so.2 -pie -z now -z relro -o cmTC_92f05 /usr/lib/gcc/x86_64-linux-gnu/15/../../../x86_64-linux-gnu/Scrt1.o /usr/lib/gcc/x86_64-linux-gnu/15/../../../x86_64-linux-gnu/crti.o /usr/lib/gcc/x86_64-linux-gnu/15/crtbeginS.o -L/usr/lib/gcc/x86_64-linux-gnu/15 -L/usr/lib/gcc/x86_64-linux-gnu/15/../../../x86_64-linux-gnu -L/usr/lib/gcc/x86_64-linux-gnu/15/../../../../lib -L/lib/x86_64-linux-gnu -L/lib/../lib -L/usr/lib/x86_64-linux-gnu -L/usr/lib/../lib -L/usr/lib/gcc/x86_64-linux-gnu/15/../../.. -L/lib -L/usr/lib -v CMakeFiles/cmTC_92f05.dir/CMakeCCompilerABI.c.o -lgcc --push-state --as-needed -lgcc_s --pop-state -lc -lgcc --push-state --as-needed -lgcc_s --pop-state /usr/lib/gcc/x86_64-linux-gnu/15/crtendS.o /usr/lib/gcc/x86_64-linux-gnu/15/../../../x86_64-linux-gnu/crtn.o
+        collect2 version 15.2.0
+        /usr/bin/ld -plugin /usr/libexec/gcc/x86_64-linux-gnu/15/liblto_plugin.so -plugin-opt=/usr/libexec/gcc/x86_64-linux-gnu/15/lto-wrapper -plugin-opt=-fresolution=/tmp/cc79aZH4.res -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lc -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lgcc_s --build-id --eh-frame-hdr -m elf_x86_64 --hash-style=gnu --as-needed -dynamic-linker /lib64/ld-linux-x86-64.so.2 -pie -z now -z relro -o cmTC_92f05 /usr/lib/gcc/x86_64-linux-gnu/15/../../../x86_64-linux-gnu/Scrt1.o /usr/lib/gcc/x86_64-linux-gnu/15/../../../x86_64-linux-gnu/crti.o /usr/lib/gcc/x86_64-linux-gnu/15/crtbeginS.o -L/usr/lib/gcc/x86_64-linux-gnu/15 -L/usr/lib/gcc/x86_64-linux-gnu/15/../../../x86_64-linux-gnu -L/usr/lib/gcc/x86_64-linux-gnu/15/../../../../lib -L/lib/x86_64-linux-gnu -L/lib/../lib -L/usr/lib/x86_64-linux-gnu -L/usr/lib/../lib -L/usr/lib/gcc/x86_64-linux-gnu/15/../../.. -L/lib -L/usr/lib -v CMakeFiles/cmTC_92f05.dir/CMakeCCompilerABI.c.o -lgcc --push-state --as-needed -lgcc_s --pop-state -lc -lgcc --push-state --as-needed -lgcc_s --pop-state /usr/lib/gcc/x86_64-linux-gnu/15/crtendS.o /usr/lib/gcc/x86_64-linux-gnu/15/../../../x86_64-linux-gnu/crtn.o
+        GNU ld (GNU Binutils for Ubuntu) 2.46
+        COLLECT_GCC_OPTIONS='-v' '-o' 'cmTC_92f05' '-mtune=generic' '-march=x86-64-v3' '-dumpdir' 'cmTC_92f05.'
+        /usr/bin/cc  -v -Wl,-v CMakeFiles/cmTC_92f05.dir/CMakeCCompilerABI.c.o -o cmTC_92f05
+        gmake[1]: Leaving directory '/home/runner/work/spi/spi/spi_poc/build/CMakeFiles/CMakeScratch/TryCompile-jIoEsn'
+        
+      exitCode: 0
+  -
+    kind: "message-v1"
+    backtrace:
+      - "/usr/local/share/cmake-4.5/Modules/CMakeDetermineCompilerABI.cmake:255 (message)"
+      - "/usr/local/share/cmake-4.5/Modules/CMakeTestCCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "build/_deps/googletest-src/CMakeLists.txt:6 (project)"
+    message: |
+      Parsed C implicit include dir info: rv=done
+        found start of include info
+        found start of implicit include info
+          add: [/usr/lib/gcc/x86_64-linux-gnu/15/include]
+          add: [/usr/local/include]
+          add: [/usr/include/x86_64-linux-gnu]
+          add: [/usr/include]
+        end of search list found
+        collapse include dir [/usr/lib/gcc/x86_64-linux-gnu/15/include] ==> [/usr/lib/gcc/x86_64-linux-gnu/15/include]
+        collapse include dir [/usr/local/include] ==> [/usr/local/include]
+        collapse include dir [/usr/include/x86_64-linux-gnu] ==> [/usr/include/x86_64-linux-gnu]
+        collapse include dir [/usr/include] ==> [/usr/include]
+        implicit include dirs: [/usr/lib/gcc/x86_64-linux-gnu/15/include;/usr/local/include;/usr/include/x86_64-linux-gnu;/usr/include]
+      
+      
+  -
+    kind: "message-v1"
+    backtrace:
+      - "/usr/local/share/cmake-4.5/Modules/CMakeDetermineCompilerABI.cmake:291 (message)"
+      - "/usr/local/share/cmake-4.5/Modules/CMakeTestCCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "build/_deps/googletest-src/CMakeLists.txt:6 (project)"
+    message: |
+      Parsed C implicit link information:
+        link line regex: [^( *|.*[/\\])(ld[0-9]*(|\\.[a-rt-z][a-z]*|\\.s[a-np-z][a-z]*|\\.so[a-z]+)|wild|CMAKE_LINK_STARTFILE-NOTFOUND|([^/\\]+-)?ld|collect2)[^/\\]*( |$)]
+        linker tool regex: [^[ 	]*(->|"|[0-9]+>[ 	-]*Build:[ 	0-9]+ ms[ 	]*)?[ 	]*(([^"]*[/\\])?(ld[0-9]*(|\\.[a-rt-z][a-z]*|\\.s[a-np-z][a-z]*|\\.so[a-z]+)|wild))("|,| |$)]
+        ignore line: [Change Dir: '/home/runner/work/spi/spi/spi_poc/build/CMakeFiles/CMakeScratch/TryCompile-jIoEsn']
+        ignore line: []
+        ignore line: [Run Build Command(s): /usr/local/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_92f05/fast]
+        ignore line: [/usr/bin/gmake  -f CMakeFiles/cmTC_92f05.dir/build.make CMakeFiles/cmTC_92f05.dir/build]
+        ignore line: [gmake[1]: Entering directory '/home/runner/work/spi/spi/spi_poc/build/CMakeFiles/CMakeScratch/TryCompile-jIoEsn']
+        ignore line: [Building C object CMakeFiles/cmTC_92f05.dir/CMakeCCompilerABI.c.o]
+        ignore line: [/usr/bin/cc   -v -o CMakeFiles/cmTC_92f05.dir/CMakeCCompilerABI.c.o -c /usr/local/share/cmake-4.5/Modules/CMakeCCompilerABI.c]
+        ignore line: [Using built-in specs.]
+        ignore line: [COLLECT_GCC=/usr/bin/cc]
+        ignore line: [OFFLOAD_TARGET_NAMES=nvptx-none:amdgcn-amdhsa]
+        ignore line: [OFFLOAD_TARGET_DEFAULT=1]
+        ignore line: [Target: x86_64-linux-gnu]
+        ignore line: [Configured with: ../src/configure -v --with-pkgversion='Ubuntu 15.2.0-16ubuntu1' --with-bugurl=file:///usr/share/doc/gcc-15/README.Bugs --enable-languages=c ada c++ go d fortran objc obj-c++ m2 rust cobol algol68 --prefix=/usr --with-gcc-major-version-only --program-suffix=-15 --program-prefix=x86_64-linux-gnu- --enable-shared --enable-linker-build-id --libexecdir=/usr/libexec --without-included-gettext --enable-threads=posix --libdir=/usr/lib --enable-nls --enable-bootstrap --enable-clocale=gnu --enable-libstdcxx-debug --enable-libstdcxx-time=yes --with-default-libstdcxx-abi=new --enable-libstdcxx-backtrace --enable-gnu-unique-object --disable-vtable-verify --enable-plugin --enable-default-pie --with-system-zlib --enable-libphobos-checking=release --with-target-system-zlib=auto --enable-objc-gc=auto --enable-multiarch --disable-werror --enable-cet --with-arch-32=i686 --with-arch-64=x86-64-v3 --with-abi=m64 --with-multilib-list=m32 m64 mx32 --enable-multilib --with-tune=generic --enable-offload-targets=nvptx-none=/build/gcc-15-Ai7w5W/gcc-15-15.2.0/debian/tmp-nvptx/usr amdgcn-amdhsa=/build/gcc-15-Ai7w5W/gcc-15-15.2.0/debian/tmp-gcn/usr --enable-offload-defaulted --without-cuda-driver --enable-checking=release --build=x86_64-linux-gnu --host=x86_64-linux-gnu --target=x86_64-linux-gnu --with-build-config=bootstrap-lto-lean --enable-link-serialization=2]
+        ignore line: [Thread model: posix]
+        ignore line: [Supported LTO compression algorithms: zlib zstd]
+        ignore line: [gcc version 15.2.0 (Ubuntu 15.2.0-16ubuntu1) ]
+        ignore line: [COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_92f05.dir/CMakeCCompilerABI.c.o' '-c' '-mtune=generic' '-march=x86-64-v3' '-dumpdir' 'CMakeFiles/cmTC_92f05.dir/']
+        ignore line: [ /usr/libexec/gcc/x86_64-linux-gnu/15/cc1 -quiet -v -imultiarch x86_64-linux-gnu /usr/local/share/cmake-4.5/Modules/CMakeCCompilerABI.c -quiet -dumpdir CMakeFiles/cmTC_92f05.dir/ -dumpbase CMakeCCompilerABI.c.c -dumpbase-ext .c -mtune=generic -march=x86-64-v3 -version -fasynchronous-unwind-tables -fstack-protector-strong -Wformat -Wformat-security -fstack-clash-protection -fcf-protection -fzero-init-padding-bits=all -Wbidi-chars=any -o /tmp/ccNb197z.s]
+        ignore line: [GNU C23 (Ubuntu 15.2.0-16ubuntu1) version 15.2.0 (x86_64-linux-gnu)]
+        ignore line: [	compiled by GNU C version 15.2.0  GMP version 6.3.0  MPFR version 4.2.2  MPC version 1.3.1  isl version isl-0.27-GMP]
+        ignore line: []
+        ignore line: [GGC heuristics: --param ggc-min-expand=100 --param ggc-min-heapsize=131072]
+        ignore line: [ignoring nonexistent directory "/usr/local/include/x86_64-linux-gnu"]
+        ignore line: [ignoring nonexistent directory "/usr/lib/gcc/x86_64-linux-gnu/15/include-fixed/x86_64-linux-gnu"]
+        ignore line: [ignoring nonexistent directory "/usr/lib/gcc/x86_64-linux-gnu/15/include-fixed"]
+        ignore line: [ignoring nonexistent directory "/usr/lib/gcc/x86_64-linux-gnu/15/../../../../x86_64-linux-gnu/include"]
+        ignore line: [#include "..." search starts here:]
+        ignore line: [#include <...> search starts here:]
+        ignore line: [ /usr/lib/gcc/x86_64-linux-gnu/15/include]
+        ignore line: [ /usr/local/include]
+        ignore line: [ /usr/include/x86_64-linux-gnu]
+        ignore line: [ /usr/include]
+        ignore line: [End of search list.]
+        ignore line: [Compiler executable checksum: 3ba2fcd39540312b0b7a35da7f5ec80c]
+        ignore line: [COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_92f05.dir/CMakeCCompilerABI.c.o' '-c' '-mtune=generic' '-march=x86-64-v3' '-dumpdir' 'CMakeFiles/cmTC_92f05.dir/']
+        ignore line: [ /usr/bin/x86_64-linux-gnu-as -v --64 -o CMakeFiles/cmTC_92f05.dir/CMakeCCompilerABI.c.o /tmp/ccNb197z.s]
+        ignore line: [GNU assembler version 2.46 (x86_64-linux-gnu) using BFD version (GNU Binutils for Ubuntu) 2.46]
+        ignore line: [COMPILER_PATH=/usr/libexec/gcc/x86_64-linux-gnu/15/:/usr/libexec/gcc/x86_64-linux-gnu/15/:/usr/libexec/gcc/x86_64-linux-gnu/:/usr/lib/gcc/x86_64-linux-gnu/15/:/usr/lib/gcc/x86_64-linux-gnu/]
+        ignore line: [LIBRARY_PATH=/usr/lib/gcc/x86_64-linux-gnu/15/:/usr/lib/gcc/x86_64-linux-gnu/15/../../../x86_64-linux-gnu/:/usr/lib/gcc/x86_64-linux-gnu/15/../../../../lib/:/lib/x86_64-linux-gnu/:/lib/../lib/:/usr/lib/x86_64-linux-gnu/:/usr/lib/../lib/:/usr/lib/gcc/x86_64-linux-gnu/15/../../../:/lib/:/usr/lib/]
+        ignore line: [COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_92f05.dir/CMakeCCompilerABI.c.o' '-c' '-mtune=generic' '-march=x86-64-v3' '-dumpdir' 'CMakeFiles/cmTC_92f05.dir/CMakeCCompilerABI.c.']
+        ignore line: [Linking C executable cmTC_92f05]
+        ignore line: [/usr/local/bin/cmake -E cmake_link_script CMakeFiles/cmTC_92f05.dir/link.txt --verbose=1]
+        ignore line: [Using built-in specs.]
+        ignore line: [COLLECT_GCC=/usr/bin/cc]
+        ignore line: [COLLECT_LTO_WRAPPER=/usr/libexec/gcc/x86_64-linux-gnu/15/lto-wrapper]
+        ignore line: [OFFLOAD_TARGET_NAMES=nvptx-none:amdgcn-amdhsa]
+        ignore line: [OFFLOAD_TARGET_DEFAULT=1]
+        ignore line: [Target: x86_64-linux-gnu]
+        ignore line: [Configured with: ../src/configure -v --with-pkgversion='Ubuntu 15.2.0-16ubuntu1' --with-bugurl=file:///usr/share/doc/gcc-15/README.Bugs --enable-languages=c ada c++ go d fortran objc obj-c++ m2 rust cobol algol68 --prefix=/usr --with-gcc-major-version-only --program-suffix=-15 --program-prefix=x86_64-linux-gnu- --enable-shared --enable-linker-build-id --libexecdir=/usr/libexec --without-included-gettext --enable-threads=posix --libdir=/usr/lib --enable-nls --enable-bootstrap --enable-clocale=gnu --enable-libstdcxx-debug --enable-libstdcxx-time=yes --with-default-libstdcxx-abi=new --enable-libstdcxx-backtrace --enable-gnu-unique-object --disable-vtable-verify --enable-plugin --enable-default-pie --with-system-zlib --enable-libphobos-checking=release --with-target-system-zlib=auto --enable-objc-gc=auto --enable-multiarch --disable-werror --enable-cet --with-arch-32=i686 --with-arch-64=x86-64-v3 --with-abi=m64 --with-multilib-list=m32 m64 mx32 --enable-multilib --with-tune=generic --enable-offload-targets=nvptx-none=/build/gcc-15-Ai7w5W/gcc-15-15.2.0/debian/tmp-nvptx/usr amdgcn-amdhsa=/build/gcc-15-Ai7w5W/gcc-15-15.2.0/debian/tmp-gcn/usr --enable-offload-defaulted --without-cuda-driver --enable-checking=release --build=x86_64-linux-gnu --host=x86_64-linux-gnu --target=x86_64-linux-gnu --with-build-config=bootstrap-lto-lean --enable-link-serialization=2]
+        ignore line: [Thread model: posix]
+        ignore line: [Supported LTO compression algorithms: zlib zstd]
+        ignore line: [gcc version 15.2.0 (Ubuntu 15.2.0-16ubuntu1) ]
+        ignore line: [COMPILER_PATH=/usr/libexec/gcc/x86_64-linux-gnu/15/:/usr/libexec/gcc/x86_64-linux-gnu/15/:/usr/libexec/gcc/x86_64-linux-gnu/:/usr/lib/gcc/x86_64-linux-gnu/15/:/usr/lib/gcc/x86_64-linux-gnu/]
+        ignore line: [LIBRARY_PATH=/usr/lib/gcc/x86_64-linux-gnu/15/:/usr/lib/gcc/x86_64-linux-gnu/15/../../../x86_64-linux-gnu/:/usr/lib/gcc/x86_64-linux-gnu/15/../../../../lib/:/lib/x86_64-linux-gnu/:/lib/../lib/:/usr/lib/x86_64-linux-gnu/:/usr/lib/../lib/:/usr/lib/gcc/x86_64-linux-gnu/15/../../../:/lib/:/usr/lib/]
+        ignore line: [COLLECT_GCC_OPTIONS='-v' '-o' 'cmTC_92f05' '-mtune=generic' '-march=x86-64-v3' '-dumpdir' 'cmTC_92f05.']
+        link line: [ /usr/libexec/gcc/x86_64-linux-gnu/15/collect2 -plugin /usr/libexec/gcc/x86_64-linux-gnu/15/liblto_plugin.so -plugin-opt=/usr/libexec/gcc/x86_64-linux-gnu/15/lto-wrapper -plugin-opt=-fresolution=/tmp/cc79aZH4.res -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lc -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lgcc_s --build-id --eh-frame-hdr -m elf_x86_64 --hash-style=gnu --as-needed -dynamic-linker /lib64/ld-linux-x86-64.so.2 -pie -z now -z relro -o cmTC_92f05 /usr/lib/gcc/x86_64-linux-gnu/15/../../../x86_64-linux-gnu/Scrt1.o /usr/lib/gcc/x86_64-linux-gnu/15/../../../x86_64-linux-gnu/crti.o /usr/lib/gcc/x86_64-linux-gnu/15/crtbeginS.o -L/usr/lib/gcc/x86_64-linux-gnu/15 -L/usr/lib/gcc/x86_64-linux-gnu/15/../../../x86_64-linux-gnu -L/usr/lib/gcc/x86_64-linux-gnu/15/../../../../lib -L/lib/x86_64-linux-gnu -L/lib/../lib -L/usr/lib/x86_64-linux-gnu -L/usr/lib/../lib -L/usr/lib/gcc/x86_64-linux-gnu/15/../../.. -L/lib -L/usr/lib -v CMakeFiles/cmTC_92f05.dir/CMakeCCompilerABI.c.o -lgcc --push-state --as-needed -lgcc_s --pop-state -lc -lgcc --push-state --as-needed -lgcc_s --pop-state /usr/lib/gcc/x86_64-linux-gnu/15/crtendS.o /usr/lib/gcc/x86_64-linux-gnu/15/../../../x86_64-linux-gnu/crtn.o]
+          arg [/usr/libexec/gcc/x86_64-linux-gnu/15/collect2] ==> ignore
+          arg [-plugin] ==> ignore, skip following value
+          arg [/usr/libexec/gcc/x86_64-linux-gnu/15/liblto_plugin.so] ==> skip value of -plugin
+          arg [-plugin-opt=/usr/libexec/gcc/x86_64-linux-gnu/15/lto-wrapper] ==> ignore
+          arg [-plugin-opt=-fresolution=/tmp/cc79aZH4.res] ==> ignore
+          arg [-plugin-opt=-pass-through=-lgcc] ==> ignore
+          arg [-plugin-opt=-pass-through=-lgcc_s] ==> ignore
+          arg [-plugin-opt=-pass-through=-lc] ==> ignore
+          arg [-plugin-opt=-pass-through=-lgcc] ==> ignore
+          arg [-plugin-opt=-pass-through=-lgcc_s] ==> ignore
+          arg [--build-id] ==> ignore
+          arg [--eh-frame-hdr] ==> ignore
+          arg [-m] ==> ignore
+          arg [elf_x86_64] ==> ignore
+          arg [--hash-style=gnu] ==> ignore
+          arg [--as-needed] ==> ignore
+          arg [-dynamic-linker] ==> ignore, skip following value
+          arg [/lib64/ld-linux-x86-64.so.2] ==> skip value of -dynamic-linker
+          arg [-pie] ==> ignore
+          arg [-znow] ==> ignore
+          arg [-zrelro] ==> ignore
+          arg [-o] ==> ignore, skip following value
+          arg [cmTC_92f05] ==> skip value of -o
+          arg [/usr/lib/gcc/x86_64-linux-gnu/15/../../../x86_64-linux-gnu/Scrt1.o] ==> obj [/usr/lib/gcc/x86_64-linux-gnu/15/../../../x86_64-linux-gnu/Scrt1.o]
+          arg [/usr/lib/gcc/x86_64-linux-gnu/15/../../../x86_64-linux-gnu/crti.o] ==> obj [/usr/lib/gcc/x86_64-linux-gnu/15/../../../x86_64-linux-gnu/crti.o]
+          arg [/usr/lib/gcc/x86_64-linux-gnu/15/crtbeginS.o] ==> obj [/usr/lib/gcc/x86_64-linux-gnu/15/crtbeginS.o]
+          arg [-L/usr/lib/gcc/x86_64-linux-gnu/15] ==> dir [/usr/lib/gcc/x86_64-linux-gnu/15]
+          arg [-L/usr/lib/gcc/x86_64-linux-gnu/15/../../../x86_64-linux-gnu] ==> dir [/usr/lib/gcc/x86_64-linux-gnu/15/../../../x86_64-linux-gnu]
+          arg [-L/usr/lib/gcc/x86_64-linux-gnu/15/../../../../lib] ==> dir [/usr/lib/gcc/x86_64-linux-gnu/15/../../../../lib]
+          arg [-L/lib/x86_64-linux-gnu] ==> dir [/lib/x86_64-linux-gnu]
+          arg [-L/lib/../lib] ==> dir [/lib/../lib]
+          arg [-L/usr/lib/x86_64-linux-gnu] ==> dir [/usr/lib/x86_64-linux-gnu]
+          arg [-L/usr/lib/../lib] ==> dir [/usr/lib/../lib]
+          arg [-L/usr/lib/gcc/x86_64-linux-gnu/15/../../..] ==> dir [/usr/lib/gcc/x86_64-linux-gnu/15/../../..]
+          arg [-L/lib] ==> dir [/lib]
+          arg [-L/usr/lib] ==> dir [/usr/lib]
+          arg [-v] ==> ignore
+          arg [CMakeFiles/cmTC_92f05.dir/CMakeCCompilerABI.c.o] ==> ignore
+          arg [-lgcc] ==> lib [gcc]
+          arg [--push-state] ==> ignore
+          arg [--as-needed] ==> ignore
+          arg [-lgcc_s] ==> lib [gcc_s]
+          arg [--pop-state] ==> ignore
+          arg [-lc] ==> lib [c]
+          arg [-lgcc] ==> lib [gcc]
+          arg [--push-state] ==> ignore
+          arg [--as-needed] ==> ignore
+          arg [-lgcc_s] ==> lib [gcc_s]
+          arg [--pop-state] ==> ignore
+          arg [/usr/lib/gcc/x86_64-linux-gnu/15/crtendS.o] ==> obj [/usr/lib/gcc/x86_64-linux-gnu/15/crtendS.o]
+          arg [/usr/lib/gcc/x86_64-linux-gnu/15/../../../x86_64-linux-gnu/crtn.o] ==> obj [/usr/lib/gcc/x86_64-linux-gnu/15/../../../x86_64-linux-gnu/crtn.o]
+        ignore line: [collect2 version 15.2.0]
+        link line: [/usr/bin/ld -plugin /usr/libexec/gcc/x86_64-linux-gnu/15/liblto_plugin.so -plugin-opt=/usr/libexec/gcc/x86_64-linux-gnu/15/lto-wrapper -plugin-opt=-fresolution=/tmp/cc79aZH4.res -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lc -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lgcc_s --build-id --eh-frame-hdr -m elf_x86_64 --hash-style=gnu --as-needed -dynamic-linker /lib64/ld-linux-x86-64.so.2 -pie -z now -z relro -o cmTC_92f05 /usr/lib/gcc/x86_64-linux-gnu/15/../../../x86_64-linux-gnu/Scrt1.o /usr/lib/gcc/x86_64-linux-gnu/15/../../../x86_64-linux-gnu/crti.o /usr/lib/gcc/x86_64-linux-gnu/15/crtbeginS.o -L/usr/lib/gcc/x86_64-linux-gnu/15 -L/usr/lib/gcc/x86_64-linux-gnu/15/../../../x86_64-linux-gnu -L/usr/lib/gcc/x86_64-linux-gnu/15/../../../../lib -L/lib/x86_64-linux-gnu -L/lib/../lib -L/usr/lib/x86_64-linux-gnu -L/usr/lib/../lib -L/usr/lib/gcc/x86_64-linux-gnu/15/../../.. -L/lib -L/usr/lib -v CMakeFiles/cmTC_92f05.dir/CMakeCCompilerABI.c.o -lgcc --push-state --as-needed -lgcc_s --pop-state -lc -lgcc --push-state --as-needed -lgcc_s --pop-state /usr/lib/gcc/x86_64-linux-gnu/15/crtendS.o /usr/lib/gcc/x86_64-linux-gnu/15/../../../x86_64-linux-gnu/crtn.o] ==> linker [/usr/bin/ld]
+        link line: [/usr/bin/ld -plugin /usr/libexec/gcc/x86_64-linux-gnu/15/liblto_plugin.so -plugin-opt=/usr/libexec/gcc/x86_64-linux-gnu/15/lto-wrapper -plugin-opt=-fresolution=/tmp/cc79aZH4.res -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lc -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lgcc_s --build-id --eh-frame-hdr -m elf_x86_64 --hash-style=gnu --as-needed -dynamic-linker /lib64/ld-linux-x86-64.so.2 -pie -z now -z relro -o cmTC_92f05 /usr/lib/gcc/x86_64-linux-gnu/15/../../../x86_64-linux-gnu/Scrt1.o /usr/lib/gcc/x86_64-linux-gnu/15/../../../x86_64-linux-gnu/crti.o /usr/lib/gcc/x86_64-linux-gnu/15/crtbeginS.o -L/usr/lib/gcc/x86_64-linux-gnu/15 -L/usr/lib/gcc/x86_64-linux-gnu/15/../../../x86_64-linux-gnu -L/usr/lib/gcc/x86_64-linux-gnu/15/../../../../lib -L/lib/x86_64-linux-gnu -L/lib/../lib -L/usr/lib/x86_64-linux-gnu -L/usr/lib/../lib -L/usr/lib/gcc/x86_64-linux-gnu/15/../../.. -L/lib -L/usr/lib -v CMakeFiles/cmTC_92f05.dir/CMakeCCompilerABI.c.o -lgcc --push-state --as-needed -lgcc_s --pop-state -lc -lgcc --push-state --as-needed -lgcc_s --pop-state /usr/lib/gcc/x86_64-linux-gnu/15/crtendS.o /usr/lib/gcc/x86_64-linux-gnu/15/../../../x86_64-linux-gnu/crtn.o] ==> linker architecture flags [-m;elf_x86_64]
+        ignore line: [/usr/bin/ld -plugin /usr/libexec/gcc/x86_64-linux-gnu/15/liblto_plugin.so -plugin-opt=/usr/libexec/gcc/x86_64-linux-gnu/15/lto-wrapper -plugin-opt=-fresolution=/tmp/cc79aZH4.res -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lc -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lgcc_s --build-id --eh-frame-hdr -m elf_x86_64 --hash-style=gnu --as-needed -dynamic-linker /lib64/ld-linux-x86-64.so.2 -pie -z now -z relro -o cmTC_92f05 /usr/lib/gcc/x86_64-linux-gnu/15/../../../x86_64-linux-gnu/Scrt1.o /usr/lib/gcc/x86_64-linux-gnu/15/../../../x86_64-linux-gnu/crti.o /usr/lib/gcc/x86_64-linux-gnu/15/crtbeginS.o -L/usr/lib/gcc/x86_64-linux-gnu/15 -L/usr/lib/gcc/x86_64-linux-gnu/15/../../../x86_64-linux-gnu -L/usr/lib/gcc/x86_64-linux-gnu/15/../../../../lib -L/lib/x86_64-linux-gnu -L/lib/../lib -L/usr/lib/x86_64-linux-gnu -L/usr/lib/../lib -L/usr/lib/gcc/x86_64-linux-gnu/15/../../.. -L/lib -L/usr/lib -v CMakeFiles/cmTC_92f05.dir/CMakeCCompilerABI.c.o -lgcc --push-state --as-needed -lgcc_s --pop-state -lc -lgcc --push-state --as-needed -lgcc_s --pop-state /usr/lib/gcc/x86_64-linux-gnu/15/crtendS.o /usr/lib/gcc/x86_64-linux-gnu/15/../../../x86_64-linux-gnu/crtn.o]
+        linker tool for 'C': /usr/bin/ld -m;elf_x86_64
+        collapse obj [/usr/lib/gcc/x86_64-linux-gnu/15/../../../x86_64-linux-gnu/Scrt1.o] ==> [/usr/lib/x86_64-linux-gnu/Scrt1.o]
+        collapse obj [/usr/lib/gcc/x86_64-linux-gnu/15/../../../x86_64-linux-gnu/crti.o] ==> [/usr/lib/x86_64-linux-gnu/crti.o]
+        collapse obj [/usr/lib/gcc/x86_64-linux-gnu/15/../../../x86_64-linux-gnu/crtn.o] ==> [/usr/lib/x86_64-linux-gnu/crtn.o]
+        collapse library dir [/usr/lib/gcc/x86_64-linux-gnu/15] ==> [/usr/lib/gcc/x86_64-linux-gnu/15]
+        collapse library dir [/usr/lib/gcc/x86_64-linux-gnu/15/../../../x86_64-linux-gnu] ==> [/usr/lib/x86_64-linux-gnu]
+        collapse library dir [/usr/lib/gcc/x86_64-linux-gnu/15/../../../../lib] ==> [/usr/lib]
+        collapse library dir [/lib/x86_64-linux-gnu] ==> [/lib/x86_64-linux-gnu]
+        collapse library dir [/lib/../lib] ==> [/lib]
+        collapse library dir [/usr/lib/x86_64-linux-gnu] ==> [/usr/lib/x86_64-linux-gnu]
+        collapse library dir [/usr/lib/../lib] ==> [/usr/lib]
+        collapse library dir [/usr/lib/gcc/x86_64-linux-gnu/15/../../..] ==> [/usr/lib]
+        collapse library dir [/lib] ==> [/lib]
+        collapse library dir [/usr/lib] ==> [/usr/lib]
+        implicit libs: [gcc;gcc_s;c;gcc;gcc_s]
+        implicit objs: [/usr/lib/x86_64-linux-gnu/Scrt1.o;/usr/lib/x86_64-linux-gnu/crti.o;/usr/lib/gcc/x86_64-linux-gnu/15/crtbeginS.o;/usr/lib/gcc/x86_64-linux-gnu/15/crtendS.o;/usr/lib/x86_64-linux-gnu/crtn.o]
+        implicit dirs: [/usr/lib/gcc/x86_64-linux-gnu/15;/usr/lib/x86_64-linux-gnu;/usr/lib;/lib/x86_64-linux-gnu;/lib]
+        implicit fwks: []
+      
+      
+  -
+    kind: "message-v1"
+    backtrace:
+      - "/usr/local/share/cmake-4.5/Modules/Internal/CMakeDetermineLinkerId.cmake:41 (message)"
+      - "/usr/local/share/cmake-4.5/Modules/CMakeDetermineCompilerABI.cmake:337 (cmake_determine_linker_id)"
+      - "/usr/local/share/cmake-4.5/Modules/CMakeTestCCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "build/_deps/googletest-src/CMakeLists.txt:6 (project)"
+    message: |
+      Running the C compiler's linker: "/usr/bin/ld" "-v"
+      GNU ld (GNU Binutils for Ubuntu) 2.46
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/usr/local/share/cmake-4.5/Modules/FindPython/Support.cmake:2386 (find_program)"
+      - "/usr/local/share/cmake-4.5/Modules/FindPython3.cmake:727 (include)"
+      - "build/_deps/googletest-src/googletest/cmake/internal_utils.cmake:250 (find_package)"
+      - "build/_deps/googletest-src/googletest/CMakeLists.txt:81 (include)"
+    mode: "program"
+    variable: "_Python3_EXECUTABLE"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: true
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: false
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "python3.16mu"
+      - "python3.16m"
+      - "python3.16u"
+      - "python3.16"
+      - "python3.16dmu"
+      - "python3.16dm"
+      - "python3.16du"
+      - "python3.16d"
+      - "python3mu"
+      - "python3m"
+      - "python3u"
+      - "python3"
+      - "python3dmu"
+      - "python3dm"
+      - "python3du"
+      - "python3d"
+      - "pythonmu"
+      - "pythonm"
+      - "pythonu"
+      - "python"
+      - "pythondmu"
+      - "pythondm"
+      - "pythondu"
+      - "pythond"
+    found: false
+    search_context:
+      ENV{PATH}:
+        - "/snap/bin"
+        - "/home/runner/.local/bin"
+        - "/opt/pipx_bin"
+        - "/home/runner/.cargo/bin"
+        - "/home/runner/.config/composer/vendor/bin"
+        - "/usr/local/.ghcup/bin"
+        - "/home/runner/.dotnet/tools"
+        - "/usr/local/sbin"
+        - "/usr/local/bin"
+        - "/usr/sbin"
+        - "/usr/bin"
+        - "/sbin"
+        - "/bin"
+        - "/usr/games"
+        - "/usr/local/games"
+        - "/snap/bin"
+      CMAKE_INSTALL_PREFIX: "/usr/local"
+      CMAKE_SYSTEM_PREFIX_PATH:
+        - "/usr/local"
+        - "/usr"
+        - "/"
+        - "/usr/local"
+        - "/usr/local"
+        - "/usr/X11R6"
+        - "/usr/pkg"
+        - "/opt"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/usr/local/share/cmake-4.5/Modules/FindPython/Support.cmake:2399 (find_program)"
+      - "/usr/local/share/cmake-4.5/Modules/FindPython3.cmake:727 (include)"
+      - "build/_deps/googletest-src/googletest/cmake/internal_utils.cmake:250 (find_package)"
+      - "build/_deps/googletest-src/googletest/CMakeLists.txt:81 (include)"
+    mode: "program"
+    variable: "_Python3_EXECUTABLE"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: true
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "python3.14mu"
+      - "python3.14m"
+      - "python3.14u"
+      - "python3.14"
+      - "python3.14dmu"
+      - "python3.14dm"
+      - "python3.14du"
+      - "python3.14d"
+      - "python3mu"
+      - "python3m"
+      - "python3u"
+      - "python3"
+      - "python3dmu"
+      - "python3dm"
+      - "python3du"
+      - "python3d"
+      - "pythonmu"
+      - "pythonm"
+      - "pythonu"
+      - "python"
+      - "pythondmu"
+      - "pythondm"
+      - "pythondu"
+      - "pythond"
+    candidate_directories:
+      - "/snap/bin/bin/"
+      - "/snap/bin/Scripts/"
+      - "/snap/bin/"
+      - "/home/runner/.local/bin/bin/"
+      - "/home/runner/.local/bin/Scripts/"
+      - "/home/runner/.local/bin/"
+      - "/opt/pipx_bin/bin/"
+      - "/opt/pipx_bin/Scripts/"
+      - "/opt/pipx_bin/"
+      - "/home/runner/.cargo/bin/bin/"
+      - "/home/runner/.cargo/bin/Scripts/"
+      - "/home/runner/.cargo/bin/"
+      - "/home/runner/.config/composer/vendor/bin/bin/"
+      - "/home/runner/.config/composer/vendor/bin/Scripts/"
+      - "/home/runner/.config/composer/vendor/bin/"
+      - "/usr/local/.ghcup/bin/bin/"
+      - "/usr/local/.ghcup/bin/Scripts/"
+      - "/usr/local/.ghcup/bin/"
+      - "/home/runner/.dotnet/tools/bin/"
+      - "/home/runner/.dotnet/tools/Scripts/"
+      - "/home/runner/.dotnet/tools/"
+      - "/usr/local/sbin/bin/"
+      - "/usr/local/sbin/Scripts/"
+      - "/usr/local/sbin/"
+      - "/usr/local/bin/bin/"
+      - "/usr/local/bin/Scripts/"
+      - "/usr/local/bin/"
+      - "/usr/sbin/bin/"
+      - "/usr/sbin/Scripts/"
+      - "/usr/sbin/"
+      - "/usr/bin/bin/"
+      - "/usr/bin/Scripts/"
+      - "/usr/bin/"
+      - "/sbin/bin/"
+      - "/sbin/Scripts/"
+      - "/sbin/"
+      - "/bin/bin/"
+      - "/bin/Scripts/"
+      - "/bin/"
+      - "/usr/games/bin/"
+      - "/usr/games/Scripts/"
+      - "/usr/games/"
+      - "/usr/local/games/bin/"
+      - "/usr/local/games/Scripts/"
+      - "/usr/local/games/"
+      - "/usr/local/bin/bin/"
+      - "/usr/local/bin/Scripts/"
+      - "/usr/local/bin/"
+      - "/usr/local/sbin/bin/"
+      - "/usr/local/sbin/Scripts/"
+      - "/usr/local/sbin/"
+      - "/usr/local/bin/"
+      - "/usr/local/Scripts/"
+      - "/usr/local/"
+      - "/usr/bin/bin/"
+      - "/usr/bin/Scripts/"
+      - "/usr/bin/"
+      - "/usr/sbin/bin/"
+      - "/usr/sbin/Scripts/"
+      - "/usr/sbin/"
+      - "/usr/bin/"
+      - "/usr/Scripts/"
+      - "/usr/"
+      - "/bin/bin/"
+      - "/bin/Scripts/"
+      - "/bin/"
+      - "/sbin/bin/"
+      - "/sbin/Scripts/"
+      - "/sbin/"
+      - "/usr/X11R6/bin/bin/"
+      - "/usr/X11R6/bin/Scripts/"
+      - "/usr/X11R6/bin/"
+      - "/usr/X11R6/sbin/bin/"
+      - "/usr/X11R6/sbin/Scripts/"
+      - "/usr/X11R6/sbin/"
+      - "/usr/X11R6/bin/"
+      - "/usr/X11R6/Scripts/"
+      - "/usr/X11R6/"
+      - "/usr/pkg/bin/bin/"
+      - "/usr/pkg/bin/Scripts/"
+      - "/usr/pkg/bin/"
+      - "/usr/pkg/sbin/bin/"
+      - "/usr/pkg/sbin/Scripts/"
+      - "/usr/pkg/sbin/"
+      - "/usr/pkg/bin/"
+      - "/usr/pkg/Scripts/"
+      - "/usr/pkg/"
+      - "/opt/bin/bin/"
+      - "/opt/bin/Scripts/"
+      - "/opt/bin/"
+      - "/opt/sbin/bin/"
+      - "/opt/sbin/Scripts/"
+      - "/opt/sbin/"
+      - "/opt/bin/"
+      - "/opt/Scripts/"
+      - "/opt/"
+    searched_directories:
+      - "/snap/bin/bin/python3.14mu"
+      - "/snap/bin/bin/python3.14m"
+      - "/snap/bin/bin/python3.14u"
+      - "/snap/bin/bin/python3.14"
+      - "/snap/bin/bin/python3.14dmu"
+      - "/snap/bin/bin/python3.14dm"
+      - "/snap/bin/bin/python3.14du"
+      - "/snap/bin/bin/python3.14d"
+      - "/snap/bin/bin/python3mu"
+      - "/snap/bin/bin/python3m"
+      - "/snap/bin/bin/python3u"
+      - "/snap/bin/bin/python3"
+      - "/snap/bin/bin/python3dmu"
+      - "/snap/bin/bin/python3dm"
+      - "/snap/bin/bin/python3du"
+      - "/snap/bin/bin/python3d"
+      - "/snap/bin/bin/pythonmu"
+      - "/snap/bin/bin/pythonm"
+      - "/snap/bin/bin/pythonu"
+      - "/snap/bin/bin/python"
+      - "/snap/bin/bin/pythondmu"
+      - "/snap/bin/bin/pythondm"
+      - "/snap/bin/bin/pythondu"
+      - "/snap/bin/bin/pythond"
+      - "/snap/bin/Scripts/python3.14mu"
+      - "/snap/bin/Scripts/python3.14m"
+      - "/snap/bin/Scripts/python3.14u"
+      - "/snap/bin/Scripts/python3.14"
+      - "/snap/bin/Scripts/python3.14dmu"
+      - "/snap/bin/Scripts/python3.14dm"
+      - "/snap/bin/Scripts/python3.14du"
+      - "/snap/bin/Scripts/python3.14d"
+      - "/snap/bin/Scripts/python3mu"
+      - "/snap/bin/Scripts/python3m"
+      - "/snap/bin/Scripts/python3u"
+      - "/snap/bin/Scripts/python3"
+      - "/snap/bin/Scripts/python3dmu"
+      - "/snap/bin/Scripts/python3dm"
+      - "/snap/bin/Scripts/python3du"
+      - "/snap/bin/Scripts/python3d"
+      - "/snap/bin/Scripts/pythonmu"
+      - "/snap/bin/Scripts/pythonm"
+      - "/snap/bin/Scripts/pythonu"
+      - "/snap/bin/Scripts/python"
+      - "/snap/bin/Scripts/pythondmu"
+      - "/snap/bin/Scripts/pythondm"
+      - "/snap/bin/Scripts/pythondu"
+      - "/snap/bin/Scripts/pythond"
+      - "/snap/bin/python3.14mu"
+      - "/snap/bin/python3.14m"
+      - "/snap/bin/python3.14u"
+      - "/snap/bin/python3.14"
+      - "/snap/bin/python3.14dmu"
+      - "/snap/bin/python3.14dm"
+      - "/snap/bin/python3.14du"
+      - "/snap/bin/python3.14d"
+      - "/snap/bin/python3mu"
+      - "/snap/bin/python3m"
+      - "/snap/bin/python3u"
+      - "/snap/bin/python3"
+      - "/snap/bin/python3dmu"
+      - "/snap/bin/python3dm"
+      - "/snap/bin/python3du"
+      - "/snap/bin/python3d"
+      - "/snap/bin/pythonmu"
+      - "/snap/bin/pythonm"
+      - "/snap/bin/pythonu"
+      - "/snap/bin/python"
+      - "/snap/bin/pythondmu"
+      - "/snap/bin/pythondm"
+      - "/snap/bin/pythondu"
+      - "/snap/bin/pythond"
+      - "/home/runner/.local/bin/bin/python3.14mu"
+      - "/home/runner/.local/bin/bin/python3.14m"
+      - "/home/runner/.local/bin/bin/python3.14u"
+      - "/home/runner/.local/bin/bin/python3.14"
+      - "/home/runner/.local/bin/bin/python3.14dmu"
+      - "/home/runner/.local/bin/bin/python3.14dm"
+      - "/home/runner/.local/bin/bin/python3.14du"
+      - "/home/runner/.local/bin/bin/python3.14d"
+      - "/home/runner/.local/bin/bin/python3mu"
+      - "/home/runner/.local/bin/bin/python3m"
+      - "/home/runner/.local/bin/bin/python3u"
+      - "/home/runner/.local/bin/bin/python3"
+      - "/home/runner/.local/bin/bin/python3dmu"
+      - "/home/runner/.local/bin/bin/python3dm"
+      - "/home/runner/.local/bin/bin/python3du"
+      - "/home/runner/.local/bin/bin/python3d"
+      - "/home/runner/.local/bin/bin/pythonmu"
+      - "/home/runner/.local/bin/bin/pythonm"
+      - "/home/runner/.local/bin/bin/pythonu"
+      - "/home/runner/.local/bin/bin/python"
+      - "/home/runner/.local/bin/bin/pythondmu"
+      - "/home/runner/.local/bin/bin/pythondm"
+      - "/home/runner/.local/bin/bin/pythondu"
+      - "/home/runner/.local/bin/bin/pythond"
+      - "/home/runner/.local/bin/Scripts/python3.14mu"
+      - "/home/runner/.local/bin/Scripts/python3.14m"
+      - "/home/runner/.local/bin/Scripts/python3.14u"
+      - "/home/runner/.local/bin/Scripts/python3.14"
+      - "/home/runner/.local/bin/Scripts/python3.14dmu"
+      - "/home/runner/.local/bin/Scripts/python3.14dm"
+      - "/home/runner/.local/bin/Scripts/python3.14du"
+      - "/home/runner/.local/bin/Scripts/python3.14d"
+      - "/home/runner/.local/bin/Scripts/python3mu"
+      - "/home/runner/.local/bin/Scripts/python3m"
+      - "/home/runner/.local/bin/Scripts/python3u"
+      - "/home/runner/.local/bin/Scripts/python3"
+      - "/home/runner/.local/bin/Scripts/python3dmu"
+      - "/home/runner/.local/bin/Scripts/python3dm"
+      - "/home/runner/.local/bin/Scripts/python3du"
+      - "/home/runner/.local/bin/Scripts/python3d"
+      - "/home/runner/.local/bin/Scripts/pythonmu"
+      - "/home/runner/.local/bin/Scripts/pythonm"
+      - "/home/runner/.local/bin/Scripts/pythonu"
+      - "/home/runner/.local/bin/Scripts/python"
+      - "/home/runner/.local/bin/Scripts/pythondmu"
+      - "/home/runner/.local/bin/Scripts/pythondm"
+      - "/home/runner/.local/bin/Scripts/pythondu"
+      - "/home/runner/.local/bin/Scripts/pythond"
+      - "/home/runner/.local/bin/python3.14mu"
+      - "/home/runner/.local/bin/python3.14m"
+      - "/home/runner/.local/bin/python3.14u"
+      - "/home/runner/.local/bin/python3.14"
+      - "/home/runner/.local/bin/python3.14dmu"
+      - "/home/runner/.local/bin/python3.14dm"
+      - "/home/runner/.local/bin/python3.14du"
+      - "/home/runner/.local/bin/python3.14d"
+      - "/home/runner/.local/bin/python3mu"
+      - "/home/runner/.local/bin/python3m"
+      - "/home/runner/.local/bin/python3u"
+      - "/home/runner/.local/bin/python3"
+      - "/home/runner/.local/bin/python3dmu"
+      - "/home/runner/.local/bin/python3dm"
+      - "/home/runner/.local/bin/python3du"
+      - "/home/runner/.local/bin/python3d"
+      - "/home/runner/.local/bin/pythonmu"
+      - "/home/runner/.local/bin/pythonm"
+      - "/home/runner/.local/bin/pythonu"
+      - "/home/runner/.local/bin/python"
+      - "/home/runner/.local/bin/pythondmu"
+      - "/home/runner/.local/bin/pythondm"
+      - "/home/runner/.local/bin/pythondu"
+      - "/home/runner/.local/bin/pythond"
+      - "/opt/pipx_bin/bin/python3.14mu"
+      - "/opt/pipx_bin/bin/python3.14m"
+      - "/opt/pipx_bin/bin/python3.14u"
+      - "/opt/pipx_bin/bin/python3.14"
+      - "/opt/pipx_bin/bin/python3.14dmu"
+      - "/opt/pipx_bin/bin/python3.14dm"
+      - "/opt/pipx_bin/bin/python3.14du"
+      - "/opt/pipx_bin/bin/python3.14d"
+      - "/opt/pipx_bin/bin/python3mu"
+      - "/opt/pipx_bin/bin/python3m"
+      - "/opt/pipx_bin/bin/python3u"
+      - "/opt/pipx_bin/bin/python3"
+      - "/opt/pipx_bin/bin/python3dmu"
+      - "/opt/pipx_bin/bin/python3dm"
+      - "/opt/pipx_bin/bin/python3du"
+      - "/opt/pipx_bin/bin/python3d"
+      - "/opt/pipx_bin/bin/pythonmu"
+      - "/opt/pipx_bin/bin/pythonm"
+      - "/opt/pipx_bin/bin/pythonu"
+      - "/opt/pipx_bin/bin/python"
+      - "/opt/pipx_bin/bin/pythondmu"
+      - "/opt/pipx_bin/bin/pythondm"
+      - "/opt/pipx_bin/bin/pythondu"
+      - "/opt/pipx_bin/bin/pythond"
+      - "/opt/pipx_bin/Scripts/python3.14mu"
+      - "/opt/pipx_bin/Scripts/python3.14m"
+      - "/opt/pipx_bin/Scripts/python3.14u"
+      - "/opt/pipx_bin/Scripts/python3.14"
+      - "/opt/pipx_bin/Scripts/python3.14dmu"
+      - "/opt/pipx_bin/Scripts/python3.14dm"
+      - "/opt/pipx_bin/Scripts/python3.14du"
+      - "/opt/pipx_bin/Scripts/python3.14d"
+      - "/opt/pipx_bin/Scripts/python3mu"
+      - "/opt/pipx_bin/Scripts/python3m"
+      - "/opt/pipx_bin/Scripts/python3u"
+      - "/opt/pipx_bin/Scripts/python3"
+      - "/opt/pipx_bin/Scripts/python3dmu"
+      - "/opt/pipx_bin/Scripts/python3dm"
+      - "/opt/pipx_bin/Scripts/python3du"
+      - "/opt/pipx_bin/Scripts/python3d"
+      - "/opt/pipx_bin/Scripts/pythonmu"
+      - "/opt/pipx_bin/Scripts/pythonm"
+      - "/opt/pipx_bin/Scripts/pythonu"
+      - "/opt/pipx_bin/Scripts/python"
+      - "/opt/pipx_bin/Scripts/pythondmu"
+      - "/opt/pipx_bin/Scripts/pythondm"
+      - "/opt/pipx_bin/Scripts/pythondu"
+      - "/opt/pipx_bin/Scripts/pythond"
+      - "/opt/pipx_bin/python3.14mu"
+      - "/opt/pipx_bin/python3.14m"
+      - "/opt/pipx_bin/python3.14u"
+      - "/opt/pipx_bin/python3.14"
+      - "/opt/pipx_bin/python3.14dmu"
+      - "/opt/pipx_bin/python3.14dm"
+      - "/opt/pipx_bin/python3.14du"
+      - "/opt/pipx_bin/python3.14d"
+      - "/opt/pipx_bin/python3mu"
+      - "/opt/pipx_bin/python3m"
+      - "/opt/pipx_bin/python3u"
+      - "/opt/pipx_bin/python3"
+      - "/opt/pipx_bin/python3dmu"
+      - "/opt/pipx_bin/python3dm"
+      - "/opt/pipx_bin/python3du"
+      - "/opt/pipx_bin/python3d"
+      - "/opt/pipx_bin/pythonmu"
+      - "/opt/pipx_bin/pythonm"
+      - "/opt/pipx_bin/pythonu"
+      - "/opt/pipx_bin/python"
+      - "/opt/pipx_bin/pythondmu"
+      - "/opt/pipx_bin/pythondm"
+      - "/opt/pipx_bin/pythondu"
+      - "/opt/pipx_bin/pythond"
+      - "/home/runner/.cargo/bin/bin/python3.14mu"
+      - "/home/runner/.cargo/bin/bin/python3.14m"
+      - "/home/runner/.cargo/bin/bin/python3.14u"
+      - "/home/runner/.cargo/bin/bin/python3.14"
+      - "/home/runner/.cargo/bin/bin/python3.14dmu"
+      - "/home/runner/.cargo/bin/bin/python3.14dm"
+      - "/home/runner/.cargo/bin/bin/python3.14du"
+      - "/home/runner/.cargo/bin/bin/python3.14d"
+      - "/home/runner/.cargo/bin/bin/python3mu"
+      - "/home/runner/.cargo/bin/bin/python3m"
+      - "/home/runner/.cargo/bin/bin/python3u"
+      - "/home/runner/.cargo/bin/bin/python3"
+      - "/home/runner/.cargo/bin/bin/python3dmu"
+      - "/home/runner/.cargo/bin/bin/python3dm"
+      - "/home/runner/.cargo/bin/bin/python3du"
+      - "/home/runner/.cargo/bin/bin/python3d"
+      - "/home/runner/.cargo/bin/bin/pythonmu"
+      - "/home/runner/.cargo/bin/bin/pythonm"
+      - "/home/runner/.cargo/bin/bin/pythonu"
+      - "/home/runner/.cargo/bin/bin/python"
+      - "/home/runner/.cargo/bin/bin/pythondmu"
+      - "/home/runner/.cargo/bin/bin/pythondm"
+      - "/home/runner/.cargo/bin/bin/pythondu"
+      - "/home/runner/.cargo/bin/bin/pythond"
+      - "/home/runner/.cargo/bin/Scripts/python3.14mu"
+      - "/home/runner/.cargo/bin/Scripts/python3.14m"
+      - "/home/runner/.cargo/bin/Scripts/python3.14u"
+      - "/home/runner/.cargo/bin/Scripts/python3.14"
+      - "/home/runner/.cargo/bin/Scripts/python3.14dmu"
+      - "/home/runner/.cargo/bin/Scripts/python3.14dm"
+      - "/home/runner/.cargo/bin/Scripts/python3.14du"
+      - "/home/runner/.cargo/bin/Scripts/python3.14d"
+      - "/home/runner/.cargo/bin/Scripts/python3mu"
+      - "/home/runner/.cargo/bin/Scripts/python3m"
+      - "/home/runner/.cargo/bin/Scripts/python3u"
+      - "/home/runner/.cargo/bin/Scripts/python3"
+      - "/home/runner/.cargo/bin/Scripts/python3dmu"
+      - "/home/runner/.cargo/bin/Scripts/python3dm"
+      - "/home/runner/.cargo/bin/Scripts/python3du"
+      - "/home/runner/.cargo/bin/Scripts/python3d"
+      - "/home/runner/.cargo/bin/Scripts/pythonmu"
+      - "/home/runner/.cargo/bin/Scripts/pythonm"
+      - "/home/runner/.cargo/bin/Scripts/pythonu"
+      - "/home/runner/.cargo/bin/Scripts/python"
+      - "/home/runner/.cargo/bin/Scripts/pythondmu"
+      - "/home/runner/.cargo/bin/Scripts/pythondm"
+      - "/home/runner/.cargo/bin/Scripts/pythondu"
+      - "/home/runner/.cargo/bin/Scripts/pythond"
+      - "/home/runner/.cargo/bin/python3.14mu"
+      - "/home/runner/.cargo/bin/python3.14m"
+      - "/home/runner/.cargo/bin/python3.14u"
+      - "/home/runner/.cargo/bin/python3.14"
+      - "/home/runner/.cargo/bin/python3.14dmu"
+      - "/home/runner/.cargo/bin/python3.14dm"
+      - "/home/runner/.cargo/bin/python3.14du"
+      - "/home/runner/.cargo/bin/python3.14d"
+      - "/home/runner/.cargo/bin/python3mu"
+      - "/home/runner/.cargo/bin/python3m"
+      - "/home/runner/.cargo/bin/python3u"
+      - "/home/runner/.cargo/bin/python3"
+      - "/home/runner/.cargo/bin/python3dmu"
+      - "/home/runner/.cargo/bin/python3dm"
+      - "/home/runner/.cargo/bin/python3du"
+      - "/home/runner/.cargo/bin/python3d"
+      - "/home/runner/.cargo/bin/pythonmu"
+      - "/home/runner/.cargo/bin/pythonm"
+      - "/home/runner/.cargo/bin/pythonu"
+      - "/home/runner/.cargo/bin/python"
+      - "/home/runner/.cargo/bin/pythondmu"
+      - "/home/runner/.cargo/bin/pythondm"
+      - "/home/runner/.cargo/bin/pythondu"
+      - "/home/runner/.cargo/bin/pythond"
+      - "/home/runner/.config/composer/vendor/bin/bin/python3.14mu"
+      - "/home/runner/.config/composer/vendor/bin/bin/python3.14m"
+      - "/home/runner/.config/composer/vendor/bin/bin/python3.14u"
+      - "/home/runner/.config/composer/vendor/bin/bin/python3.14"
+      - "/home/runner/.config/composer/vendor/bin/bin/python3.14dmu"
+      - "/home/runner/.config/composer/vendor/bin/bin/python3.14dm"
+      - "/home/runner/.config/composer/vendor/bin/bin/python3.14du"
+      - "/home/runner/.config/composer/vendor/bin/bin/python3.14d"
+      - "/home/runner/.config/composer/vendor/bin/bin/python3mu"
+      - "/home/runner/.config/composer/vendor/bin/bin/python3m"
+      - "/home/runner/.config/composer/vendor/bin/bin/python3u"
+      - "/home/runner/.config/composer/vendor/bin/bin/python3"
+      - "/home/runner/.config/composer/vendor/bin/bin/python3dmu"
+      - "/home/runner/.config/composer/vendor/bin/bin/python3dm"
+      - "/home/runner/.config/composer/vendor/bin/bin/python3du"
+      - "/home/runner/.config/composer/vendor/bin/bin/python3d"
+      - "/home/runner/.config/composer/vendor/bin/bin/pythonmu"
+      - "/home/runner/.config/composer/vendor/bin/bin/pythonm"
+      - "/home/runner/.config/composer/vendor/bin/bin/pythonu"
+      - "/home/runner/.config/composer/vendor/bin/bin/python"
+      - "/home/runner/.config/composer/vendor/bin/bin/pythondmu"
+      - "/home/runner/.config/composer/vendor/bin/bin/pythondm"
+      - "/home/runner/.config/composer/vendor/bin/bin/pythondu"
+      - "/home/runner/.config/composer/vendor/bin/bin/pythond"
+      - "/home/runner/.config/composer/vendor/bin/Scripts/python3.14mu"
+      - "/home/runner/.config/composer/vendor/bin/Scripts/python3.14m"
+      - "/home/runner/.config/composer/vendor/bin/Scripts/python3.14u"
+      - "/home/runner/.config/composer/vendor/bin/Scripts/python3.14"
+      - "/home/runner/.config/composer/vendor/bin/Scripts/python3.14dmu"
+      - "/home/runner/.config/composer/vendor/bin/Scripts/python3.14dm"
+      - "/home/runner/.config/composer/vendor/bin/Scripts/python3.14du"
+      - "/home/runner/.config/composer/vendor/bin/Scripts/python3.14d"
+      - "/home/runner/.config/composer/vendor/bin/Scripts/python3mu"
+      - "/home/runner/.config/composer/vendor/bin/Scripts/python3m"
+      - "/home/runner/.config/composer/vendor/bin/Scripts/python3u"
+      - "/home/runner/.config/composer/vendor/bin/Scripts/python3"
+      - "/home/runner/.config/composer/vendor/bin/Scripts/python3dmu"
+      - "/home/runner/.config/composer/vendor/bin/Scripts/python3dm"
+      - "/home/runner/.config/composer/vendor/bin/Scripts/python3du"
+      - "/home/runner/.config/composer/vendor/bin/Scripts/python3d"
+      - "/home/runner/.config/composer/vendor/bin/Scripts/pythonmu"
+      - "/home/runner/.config/composer/vendor/bin/Scripts/pythonm"
+      - "/home/runner/.config/composer/vendor/bin/Scripts/pythonu"
+      - "/home/runner/.config/composer/vendor/bin/Scripts/python"
+      - "/home/runner/.config/composer/vendor/bin/Scripts/pythondmu"
+      - "/home/runner/.config/composer/vendor/bin/Scripts/pythondm"
+      - "/home/runner/.config/composer/vendor/bin/Scripts/pythondu"
+      - "/home/runner/.config/composer/vendor/bin/Scripts/pythond"
+      - "/home/runner/.config/composer/vendor/bin/python3.14mu"
+      - "/home/runner/.config/composer/vendor/bin/python3.14m"
+      - "/home/runner/.config/composer/vendor/bin/python3.14u"
+      - "/home/runner/.config/composer/vendor/bin/python3.14"
+      - "/home/runner/.config/composer/vendor/bin/python3.14dmu"
+      - "/home/runner/.config/composer/vendor/bin/python3.14dm"
+      - "/home/runner/.config/composer/vendor/bin/python3.14du"
+      - "/home/runner/.config/composer/vendor/bin/python3.14d"
+      - "/home/runner/.config/composer/vendor/bin/python3mu"
+      - "/home/runner/.config/composer/vendor/bin/python3m"
+      - "/home/runner/.config/composer/vendor/bin/python3u"
+      - "/home/runner/.config/composer/vendor/bin/python3"
+      - "/home/runner/.config/composer/vendor/bin/python3dmu"
+      - "/home/runner/.config/composer/vendor/bin/python3dm"
+      - "/home/runner/.config/composer/vendor/bin/python3du"
+      - "/home/runner/.config/composer/vendor/bin/python3d"
+      - "/home/runner/.config/composer/vendor/bin/pythonmu"
+      - "/home/runner/.config/composer/vendor/bin/pythonm"
+      - "/home/runner/.config/composer/vendor/bin/pythonu"
+      - "/home/runner/.config/composer/vendor/bin/python"
+      - "/home/runner/.config/composer/vendor/bin/pythondmu"
+      - "/home/runner/.config/composer/vendor/bin/pythondm"
+      - "/home/runner/.config/composer/vendor/bin/pythondu"
+      - "/home/runner/.config/composer/vendor/bin/pythond"
+      - "/usr/local/.ghcup/bin/bin/python3.14mu"
+      - "/usr/local/.ghcup/bin/bin/python3.14m"
+      - "/usr/local/.ghcup/bin/bin/python3.14u"
+      - "/usr/local/.ghcup/bin/bin/python3.14"
+      - "/usr/local/.ghcup/bin/bin/python3.14dmu"
+      - "/usr/local/.ghcup/bin/bin/python3.14dm"
+      - "/usr/local/.ghcup/bin/bin/python3.14du"
+      - "/usr/local/.ghcup/bin/bin/python3.14d"
+      - "/usr/local/.ghcup/bin/bin/python3mu"
+      - "/usr/local/.ghcup/bin/bin/python3m"
+      - "/usr/local/.ghcup/bin/bin/python3u"
+      - "/usr/local/.ghcup/bin/bin/python3"
+      - "/usr/local/.ghcup/bin/bin/python3dmu"
+      - "/usr/local/.ghcup/bin/bin/python3dm"
+      - "/usr/local/.ghcup/bin/bin/python3du"
+      - "/usr/local/.ghcup/bin/bin/python3d"
+      - "/usr/local/.ghcup/bin/bin/pythonmu"
+      - "/usr/local/.ghcup/bin/bin/pythonm"
+      - "/usr/local/.ghcup/bin/bin/pythonu"
+      - "/usr/local/.ghcup/bin/bin/python"
+      - "/usr/local/.ghcup/bin/bin/pythondmu"
+      - "/usr/local/.ghcup/bin/bin/pythondm"
+      - "/usr/local/.ghcup/bin/bin/pythondu"
+      - "/usr/local/.ghcup/bin/bin/pythond"
+      - "/usr/local/.ghcup/bin/Scripts/python3.14mu"
+      - "/usr/local/.ghcup/bin/Scripts/python3.14m"
+      - "/usr/local/.ghcup/bin/Scripts/python3.14u"
+      - "/usr/local/.ghcup/bin/Scripts/python3.14"
+      - "/usr/local/.ghcup/bin/Scripts/python3.14dmu"
+      - "/usr/local/.ghcup/bin/Scripts/python3.14dm"
+      - "/usr/local/.ghcup/bin/Scripts/python3.14du"
+      - "/usr/local/.ghcup/bin/Scripts/python3.14d"
+      - "/usr/local/.ghcup/bin/Scripts/python3mu"
+      - "/usr/local/.ghcup/bin/Scripts/python3m"
+      - "/usr/local/.ghcup/bin/Scripts/python3u"
+      - "/usr/local/.ghcup/bin/Scripts/python3"
+      - "/usr/local/.ghcup/bin/Scripts/python3dmu"
+      - "/usr/local/.ghcup/bin/Scripts/python3dm"
+      - "/usr/local/.ghcup/bin/Scripts/python3du"
+      - "/usr/local/.ghcup/bin/Scripts/python3d"
+      - "/usr/local/.ghcup/bin/Scripts/pythonmu"
+      - "/usr/local/.ghcup/bin/Scripts/pythonm"
+      - "/usr/local/.ghcup/bin/Scripts/pythonu"
+      - "/usr/local/.ghcup/bin/Scripts/python"
+      - "/usr/local/.ghcup/bin/Scripts/pythondmu"
+      - "/usr/local/.ghcup/bin/Scripts/pythondm"
+      - "/usr/local/.ghcup/bin/Scripts/pythondu"
+      - "/usr/local/.ghcup/bin/Scripts/pythond"
+      - "/usr/local/.ghcup/bin/python3.14mu"
+      - "/usr/local/.ghcup/bin/python3.14m"
+      - "/usr/local/.ghcup/bin/python3.14u"
+      - "/usr/local/.ghcup/bin/python3.14"
+      - "/usr/local/.ghcup/bin/python3.14dmu"
+      - "/usr/local/.ghcup/bin/python3.14dm"
+      - "/usr/local/.ghcup/bin/python3.14du"
+      - "/usr/local/.ghcup/bin/python3.14d"
+      - "/usr/local/.ghcup/bin/python3mu"
+      - "/usr/local/.ghcup/bin/python3m"
+      - "/usr/local/.ghcup/bin/python3u"
+      - "/usr/local/.ghcup/bin/python3"
+      - "/usr/local/.ghcup/bin/python3dmu"
+      - "/usr/local/.ghcup/bin/python3dm"
+      - "/usr/local/.ghcup/bin/python3du"
+      - "/usr/local/.ghcup/bin/python3d"
+      - "/usr/local/.ghcup/bin/pythonmu"
+      - "/usr/local/.ghcup/bin/pythonm"
+      - "/usr/local/.ghcup/bin/pythonu"
+      - "/usr/local/.ghcup/bin/python"
+      - "/usr/local/.ghcup/bin/pythondmu"
+      - "/usr/local/.ghcup/bin/pythondm"
+      - "/usr/local/.ghcup/bin/pythondu"
+      - "/usr/local/.ghcup/bin/pythond"
+      - "/home/runner/.dotnet/tools/bin/python3.14mu"
+      - "/home/runner/.dotnet/tools/bin/python3.14m"
+      - "/home/runner/.dotnet/tools/bin/python3.14u"
+      - "/home/runner/.dotnet/tools/bin/python3.14"
+      - "/home/runner/.dotnet/tools/bin/python3.14dmu"
+      - "/home/runner/.dotnet/tools/bin/python3.14dm"
+      - "/home/runner/.dotnet/tools/bin/python3.14du"
+      - "/home/runner/.dotnet/tools/bin/python3.14d"
+      - "/home/runner/.dotnet/tools/bin/python3mu"
+      - "/home/runner/.dotnet/tools/bin/python3m"
+      - "/home/runner/.dotnet/tools/bin/python3u"
+      - "/home/runner/.dotnet/tools/bin/python3"
+      - "/home/runner/.dotnet/tools/bin/python3dmu"
+      - "/home/runner/.dotnet/tools/bin/python3dm"
+      - "/home/runner/.dotnet/tools/bin/python3du"
+      - "/home/runner/.dotnet/tools/bin/python3d"
+      - "/home/runner/.dotnet/tools/bin/pythonmu"
+      - "/home/runner/.dotnet/tools/bin/pythonm"
+      - "/home/runner/.dotnet/tools/bin/pythonu"
+      - "/home/runner/.dotnet/tools/bin/python"
+      - "/home/runner/.dotnet/tools/bin/pythondmu"
+      - "/home/runner/.dotnet/tools/bin/pythondm"
+      - "/home/runner/.dotnet/tools/bin/pythondu"
+      - "/home/runner/.dotnet/tools/bin/pythond"
+      - "/home/runner/.dotnet/tools/Scripts/python3.14mu"
+      - "/home/runner/.dotnet/tools/Scripts/python3.14m"
+      - "/home/runner/.dotnet/tools/Scripts/python3.14u"
+      - "/home/runner/.dotnet/tools/Scripts/python3.14"
+      - "/home/runner/.dotnet/tools/Scripts/python3.14dmu"
+      - "/home/runner/.dotnet/tools/Scripts/python3.14dm"
+      - "/home/runner/.dotnet/tools/Scripts/python3.14du"
+      - "/home/runner/.dotnet/tools/Scripts/python3.14d"
+      - "/home/runner/.dotnet/tools/Scripts/python3mu"
+      - "/home/runner/.dotnet/tools/Scripts/python3m"
+      - "/home/runner/.dotnet/tools/Scripts/python3u"
+      - "/home/runner/.dotnet/tools/Scripts/python3"
+      - "/home/runner/.dotnet/tools/Scripts/python3dmu"
+      - "/home/runner/.dotnet/tools/Scripts/python3dm"
+      - "/home/runner/.dotnet/tools/Scripts/python3du"
+      - "/home/runner/.dotnet/tools/Scripts/python3d"
+      - "/home/runner/.dotnet/tools/Scripts/pythonmu"
+      - "/home/runner/.dotnet/tools/Scripts/pythonm"
+      - "/home/runner/.dotnet/tools/Scripts/pythonu"
+      - "/home/runner/.dotnet/tools/Scripts/python"
+      - "/home/runner/.dotnet/tools/Scripts/pythondmu"
+      - "/home/runner/.dotnet/tools/Scripts/pythondm"
+      - "/home/runner/.dotnet/tools/Scripts/pythondu"
+      - "/home/runner/.dotnet/tools/Scripts/pythond"
+      - "/home/runner/.dotnet/tools/python3.14mu"
+      - "/home/runner/.dotnet/tools/python3.14m"
+      - "/home/runner/.dotnet/tools/python3.14u"
+      - "/home/runner/.dotnet/tools/python3.14"
+      - "/home/runner/.dotnet/tools/python3.14dmu"
+      - "/home/runner/.dotnet/tools/python3.14dm"
+      - "/home/runner/.dotnet/tools/python3.14du"
+      - "/home/runner/.dotnet/tools/python3.14d"
+      - "/home/runner/.dotnet/tools/python3mu"
+      - "/home/runner/.dotnet/tools/python3m"
+      - "/home/runner/.dotnet/tools/python3u"
+      - "/home/runner/.dotnet/tools/python3"
+      - "/home/runner/.dotnet/tools/python3dmu"
+      - "/home/runner/.dotnet/tools/python3dm"
+      - "/home/runner/.dotnet/tools/python3du"
+      - "/home/runner/.dotnet/tools/python3d"
+      - "/home/runner/.dotnet/tools/pythonmu"
+      - "/home/runner/.dotnet/tools/pythonm"
+      - "/home/runner/.dotnet/tools/pythonu"
+      - "/home/runner/.dotnet/tools/python"
+      - "/home/runner/.dotnet/tools/pythondmu"
+      - "/home/runner/.dotnet/tools/pythondm"
+      - "/home/runner/.dotnet/tools/pythondu"
+      - "/home/runner/.dotnet/tools/pythond"
+      - "/usr/local/sbin/bin/python3.14mu"
+      - "/usr/local/sbin/bin/python3.14m"
+      - "/usr/local/sbin/bin/python3.14u"
+      - "/usr/local/sbin/bin/python3.14"
+      - "/usr/local/sbin/bin/python3.14dmu"
+      - "/usr/local/sbin/bin/python3.14dm"
+      - "/usr/local/sbin/bin/python3.14du"
+      - "/usr/local/sbin/bin/python3.14d"
+      - "/usr/local/sbin/bin/python3mu"
+      - "/usr/local/sbin/bin/python3m"
+      - "/usr/local/sbin/bin/python3u"
+      - "/usr/local/sbin/bin/python3"
+      - "/usr/local/sbin/bin/python3dmu"
+      - "/usr/local/sbin/bin/python3dm"
+      - "/usr/local/sbin/bin/python3du"
+      - "/usr/local/sbin/bin/python3d"
+      - "/usr/local/sbin/bin/pythonmu"
+      - "/usr/local/sbin/bin/pythonm"
+      - "/usr/local/sbin/bin/pythonu"
+      - "/usr/local/sbin/bin/python"
+      - "/usr/local/sbin/bin/pythondmu"
+      - "/usr/local/sbin/bin/pythondm"
+      - "/usr/local/sbin/bin/pythondu"
+      - "/usr/local/sbin/bin/pythond"
+      - "/usr/local/sbin/Scripts/python3.14mu"
+      - "/usr/local/sbin/Scripts/python3.14m"
+      - "/usr/local/sbin/Scripts/python3.14u"
+      - "/usr/local/sbin/Scripts/python3.14"
+      - "/usr/local/sbin/Scripts/python3.14dmu"
+      - "/usr/local/sbin/Scripts/python3.14dm"
+      - "/usr/local/sbin/Scripts/python3.14du"
+      - "/usr/local/sbin/Scripts/python3.14d"
+      - "/usr/local/sbin/Scripts/python3mu"
+      - "/usr/local/sbin/Scripts/python3m"
+      - "/usr/local/sbin/Scripts/python3u"
+      - "/usr/local/sbin/Scripts/python3"
+      - "/usr/local/sbin/Scripts/python3dmu"
+      - "/usr/local/sbin/Scripts/python3dm"
+      - "/usr/local/sbin/Scripts/python3du"
+      - "/usr/local/sbin/Scripts/python3d"
+      - "/usr/local/sbin/Scripts/pythonmu"
+      - "/usr/local/sbin/Scripts/pythonm"
+      - "/usr/local/sbin/Scripts/pythonu"
+      - "/usr/local/sbin/Scripts/python"
+      - "/usr/local/sbin/Scripts/pythondmu"
+      - "/usr/local/sbin/Scripts/pythondm"
+      - "/usr/local/sbin/Scripts/pythondu"
+      - "/usr/local/sbin/Scripts/pythond"
+      - "/usr/local/sbin/python3.14mu"
+      - "/usr/local/sbin/python3.14m"
+      - "/usr/local/sbin/python3.14u"
+      - "/usr/local/sbin/python3.14"
+      - "/usr/local/sbin/python3.14dmu"
+      - "/usr/local/sbin/python3.14dm"
+      - "/usr/local/sbin/python3.14du"
+      - "/usr/local/sbin/python3.14d"
+      - "/usr/local/sbin/python3mu"
+      - "/usr/local/sbin/python3m"
+      - "/usr/local/sbin/python3u"
+      - "/usr/local/sbin/python3"
+      - "/usr/local/sbin/python3dmu"
+      - "/usr/local/sbin/python3dm"
+      - "/usr/local/sbin/python3du"
+      - "/usr/local/sbin/python3d"
+      - "/usr/local/sbin/pythonmu"
+      - "/usr/local/sbin/pythonm"
+      - "/usr/local/sbin/pythonu"
+      - "/usr/local/sbin/python"
+      - "/usr/local/sbin/pythondmu"
+      - "/usr/local/sbin/pythondm"
+      - "/usr/local/sbin/pythondu"
+      - "/usr/local/sbin/pythond"
+      - "/usr/local/bin/bin/python3.14mu"
+      - "/usr/local/bin/bin/python3.14m"
+      - "/usr/local/bin/bin/python3.14u"
+      - "/usr/local/bin/bin/python3.14"
+      - "/usr/local/bin/bin/python3.14dmu"
+      - "/usr/local/bin/bin/python3.14dm"
+      - "/usr/local/bin/bin/python3.14du"
+      - "/usr/local/bin/bin/python3.14d"
+      - "/usr/local/bin/bin/python3mu"
+      - "/usr/local/bin/bin/python3m"
+      - "/usr/local/bin/bin/python3u"
+      - "/usr/local/bin/bin/python3"
+      - "/usr/local/bin/bin/python3dmu"
+      - "/usr/local/bin/bin/python3dm"
+      - "/usr/local/bin/bin/python3du"
+      - "/usr/local/bin/bin/python3d"
+      - "/usr/local/bin/bin/pythonmu"
+      - "/usr/local/bin/bin/pythonm"
+      - "/usr/local/bin/bin/pythonu"
+      - "/usr/local/bin/bin/python"
+      - "/usr/local/bin/bin/pythondmu"
+      - "/usr/local/bin/bin/pythondm"
+      - "/usr/local/bin/bin/pythondu"
+      - "/usr/local/bin/bin/pythond"
+      - "/usr/local/bin/Scripts/python3.14mu"
+      - "/usr/local/bin/Scripts/python3.14m"
+      - "/usr/local/bin/Scripts/python3.14u"
+      - "/usr/local/bin/Scripts/python3.14"
+      - "/usr/local/bin/Scripts/python3.14dmu"
+      - "/usr/local/bin/Scripts/python3.14dm"
+      - "/usr/local/bin/Scripts/python3.14du"
+      - "/usr/local/bin/Scripts/python3.14d"
+      - "/usr/local/bin/Scripts/python3mu"
+      - "/usr/local/bin/Scripts/python3m"
+      - "/usr/local/bin/Scripts/python3u"
+      - "/usr/local/bin/Scripts/python3"
+      - "/usr/local/bin/Scripts/python3dmu"
+      - "/usr/local/bin/Scripts/python3dm"
+      - "/usr/local/bin/Scripts/python3du"
+      - "/usr/local/bin/Scripts/python3d"
+      - "/usr/local/bin/Scripts/pythonmu"
+      - "/usr/local/bin/Scripts/pythonm"
+      - "/usr/local/bin/Scripts/pythonu"
+      - "/usr/local/bin/Scripts/python"
+      - "/usr/local/bin/Scripts/pythondmu"
+      - "/usr/local/bin/Scripts/pythondm"
+      - "/usr/local/bin/Scripts/pythondu"
+      - "/usr/local/bin/Scripts/pythond"
+      - "/usr/local/bin/python3.14mu"
+      - "/usr/local/bin/python3.14m"
+      - "/usr/local/bin/python3.14u"
+      - "/usr/local/bin/python3.14"
+      - "/usr/local/bin/python3.14dmu"
+      - "/usr/local/bin/python3.14dm"
+      - "/usr/local/bin/python3.14du"
+      - "/usr/local/bin/python3.14d"
+      - "/usr/local/bin/python3mu"
+      - "/usr/local/bin/python3m"
+      - "/usr/local/bin/python3u"
+      - "/usr/local/bin/python3"
+      - "/usr/local/bin/python3dmu"
+      - "/usr/local/bin/python3dm"
+      - "/usr/local/bin/python3du"
+      - "/usr/local/bin/python3d"
+      - "/usr/local/bin/pythonmu"
+      - "/usr/local/bin/pythonm"
+      - "/usr/local/bin/pythonu"
+      - "/usr/local/bin/python"
+      - "/usr/local/bin/pythondmu"
+      - "/usr/local/bin/pythondm"
+      - "/usr/local/bin/pythondu"
+      - "/usr/local/bin/pythond"
+      - "/usr/sbin/bin/python3.14mu"
+      - "/usr/sbin/bin/python3.14m"
+      - "/usr/sbin/bin/python3.14u"
+      - "/usr/sbin/bin/python3.14"
+      - "/usr/sbin/bin/python3.14dmu"
+      - "/usr/sbin/bin/python3.14dm"
+      - "/usr/sbin/bin/python3.14du"
+      - "/usr/sbin/bin/python3.14d"
+      - "/usr/sbin/bin/python3mu"
+      - "/usr/sbin/bin/python3m"
+      - "/usr/sbin/bin/python3u"
+      - "/usr/sbin/bin/python3"
+      - "/usr/sbin/bin/python3dmu"
+      - "/usr/sbin/bin/python3dm"
+      - "/usr/sbin/bin/python3du"
+      - "/usr/sbin/bin/python3d"
+      - "/usr/sbin/bin/pythonmu"
+      - "/usr/sbin/bin/pythonm"
+      - "/usr/sbin/bin/pythonu"
+      - "/usr/sbin/bin/python"
+      - "/usr/sbin/bin/pythondmu"
+      - "/usr/sbin/bin/pythondm"
+      - "/usr/sbin/bin/pythondu"
+      - "/usr/sbin/bin/pythond"
+      - "/usr/sbin/Scripts/python3.14mu"
+      - "/usr/sbin/Scripts/python3.14m"
+      - "/usr/sbin/Scripts/python3.14u"
+      - "/usr/sbin/Scripts/python3.14"
+      - "/usr/sbin/Scripts/python3.14dmu"
+      - "/usr/sbin/Scripts/python3.14dm"
+      - "/usr/sbin/Scripts/python3.14du"
+      - "/usr/sbin/Scripts/python3.14d"
+      - "/usr/sbin/Scripts/python3mu"
+      - "/usr/sbin/Scripts/python3m"
+      - "/usr/sbin/Scripts/python3u"
+      - "/usr/sbin/Scripts/python3"
+      - "/usr/sbin/Scripts/python3dmu"
+      - "/usr/sbin/Scripts/python3dm"
+      - "/usr/sbin/Scripts/python3du"
+      - "/usr/sbin/Scripts/python3d"
+      - "/usr/sbin/Scripts/pythonmu"
+      - "/usr/sbin/Scripts/pythonm"
+      - "/usr/sbin/Scripts/pythonu"
+      - "/usr/sbin/Scripts/python"
+      - "/usr/sbin/Scripts/pythondmu"
+      - "/usr/sbin/Scripts/pythondm"
+      - "/usr/sbin/Scripts/pythondu"
+      - "/usr/sbin/Scripts/pythond"
+      - "/usr/sbin/python3.14mu"
+      - "/usr/sbin/python3.14m"
+      - "/usr/sbin/python3.14u"
+      - "/usr/sbin/python3.14"
+      - "/usr/sbin/python3.14dmu"
+      - "/usr/sbin/python3.14dm"
+      - "/usr/sbin/python3.14du"
+      - "/usr/sbin/python3.14d"
+      - "/usr/sbin/python3mu"
+      - "/usr/sbin/python3m"
+      - "/usr/sbin/python3u"
+      - "/usr/sbin/python3"
+      - "/usr/sbin/python3dmu"
+      - "/usr/sbin/python3dm"
+      - "/usr/sbin/python3du"
+      - "/usr/sbin/python3d"
+      - "/usr/sbin/pythonmu"
+      - "/usr/sbin/pythonm"
+      - "/usr/sbin/pythonu"
+      - "/usr/sbin/python"
+      - "/usr/sbin/pythondmu"
+      - "/usr/sbin/pythondm"
+      - "/usr/sbin/pythondu"
+      - "/usr/sbin/pythond"
+      - "/usr/bin/bin/python3.14mu"
+      - "/usr/bin/bin/python3.14m"
+      - "/usr/bin/bin/python3.14u"
+      - "/usr/bin/bin/python3.14"
+      - "/usr/bin/bin/python3.14dmu"
+      - "/usr/bin/bin/python3.14dm"
+      - "/usr/bin/bin/python3.14du"
+      - "/usr/bin/bin/python3.14d"
+      - "/usr/bin/bin/python3mu"
+      - "/usr/bin/bin/python3m"
+      - "/usr/bin/bin/python3u"
+      - "/usr/bin/bin/python3"
+      - "/usr/bin/bin/python3dmu"
+      - "/usr/bin/bin/python3dm"
+      - "/usr/bin/bin/python3du"
+      - "/usr/bin/bin/python3d"
+      - "/usr/bin/bin/pythonmu"
+      - "/usr/bin/bin/pythonm"
+      - "/usr/bin/bin/pythonu"
+      - "/usr/bin/bin/python"
+      - "/usr/bin/bin/pythondmu"
+      - "/usr/bin/bin/pythondm"
+      - "/usr/bin/bin/pythondu"
+      - "/usr/bin/bin/pythond"
+      - "/usr/bin/Scripts/python3.14mu"
+      - "/usr/bin/Scripts/python3.14m"
+      - "/usr/bin/Scripts/python3.14u"
+      - "/usr/bin/Scripts/python3.14"
+      - "/usr/bin/Scripts/python3.14dmu"
+      - "/usr/bin/Scripts/python3.14dm"
+      - "/usr/bin/Scripts/python3.14du"
+      - "/usr/bin/Scripts/python3.14d"
+      - "/usr/bin/Scripts/python3mu"
+      - "/usr/bin/Scripts/python3m"
+      - "/usr/bin/Scripts/python3u"
+      - "/usr/bin/Scripts/python3"
+      - "/usr/bin/Scripts/python3dmu"
+      - "/usr/bin/Scripts/python3dm"
+      - "/usr/bin/Scripts/python3du"
+      - "/usr/bin/Scripts/python3d"
+      - "/usr/bin/Scripts/pythonmu"
+      - "/usr/bin/Scripts/pythonm"
+      - "/usr/bin/Scripts/pythonu"
+      - "/usr/bin/Scripts/python"
+      - "/usr/bin/Scripts/pythondmu"
+      - "/usr/bin/Scripts/pythondm"
+      - "/usr/bin/Scripts/pythondu"
+      - "/usr/bin/Scripts/pythond"
+      - "/usr/bin/python3.14mu"
+      - "/usr/bin/python3.14m"
+      - "/usr/bin/python3.14u"
+    found: "/usr/bin/python3.14"
+    search_context:
+      ENV{PATH}:
+        - "/snap/bin"
+        - "/home/runner/.local/bin"
+        - "/opt/pipx_bin"
+        - "/home/runner/.cargo/bin"
+        - "/home/runner/.config/composer/vendor/bin"
+        - "/usr/local/.ghcup/bin"
+        - "/home/runner/.dotnet/tools"
+        - "/usr/local/sbin"
+        - "/usr/local/bin"
+        - "/usr/sbin"
+        - "/usr/bin"
+        - "/sbin"
+        - "/bin"
+        - "/usr/games"
+        - "/usr/local/games"
+        - "/snap/bin"
+      CMAKE_INSTALL_PREFIX: "/usr/local"
+      CMAKE_SYSTEM_PREFIX_PATH:
+        - "/usr/local"
+        - "/usr"
+        - "/"
+        - "/usr/local"
+        - "/usr/local"
+        - "/usr/X11R6"
+        - "/usr/pkg"
+        - "/opt"
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/usr/local/share/cmake-4.5/Modules/Internal/CheckSourceCompiles.cmake:84 (try_compile)"
+      - "/usr/local/share/cmake-4.5/Modules/CheckCSourceCompiles.cmake:103 (cmake_check_source_compiles)"
+      - "/usr/local/share/cmake-4.5/Modules/FindThreads.cmake:160 (check_c_source_compiles)"
+      - "/usr/local/share/cmake-4.5/Modules/FindThreads.cmake:226 (_threads_check_libc)"
+      - "build/_deps/googletest-src/googletest/cmake/internal_utils.cmake:66 (find_package)"
+      - "build/_deps/googletest-src/googletest/CMakeLists.txt:83 (config_compiler_and_linker)"
+    checks:
+      - "Performing Test CMAKE_HAVE_LIBC_PTHREAD"
+    directories:
+      source: "/home/runner/work/spi/spi/spi_poc/build/CMakeFiles/CMakeScratch/TryCompile-YXAZHN"
+      binary: "/home/runner/work/spi/spi/spi_poc/build/CMakeFiles/CMakeScratch/TryCompile-YXAZHN"
+    cmakeVariables:
+      CMAKE_CXX_STDLIB_MODULES_JSON: ""
+      CMAKE_C_FLAGS: ""
+      CMAKE_C_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: ""
+    buildResult:
+      variable: "CMAKE_HAVE_LIBC_PTHREAD"
+      cached: true
+      stdout: |
+        Change Dir: '/home/runner/work/spi/spi/spi_poc/build/CMakeFiles/CMakeScratch/TryCompile-YXAZHN'
+        
+        Run Build Command(s): /usr/local/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_a99d4/fast
+        /usr/bin/gmake  -f CMakeFiles/cmTC_a99d4.dir/build.make CMakeFiles/cmTC_a99d4.dir/build
+        gmake[1]: Entering directory '/home/runner/work/spi/spi/spi_poc/build/CMakeFiles/CMakeScratch/TryCompile-YXAZHN'
+        Building C object CMakeFiles/cmTC_a99d4.dir/src.c.o
+        /usr/bin/cc -DCMAKE_HAVE_LIBC_PTHREAD   -o CMakeFiles/cmTC_a99d4.dir/src.c.o -c /home/runner/work/spi/spi/spi_poc/build/CMakeFiles/CMakeScratch/TryCompile-YXAZHN/src.c
+        Linking C executable cmTC_a99d4
+        /usr/local/bin/cmake -E cmake_link_script CMakeFiles/cmTC_a99d4.dir/link.txt --verbose=1
+        /usr/bin/cc CMakeFiles/cmTC_a99d4.dir/src.c.o -o cmTC_a99d4
+        gmake[1]: Leaving directory '/home/runner/work/spi/spi/spi_poc/build/CMakeFiles/CMakeScratch/TryCompile-YXAZHN'
+        
+      exitCode: 0
+...

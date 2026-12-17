@@ -1,0 +1,10 @@
+{
+	"InstallScripts" : 
+	[
+		"/home/runner/work/spi/spi/spi_poc/build/cmake_install.cmake",
+		"/home/runner/work/spi/spi/spi_poc/build/_deps/googletest-build/cmake_install.cmake",
+		"/home/runner/work/spi/spi/spi_poc/build/_deps/googletest-build/googlemock/cmake_install.cmake",
+		"/home/runner/work/spi/spi/spi_poc/build/_deps/googletest-build/googletest/cmake_install.cmake"
+	],
+	"Parallel" : false
+}
