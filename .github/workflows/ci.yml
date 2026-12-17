@@ -40,9 +40,15 @@ jobs:
       - name: Generate coverage HTML report
         working-directory: spi_poc
         run: |
-          lcov --capture --directory build --output-file coverage.info 2>/dev/null || true
-          lcov --remove coverage.info '/usr/*' --output-file coverage.info 2>/dev/null || true
-          genhtml coverage.info --output-directory coverage-html 2>/dev/null || true
+          echo "=== GC files before capture ==="
+          find build -name "*.gcda" -o -name "*.gcno" 2>/dev/null || true
+          lcov --capture --directory build --output-file coverage.info || true
+          echo "=== Coverage info size ==="
+          wc -l coverage.info 2>/dev/null || true
+          lcov --remove coverage.info '/usr/*' --output-file coverage.info || true
+          genhtml coverage.info --output-directory coverage-html || true
+          echo "=== Coverage HTML files ==="
+          find coverage-html -type f 2>/dev/null || true
         continue-on-error: true
         id: coverage
 
@@ -53,26 +59,32 @@ jobs:
           out_dir="ci-results/${branch}/${commit}"
           mkdir -p "$out_dir"
 
+          echo "=== Files in spi_poc/ ==="
+          ls -la spi_poc/ 2>/dev/null || true
+
+          echo "=== Files in spi_poc/build/ ==="
+          ls -la spi_poc/build/ 2>/dev/null || true
+
           # Capture configure.log from spi_poc
-          if [ -f "spi_poc/configure.log" ]; then cp "spi_poc/configure.log" "$out_dir/configure.log" 2>/dev/null || true; fi
+          if [ -f "spi_poc/configure.log" ]; then cp "spi_poc/configure.log" "$out_dir/configure.log"; fi
 
           # Zip up the build directory (like local build folder output)
           if [ -d "spi_poc/build" ]; then
-            zip -r "$out_dir/build-logs.zip" spi_poc/build 2>/dev/null || true
+            zip -r "$out_dir/build-logs.zip" spi_poc/build
           fi
 
           # Capture test XML results
-          if [ -f "spi_poc/test-results.xml" ]; then cp "spi_poc/test-results.xml" "$out_dir/test-results.xml" 2>/dev/null || true; fi
+          if [ -f "spi_poc/test-results.xml" ]; then cp "spi_poc/test-results.xml" "$out_dir/test-results.xml"; fi
 
           # Capture coverage HTML report
           if [ -d "spi_poc/coverage-html" ]; then
-            zip -r "$out_dir/coverage-html.zip" spi_poc/coverage-html 2>/dev/null || true
+            zip -r "$out_dir/coverage-html.zip" spi_poc/coverage-html
           fi
-          if [ -f "spi_poc/coverage.info" ]; then cp "spi_poc/coverage.info" "$out_dir/coverage.info" 2>/dev/null || true; fi
+          if [ -f "spi_poc/coverage.info" ]; then cp "spi_poc/coverage.info" "$out_dir/coverage.info"; fi
 
           # Also capture test output explicitly
           if [ -d "spi_poc/build" ]; then
-            ctest --test-dir "spi_poc/build" --output-on-failure | tee "$out_dir/test-output.log" 2>/dev/null || true
+            ctest --test-dir "spi_poc/build" --output-on-failure | tee "$out_dir/test-output.log" || true
           fi
 
           summary="$out_dir/result.txt"
