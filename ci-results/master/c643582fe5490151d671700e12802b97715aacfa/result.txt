@@ -1,0 +1,7 @@
+Branch: refs/heads/master
+Commit: c643582fe5490151d671700e12802b97715aacfa
+Commit message: feat: add XML test results and HTML coverage reports
+Configure: success
+Build: success
+Test: failure
+Coverage: success
