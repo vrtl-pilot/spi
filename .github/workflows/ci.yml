@@ -1,0 +1,94 @@
+name: C++ CMake Build and Unit Tests
+
+on:
+  push:
+    branches: [ '**' ]
+
+jobs:
+  build-and-test:
+    runs-on: windows-latest
+    if: "!contains(github.event.head_commit.message, '[skip ci]')"
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Install CMake
+        uses: jwlawson/actions-setup-cmake@v2
+        with:
+          cmake-version: "3.28"
+
+      - name: Configure CMake
+        working-directory: spi_poc
+        run: >
+          cmake -S . -B build
+          -DCMAKE_CXX_COMPILER=cl.exe
+        continue-on-error: true
+        shell: pwsh
+        id: configure
+
+      - name: Build
+        working-directory: spi_poc
+        run: >
+          cmake --build build --config Debug
+        continue-on-error: true
+        shell: pwsh
+        id: build
+
+      - name: Run unit tests (ctest)
+        working-directory: spi_poc
+        run: >
+          ctest --test-dir build --output-on-failure
+        continue-on-error: true
+        shell: pwsh
+        id: test
+
+      - name: Store build and test logs
+        shell: pwsh
+        run: |
+          $branch = "${{ github.ref_name }}" -replace "/", "_"
+          $commit = "${{ github.sha }}"
+          $outDir = "ci-results/$branch/$commit"
+          New-Item -ItemType Directory -Path $outDir -Force | Out-Null
+
+          if (Test-Path "spi_poc/build/CMakeFiles/CMakeOutput.log") {
+            Copy-Item "spi_poc/build/CMakeFiles/CMakeOutput.log" "$outDir/cmake-output.log" -Force
+          }
+          if (Test-Path "spi_poc/build/CMakeFiles/CMakeError.log") {
+            Copy-Item "spi_poc/build/CMakeFiles/CMakeError.log" "$outDir/cmake-error.log" -Force
+          }
+
+          $buildLog = "spi_poc/build/build.log"
+          if (-not (Test-Path $buildLog)) {
+            Get-Content "spi_poc/build/CMakeFiles/CMakeOutput.log" -ErrorAction SilentlyContinue |
+              Out-File -FilePath $buildLog -Encoding utf8
+          }
+          Copy-Item $buildLog "$outDir/build.log" -Force
+
+          $testLog = "$outDir/test.log"
+          ctest --test-dir "spi_poc/build" --output-on-failure |
+            Tee-Object -FilePath $testLog -ErrorAction SilentlyContinue | Out-Null
+
+          $summary = "$outDir/result.txt"
+          $configureResult = "${{ steps.configure.outcome }}"
+          $buildResult = "${{ steps.build.outcome }}"
+          $testResult = "${{ steps.test.outcome }}"
+          @"
+Branch: ${{ github.ref }}
+Commit: ${{ github.sha }}
+Commit message: ${{ github.event.head_commit.message }}
+Configure: $configureResult
+Build: $buildResult
+Test: $testResult
+"@ | Out-File -FilePath $summary -Encoding utf8
+
+      - name: Commit results back to same branch
+        shell: pwsh
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add ci-results
+          git commit -m "ci: store build/test results for ${{ github.sha }} [skip ci]" || echo "nothing to commit"
+          git remote set-url origin "https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/${{ github.repository }}.git"
+          git push origin "${{ github.ref }}"

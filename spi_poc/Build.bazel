@@ -1,0 +1,16 @@
+load("@rules_cc//cc:defs.bzl", "cc_library", "cc_test")
+cc_library(
+    name = "spi_controller",
+    srcs = ["spi_controller.cpp"],
+    hdrs = ["spi_controller.h"],
+    copts = ["-Wall", "-Wextra", "-Werror"],
+)
+cc_test(
+    name = "spi_tests",
+    srcs = ["test_spi_controller.cpp"],
+    copts = ["-Wall", "-Wextra", "-Werror"],
+    deps = [
+        ":spi_controller",
+        "//libs/3rdparty/googletest:gtest_main",
+    ],
+)
