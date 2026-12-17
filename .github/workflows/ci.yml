@@ -7,17 +7,14 @@ on:
 jobs:
   build-and-test:
     runs-on: ubuntu-latest
+    permissions:
+      contents: write
     if: "!contains(github.event.head_commit.message, '[skip ci]')"
     steps:
       - name: Checkout repository
         uses: actions/checkout@v4
         with:
           fetch-depth: 0
-
-      - name: Install CMake
-        uses: jwlawson/actions-setup-cmake@v2
-        with:
-          cmake-version: "3.28"
 
       - name: Configure CMake
         working-directory: spi_poc
@@ -64,14 +61,14 @@ jobs:
           configure_result="${{ steps.configure.outcome }}"
           build_result="${{ steps.build.outcome }}"
           test_result="${{ steps.test.outcome }}"
-          cat > "$summary" <<EOF
-Branch: ${{ github.ref }}
-Commit: ${{ github.sha }}
-Commit message: ${{ github.event.head_commit.message }}
-Configure: $configure_result
-Build: $build_result
-Test: $test_result
-EOF
+          {
+            echo "Branch: ${{ github.ref }}"
+            echo "Commit: ${{ github.sha }}"
+            echo "Commit message: ${{ github.event.head_commit.message }}"
+            echo "Configure: $configure_result"
+            echo "Build: $build_result"
+            echo "Test: $test_result"
+          } > "$summary"
 
       - name: Commit results back to same branch
         run: |
