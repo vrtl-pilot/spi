@@ -1,0 +1,6 @@
+Branch: refs/heads/master
+Commit: f87da30911364b8ba966ee0be1e4ad731f22cf22
+Commit message: Merge branch 'master' of https://github.com/vrtl-pilot/spi
+Configure: success
+Build: success
+Test: failure
