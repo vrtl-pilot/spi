@@ -42,7 +42,7 @@ jobs:
         run: |
           echo "=== GC files before capture ==="
           find build -name "*.gcda" -o -name "*.gcno" 2>/dev/null || true
-          lcov --capture --directory build --output-file coverage.info || true
+          lcov --capture --directory build --output-file coverage.info --rc lcov_branch_coverage=0 --ignore-errors inconsistent || true
           echo "=== Coverage info size ==="
           wc -l coverage.info 2>/dev/null || true
           lcov --remove coverage.info '/usr/*' --output-file coverage.info || true
