@@ -1,0 +1,7 @@
+Branch: refs/heads/master
+Commit: df9feb137c3a6778622d20ff5d59833f7b2a28f9
+Folder: spi_poc2
+Configure: success
+Build: success
+Test: success
+Coverage: success
