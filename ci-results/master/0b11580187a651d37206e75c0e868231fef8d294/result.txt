@@ -1,0 +1,6 @@
+Branch: refs/heads/master
+Commit: 0b11580187a651d37206e75c0e868231fef8d294
+Commit message: fix: allow all files inside ci-results in gitignore
+Configure: success
+Build: success
+Test: failure
