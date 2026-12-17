@@ -25,6 +25,10 @@ Testing/
 # CI results (committed back by the pipeline)
 !ci-results/
 
+# Don't bloat ci-results with googletest source or git metadata
+ci-results/**/.git/
+ci-results/**/_deps/
+
 # OS
 .DS_Store
 Thumbs.db
