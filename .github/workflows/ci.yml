@@ -6,7 +6,7 @@ on:
 
 jobs:
   build-and-test:
-    runs-on: windows-latest
+    runs-on: ubuntu-latest
     if: "!contains(github.event.head_commit.message, '[skip ci]')"
     steps:
       - name: Checkout repository
@@ -19,69 +19,61 @@ jobs:
         with:
           cmake-version: "3.28"
 
-      - name: Setup MSVC environment
-        uses: ilammy/msvc-dev-cmd@v1
-
       - name: Configure CMake
         working-directory: spi_poc
-        run: >
-          cmake -S . -B build
-          -G "Visual Studio 17 2022"
-          -A x64
+        run: cmake -S . -B build
         continue-on-error: true
-        shell: pwsh
         id: configure
 
       - name: Build
         working-directory: spi_poc
-        run: >
-          cmake --build build --config Debug
+        run: cmake --build build
         continue-on-error: true
-        shell: pwsh
         id: build
 
       - name: Run unit tests (ctest)
         working-directory: spi_poc
-        run: >
-          ctest --test-dir build --output-on-failure
+        run: ctest --test-dir build --output-on-failure
         continue-on-error: true
-        shell: pwsh
         id: test
 
       - name: Store build and test logs
-        shell: pwsh
         run: |
-          $branch = "${{ github.ref_name }}" -replace "/", "_"
-          $commit = "${{ github.sha }}"
-          $outDir = "ci-results/$branch/$commit"
-          New-Item -ItemType Directory -Path $outDir -Force | Out-Null
+          branch="${{ github.ref_name }}"
+          commit="${{ github.sha }}"
+          out_dir="ci-results/${branch}/${commit}"
+          mkdir -p "$out_dir"
 
-          if (Test-Path "spi_poc/build/CMakeFiles/CMakeOutput.log") {
-            Copy-Item "spi_poc/build/CMakeFiles/CMakeOutput.log" "$outDir/cmake-output.log" -Force
-          }
-          if (Test-Path "spi_poc/build/CMakeFiles/CMakeError.log") {
-            Copy-Item "spi_poc/build/CMakeFiles/CMakeError.log" "$outDir/cmake-error.log" -Force
-          }
+          if [ -f "spi_poc/build/CMakeFiles/CMakeOutput.log" ]; then
+            cp "spi_poc/build/CMakeFiles/CMakeOutput.log" "$out_dir/cmake-output.log"
+          fi
+          if [ -f "spi_poc/build/CMakeFiles/CMakeError.log" ]; then
+            cp "spi_poc/build/CMakeFiles/CMakeError.log" "$out_dir/cmake-error.log"
+          fi
 
-          $buildLog = "spi_poc/build/build.log"
-          if (-not (Test-Path $buildLog)) {
-            Get-Content "spi_poc/build/CMakeFiles/CMakeOutput.log" -ErrorAction SilentlyContinue |
-              Out-File -FilePath $buildLog -Encoding utf8
-          }
-          Copy-Item $buildLog "$outDir/build.log" -Force
+          build_log="spi_poc/build/build.log"
+          if [ ! -f "$build_log" ]; then
+            cat "spi_poc/build/CMakeFiles/CMakeOutput.log" > "$build_log" 2>/dev/null || true
+          fi
+          cp "$build_log" "$out_dir/build.log" 2>/dev/null || true
 
-          $testLog = "$outDir/test.log"
-          ctest --test-dir "spi_poc/build" --output-on-failure |
-            Tee-Object -FilePath $testLog -ErrorAction SilentlyContinue | Out-Null
+          test_log="$out_dir/test.log"
+          ctest --test-dir "spi_poc/build" --output-on-failure | tee "$test_log" 2>/dev/null || true
 
-          $summary = "$outDir/result.txt"
-          $configureResult = "${{ steps.configure.outcome }}"
-          $buildResult = "${{ steps.build.outcome }}"
-          $testResult = "${{ steps.test.outcome }}"
-          "Branch: ${{ github.ref }}`nCommit: ${{ github.sha }}`nCommit message: ${{ github.event.head_commit.message }}`nConfigure: $configureResult`nBuild: $buildResult`nTest: $testResult" | Out-File -FilePath $summary -Encoding utf8
+          summary="$out_dir/result.txt"
+          configure_result="${{ steps.configure.outcome }}"
+          build_result="${{ steps.build.outcome }}"
+          test_result="${{ steps.test.outcome }}"
+          cat > "$summary" <<EOF
+Branch: ${{ github.ref }}
+Commit: ${{ github.sha }}
+Commit message: ${{ github.event.head_commit.message }}
+Configure: $configure_result
+Build: $build_result
+Test: $test_result
+EOF
 
       - name: Commit results back to same branch
-        shell: pwsh
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
