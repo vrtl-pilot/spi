@@ -74,14 +74,7 @@ jobs:
           $configureResult = "${{ steps.configure.outcome }}"
           $buildResult = "${{ steps.build.outcome }}"
           $testResult = "${{ steps.test.outcome }}"
-          @"
-Branch: ${{ github.ref }}
-Commit: ${{ github.sha }}
-Commit message: ${{ github.event.head_commit.message }}
-Configure: $configureResult
-Build: $buildResult
-Test: $testResult
-"@ | Out-File -FilePath $summary -Encoding utf8
+          "Branch: ${{ github.ref }}`nCommit: ${{ github.sha }}`nCommit message: ${{ github.event.head_commit.message }}`nConfigure: $configureResult`nBuild: $buildResult`nTest: $testResult" | Out-File -FilePath $summary -Encoding utf8
 
       - name: Commit results back to same branch
         shell: pwsh
