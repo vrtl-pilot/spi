@@ -19,95 +19,98 @@ jobs:
       - name: Install lcov for coverage
         run: sudo apt-get install -y lcov
 
-      - name: Configure CMake
-        working-directory: spi_poc
-        run: cmake -S . -B build 2>&1 | tee configure.log || true
-        continue-on-error: true
-        id: configure
-
-      - name: Build
-        working-directory: spi_poc
-        run: cmake --build build
-        continue-on-error: true
-        id: build
-
-      - name: Run unit tests (ctest) with XML output
-        working-directory: spi_poc
-        run: ctest --test-dir build --output-junit test-results.xml --output-on-failure
-        continue-on-error: true
-        id: test
-
-      - name: Generate coverage HTML report
-        working-directory: spi_poc
+      - name: Detect changed CMake project folders
+        id: detect
         run: |
-          echo "=== GC files before capture ==="
-          find build -name "*.gcda" -o -name "*.gcno" 2>/dev/null || true
-          lcov --capture --directory build --output-file coverage.info --rc lcov_branch_coverage=0 --ignore-errors inconsistent || true
-          echo "=== Coverage info size ==="
-          wc -l coverage.info 2>/dev/null || true
-          lcov --remove coverage.info '/usr/*' --output-file coverage.info || true
-          genhtml coverage.info --output-directory coverage-html || true
-          echo "=== Coverage HTML files ==="
-          find coverage-html -type f 2>/dev/null || true
-        continue-on-error: true
-        id: coverage
+          before="${{ github.event.before }}"
+          if [ "$before" = "0000000000000000000000000000000000000000" ]; then
+            changed_dirs=$(find . -name CMakeLists.txt -not -path "./.git/*" | xargs -I{} dirname {} | sort -u)
+          else
+            changed_dirs=$(git diff --name-only "$before" "${{ github.sha }}" | xargs -I{} dirname {} | sort -u)
+          fi
 
-      - name: Store build and test logs as zip
+          echo "$changed_dirs" > changed-folders.txt
+          echo "Changed folders:"
+          cat changed-folders.txt
+
+      - name: Build and test each changed folder
         run: |
           branch="${{ github.ref_name }}"
           commit="${{ github.sha }}"
-          out_dir="ci-results/${branch}/${commit}"
-          mkdir -p "$out_dir"
 
-          echo "=== Files in spi_poc/ ==="
-          ls -la spi_poc/ 2>/dev/null || true
+          while IFS= read -r folder; do
+            [ -z "$folder" ] && continue
+            [ "$folder" = "." ] && continue
+            [[ "$folder" == .git* ]] && continue
+            [ ! -f "$folder/CMakeLists.txt" ] && continue
 
-          echo "=== Files in spi_poc/build/ ==="
-          ls -la spi_poc/build/ 2>/dev/null || true
+            echo "=== Processing $folder ==="
 
-          # Capture configure.log from spi_poc
-          if [ -f "spi_poc/configure.log" ]; then cp "spi_poc/configure.log" "$out_dir/configure.log"; fi
+            out_dir="ci-results/$branch/$commit/$folder"
+            mkdir -p "$out_dir"
 
-          # Zip up the build directory (like local build folder output)
-          if [ -d "spi_poc/build" ]; then
-            zip -r "$out_dir/build-logs.zip" spi_poc/build
-          fi
+            configure_result="skipped"
+            build_result="skipped"
+            test_result="skipped"
+            coverage_result="skipped"
 
-          # Capture test XML results
-          if [ -f "spi_poc/test-results.xml" ]; then cp "spi_poc/test-results.xml" "$out_dir/test-results.xml"; fi
+            # Configure
+            if (cd "$folder" && cmake -S . -B build 2>&1 | tee configure.log); then
+              configure_result="success"
+            else
+              configure_result="failure"
+            fi
 
-          # Capture coverage HTML report
-          if [ -d "spi_poc/coverage-html" ]; then
-            zip -r "$out_dir/coverage-html.zip" spi_poc/coverage-html
-          fi
-          if [ -f "spi_poc/coverage.info" ]; then cp "spi_poc/coverage.info" "$out_dir/coverage.info"; fi
+            # Build
+            if (cd "$folder" && cmake --build build); then
+              build_result="success"
+            else
+              build_result="failure"
+            fi
 
-          # Also capture test output explicitly
-          if [ -d "spi_poc/build" ]; then
-            ctest --test-dir "spi_poc/build" --output-on-failure | tee "$out_dir/test-output.log" || true
-          fi
+            # Test with XML output
+            if (cd "$folder" && ctest --test-dir build --output-junit test-results.xml --output-on-failure); then
+              test_result="success"
+            else
+              test_result="failure"
+            fi
 
-          summary="$out_dir/result.txt"
-          configure_result="${{ steps.configure.outcome }}"
-          build_result="${{ steps.build.outcome }}"
-          test_result="${{ steps.test.outcome }}"
-          coverage_result="${{ steps.coverage.outcome }}"
-          {
-            echo "Branch: ${{ github.ref }}"
-            echo "Commit: ${{ github.sha }}"
-            echo "Commit message: ${{ github.event.head_commit.message }}"
-            echo "Configure: $configure_result"
-            echo "Build: $build_result"
-            echo "Test: $test_result"
-            echo "Coverage: $coverage_result"
-          } > "$summary"
+            # Coverage HTML report
+            if (cd "$folder" && \
+              lcov --capture --directory build --output-file coverage.info --rc lcov_branch_coverage=0 --ignore-errors inconsistent && \
+              lcov --remove coverage.info '/usr/*' --output-file coverage.info && \
+              genhtml coverage.info --output-directory coverage-html); then
+              coverage_result="success"
+            else
+              coverage_result="failure"
+            fi
+
+            # Store results
+            if [ -f "$folder/configure.log" ]; then cp "$folder/configure.log" "$out_dir/configure.log"; fi
+            if [ -d "$folder/build" ]; then zip -r "$out_dir/build-logs.zip" "$folder/build" 2>/dev/null; fi
+            if [ -f "$folder/test-results.xml" ]; then cp "$folder/test-results.xml" "$out_dir/test-results.xml"; fi
+            if [ -f "$folder/coverage.info" ]; then cp "$folder/coverage.info" "$out_dir/coverage.info"; fi
+            if [ -d "$folder/coverage-html" ]; then zip -r "$out_dir/coverage-html.zip" "$folder/coverage-html" 2>/dev/null; fi
+
+            {
+              echo "Branch: ${{ github.ref }}"
+              echo "Commit: ${{ github.sha }}"
+              echo "Folder: $folder"
+              echo "Configure: $configure_result"
+              echo "Build: $build_result"
+              echo "Test: $test_result"
+              echo "Coverage: $coverage_result"
+            } > "$out_dir/result.txt"
+
+            echo "=== Done $folder ==="
+          done < changed-folders.txt
 
       - name: Commit results back to same branch
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
           git checkout -B "${{ github.ref_name }}"
-          git add ci-results
+          git add ci-results changed-folders.txt
           git commit -m "ci: store build/test results for ${{ github.sha }} [skip ci]" || echo "nothing to commit"
           git remote set-url origin "https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/${{ github.repository }}.git"
           git push origin "${{ github.ref_name }}"
