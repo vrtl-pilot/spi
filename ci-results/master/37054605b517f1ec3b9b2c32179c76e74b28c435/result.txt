@@ -1,0 +1,6 @@
+Branch: refs/heads/master
+Commit: 37054605b517f1ec3b9b2c32179c76e74b28c435
+Commit message: feat: capture all build artifacts and logs to ci-results
+Configure: failure
+Build: failure
+Test: success
