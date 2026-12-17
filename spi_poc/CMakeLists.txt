@@ -25,11 +25,14 @@ target_link_libraries(spi_tests
     gtest_main
     gmock
 )
-target_compile_options(spi_controller PRIVATE -Wall -Wextra -Werror)
-target_compile_options(spi_tests PRIVATE -Wall -Wextra -Werror)
-target_compile_options(spi_controller PRIVATE --coverage -O0 -g)
-target_compile_options(spi_tests PRIVATE --coverage -O0 -g)
-target_link_options(spi_tests PRIVATE --coverage)
+if(MSVC)
+  target_compile_options(spi_controller PRIVATE /W4 /WX /O0 /Zi /DDEBUG)
+  target_compile_options(spi_tests PRIVATE /W4 /WX /O0 /Zi /DDEBUG)
+else()
+  target_compile_options(spi_controller PRIVATE -Wall -Wextra -Werror --coverage -O0 -g)
+  target_compile_options(spi_tests PRIVATE -Wall -Wextra -Werror --coverage -O0 -g)
+  target_link_options(spi_tests PRIVATE --coverage)
+endif()
 enable_testing()
 add_test(
     NAME SpiControllerTests
