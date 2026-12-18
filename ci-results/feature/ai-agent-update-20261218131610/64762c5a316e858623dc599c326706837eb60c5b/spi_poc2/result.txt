@@ -1,0 +1,7 @@
+Branch: refs/heads/feature/ai-agent-update-20261218131610
+Commit: 64762c5a316e858623dc599c326706837eb60c5b
+Folder: ./spi_poc2
+Configure: success
+Build: success
+Test: success
+Coverage: success
