@@ -40,6 +40,19 @@ TEST(SpiControllerTest, InvalidAddress) {
  EXPECT_CALL(mock, transmit(_, _)).Times(0);
  EXPECT_FALSE(controller.writeRegister(0x80, 0x55));
 }
+// TC003: Handle SPI write failure
+TEST(SpiControllerTest, WriteRegisterFailure) {
+ StrictMock<MockSpiDriver> mock;
+ SpiController controller(mock);
+ EXPECT_CALL(
+ mock,
+ transmit(
+ std::vector<uint8_t>({0x10, 0x55}),
+ _))
+ .WillOnce(Return(false));
+
+ EXPECT_FALSE(controller.writeRegister(0x10, 0x55));
+}
 // TC004: Read register successfully
 TEST(SpiControllerTest, ReadRegisterSuccess) {
  StrictMock<MockSpiDriver> mock;
