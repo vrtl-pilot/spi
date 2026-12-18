@@ -1,2 +1,2 @@
-.
-python_llm/llm
+python_llm/agent
+python_llm/git_manager
