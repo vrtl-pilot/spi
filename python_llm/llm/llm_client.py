@@ -80,6 +80,9 @@ class LLMClient:
             ],
         )
 
+        if not response.choices or response.choices[0].message is None:
+            raise RuntimeError("LLM returned an empty response (no choices).")
+
         raw = response.choices[0].message.content or ""
         return self._parse_response(raw)
 
