@@ -96,8 +96,8 @@ class RepositoryManager:
         return self._run(["status", "--porcelain"], cwd=self.repo_root).stdout
 
     def diff(self) -> str:
-        """Return unstaged + staged diff."""
-        return self._run(["diff", "--cached"], cwd=self.repo_root).stdout
+        """Return diff against HEAD (staged + unstaged changes)."""
+        return self._run(["diff", "HEAD"], cwd=self.repo_root).stdout
 
     def stage(self, file_path: str) -> None:
         """Stage a single file (never git add .)."""

@@ -71,7 +71,7 @@ class CodingAgent:
 
         logger.info("Step 7: Git diff for review")
         diff_output = self.git.diff()
-        print("\n--- Git diff (staged) ---")
+        print("\n--- Git diff (all changes vs HEAD) ---")
         print(diff_output or "(no staged changes yet)")
         print("--------------------------\n")
 
