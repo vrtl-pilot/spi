@@ -57,7 +57,14 @@ class CodingAgent:
         files_context = self.reader.read_all()
 
         logger.info("Step 4: Sending context to LLM")
+        print(
+            "\nThe LLM returns proposed file contents; it does not edit files directly. "
+            "The agent will apply its response to the temporary clone.\n"
+        )
         llm_response = self.llm.generate_modifications(requirement, files_context)
+        print("\n--- Raw LLM response ---")
+        print(llm_response.raw_response or "(empty response)")
+        print("-----------------------\n")
 
         logger.info("Step 5: Generating modifications")
         modified, created = self.writer.apply_modifications(
@@ -71,9 +78,15 @@ class CodingAgent:
 
         logger.info("Step 7: Git diff for review")
         diff_output = self.git.diff()
-        print("\n--- Git diff (all changes vs HEAD) ---")
-        print(diff_output or "(no staged changes yet)")
+        print("\n--- Git diff (tracked and untracked changes vs HEAD) ---")
+        print(diff_output or "(no changes to review)")
         print("--------------------------\n")
+
+        if not diff_output:
+            raise RuntimeError(
+                "The LLM produced no effective file changes, so there is nothing "
+                "to approve, commit, or push. Try a more specific requirement."
+            )
 
         if not auto_approve:
             approval = input("Review the changes above. Commit and push? [y/N]: ").strip().lower()

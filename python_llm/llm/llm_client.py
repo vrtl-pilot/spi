@@ -20,6 +20,7 @@ class LLMResponse:
 
     files_to_modify: list[dict[str, Any]]
     new_files: list[dict[str, Any]]
+    raw_response: str
 
 
 class LLMClient:
@@ -57,7 +58,11 @@ class LLMClient:
             "\"content\": \"full new file content\"}]"
             "}. "
             "Do not include markdown code fences. Do not modify files outside "
-            "the target folder. Include complete file contents."
+            "the target folder. Include complete file contents. If the requirement "
+            "asks to add or change code or tests, return at least one changed or "
+            "new file unless the requested behavior is already present. For a "
+            "test request, update the relevant existing test file or add a test "
+            "file that follows the project's existing test framework."
         )
 
         files_section = "\n\n".join(
@@ -84,7 +89,12 @@ class LLMClient:
             raise RuntimeError("LLM returned an empty response (no choices).")
 
         raw = response.choices[0].message.content or ""
-        return self._parse_response(raw)
+        parsed = self._parse_response(raw)
+        return LLMResponse(
+            files_to_modify=parsed.files_to_modify,
+            new_files=parsed.new_files,
+            raw_response=raw,
+        )
 
     def _parse_response(self, raw: str) -> LLMResponse:
         """Parse the LLM's JSON response into a structured LLMResponse."""
@@ -112,4 +122,5 @@ class LLMClient:
         return LLMResponse(
             files_to_modify=list(files_to_modify),
             new_files=list(new_files),
+            raw_response=raw,
         )

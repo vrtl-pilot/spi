@@ -52,6 +52,9 @@ class CodeWriter:
             content = item.get("content", "")
             target = self._resolve_safe(path)
             if target.exists():
+                if target.read_text(encoding="utf-8") == content:
+                    logger.info("No content change for file: %s", target)
+                    continue
                 self.write_file(path, content)
                 modified.append(target)
             else:

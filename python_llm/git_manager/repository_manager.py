@@ -96,8 +96,31 @@ class RepositoryManager:
         return self._run(["status", "--porcelain"], cwd=self.repo_root).stdout
 
     def diff(self) -> str:
-        """Return diff against HEAD (staged + unstaged changes)."""
-        return self._run(["diff", "HEAD"], cwd=self.repo_root).stdout
+        """Return staged, unstaged, and untracked changes against HEAD."""
+        tracked_diff = self._run(["diff", "HEAD"], cwd=self.repo_root).stdout
+        untracked = self._run(
+            ["ls-files", "--others", "--exclude-standard", "-z"],
+            cwd=self.repo_root,
+        ).stdout
+
+        untracked_diffs: list[str] = []
+        for rel_path in untracked.split("\0"):
+            if not rel_path:
+                continue
+            # Git's no-index diff uses exit code 1 to indicate differences.
+            result = subprocess.run(
+                ["git", "diff", "--no-index", "--", "NUL", f"./{rel_path}"],
+                cwd=str(self.repo_root),
+                capture_output=True,
+                text=True,
+                env=self._env,
+            )
+            if result.returncode not in (0, 1):
+                raise GitError(result.stderr.strip() or f"git diff failed for {rel_path}")
+            if result.stdout:
+                untracked_diffs.append(result.stdout)
+
+        return tracked_diff + "".join(untracked_diffs)
 
     def stage(self, file_path: str) -> None:
         """Stage a single file (never git add .)."""
