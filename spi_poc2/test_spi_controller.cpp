@@ -1,7 +1,7 @@
 #include "spi_controller.h"
 #include <gtest/gtest.h>
 #include <gmock/gmock.h>
-using ::testing::_;
+using ::testing::_; 
 using ::testing::Return;
 using ::testing::StrictMock;
 using ::testing::Invoke;
@@ -39,6 +39,14 @@ TEST(SpiControllerTest, InvalidAddress) {
  SpiController controller(mock);
  EXPECT_CALL(mock, transmit(_, _)).Times(0);
  EXPECT_FALSE(controller.writeRegister(0x80, 0x55));
+}
+// TC003: Reject invalid register address for read
+TEST(SpiControllerTest, ReadRegisterInvalidAddress) {
+ StrictMock<MockSpiDriver> mock;
+ SpiController controller(mock);
+ EXPECT_CALL(mock, transmit(_, _)).Times(0);
+ uint8_t value = 0;
+ EXPECT_FALSE(controller.readRegister(0x80, value));
 }
 // TC004: Read register successfully
 TEST(SpiControllerTest, ReadRegisterSuccess) {
