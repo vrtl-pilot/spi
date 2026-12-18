@@ -41,3 +41,9 @@ Thumbs.db
 *.sln
 *.vcxproj
 *.vcxproj.filters
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.env
