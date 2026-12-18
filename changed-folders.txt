@@ -1,2 +1,4 @@
 python_llm/agent
+python_llm/code_manager
 python_llm/git_manager
+python_llm/llm
