@@ -1,2 +1,6 @@
-scripts
-spi_poc2
+python_llm
+python_llm/agent
+python_llm/code_manager
+python_llm/git_manager
+python_llm/llm
+python_llm/validators
