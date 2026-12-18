@@ -1,0 +1,7 @@
+Branch: refs/heads/feature/ai-agent-update
+Commit: ef1103d1f1e3532c8f3977e0c8fb6b897c75155a
+Folder: ./spi_poc
+Configure: success
+Build: success
+Test: failure
+Coverage: success

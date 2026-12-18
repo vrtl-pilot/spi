@@ -1,2 +1,4 @@
-scripts
-spi_poc2
+./ci-results/master/37054605b517f1ec3b9b2c32179c76e74b28c435/_deps/googletest-subbuild
+./ci-results/master/3b8d5f1b21240b81c7182b66e4a3e136069fc7c2/_deps/googletest-subbuild
+./spi_poc
+./spi_poc2
